@@ -5,6 +5,8 @@ import Header from '@/components/dashboard/Header';
 import { useState } from 'react';
 import { clsx } from 'clsx';
 import { usePathname } from 'next/navigation';
+import ScrollActions from "@/components/dashboard/ScrollActions";
+
 
 export default function DashboardLayout({
   children,
@@ -15,7 +17,6 @@ export default function DashboardLayout({
   const [isSidebarExpanded, setIsSidebarExpanded] = useState(true);
   const pathname = usePathname();
 
-  // On retire le padding pour la page des cours pour qu'elle soit collée parfaitement
   const isCoursPage = pathname === '/dashboard/cours';
 
   return (
@@ -45,7 +46,6 @@ export default function DashboardLayout({
         <div className="flex flex-col h-full overflow-hidden transition-all duration-300 ease-in-out w-full">
           <Header toggleSidebarMobile={() => setIsSidebarOpen(!isSidebarOpen)} />
           
-          {/* CHANGEMENT ICI : Le padding est conditionnel */}
           <main className={clsx(
             "flex-1 overflow-y-auto bg-[#FFFDF5] dark:bg-slate-900 transition-colors",
             isCoursPage ? "p-0" : "p-6 md:p-8"
@@ -55,6 +55,7 @@ export default function DashboardLayout({
         </div>
 
       </div>
+      <ScrollActions />
     </div>
   );
 }

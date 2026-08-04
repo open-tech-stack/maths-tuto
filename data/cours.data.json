@@ -57,7 +57,7 @@
         },
         {
           "id": "vecteurs",
-          "title": "Module 3 : Vecteurs et produits scalaire",
+          "title": "Module 3 : Vecteurs et point du plan",
           "description": "Vecteurs, mesure algébrique, bases et repères.",
           "svgIcon": "/icons/sprite.svg#icon-vectors",
           "chapters": [
@@ -75,6 +75,11 @@
               "id": "bases-reperes",
               "title": "Chapitre 3 : Bases et repères",
               "contentFile": "content/seconde/vecteurs/bases-reperes.html"
+            },
+            {
+              "id": "td-vecteurs",
+              "title": "Chapitre 4 : Exercices sur les vecteurs",
+              "contentFile": "content/seconde/vecteurs/td-vecteurs.html"
             }
           ]
         },

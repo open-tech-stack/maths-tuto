@@ -2,6 +2,8 @@ import Link from 'next/link';
 import data from '@/data/cours.data.json';
 import ContentRenderer from '@/components/dashboard/ContentRenderer';
 import { ChevronLeft } from 'lucide-react';
+import CourseNavigation from '@/components/dashboard/CourseNavigation';
+
 
 console.log("📦 [ChapterPage] Données JSON importées : ✅ Succès");
 
@@ -89,6 +91,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ module
       <div className="bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border border-slate-200 dark:border-slate-700/50 rounded-3xl p-8 md:p-10 shadow-xl overflow-hidden">
         <ContentRenderer filePath={foundChapter.contentFile} />
       </div>
+      <CourseNavigation
+        moduleSlug={moduleId}
+        currentCourseId={chapterId}
+        coursesData={foundModule.chapters}
+      />
     </div>
   );
 }

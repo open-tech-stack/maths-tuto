@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import data from '@/data/cours.data.json';
 import { ChevronLeft, BookOpen, GraduationCap } from 'lucide-react';
 
+
 export async function generateStaticParams() {
   if (!data || !data.classes) {
     console.warn("⚠️ Aucune donnée trouvée dans data/cours.data.json. Vérifie le format JSON.");
