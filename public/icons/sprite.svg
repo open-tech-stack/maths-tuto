@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <defs>
+      <!-- Alphabet -->
+      <g id="icon-alphabet">
+        <path d="M4 7h16M4 12h10M4 17h6"/>
+        <path d="M18 12v6M14 16v2"/>
+      </g>
+      
+      <!-- Angles -->
+      <g id="icon-angles">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+      </g>
+  
+      <!-- Vectors -->
+      <g id="icon-vectors">
+        <path d="M20 20h-4v-4"/>
+        <path d="M4 4h4v4"/>
+        <path d="M20 4l-6 6"/>
+        <path d="M4 20l6-6"/>
+      </g>
+  
+      <!-- Trigonometry -->
+      <g id="icon-trigonometry">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 12l4-4M12 12L8 8"/>
+        <path d="M12 12l4 4M12 12L8 16"/>
+      </g>
+  
+      <!-- Product (Scalaire) -->
+      <g id="icon-product">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="M8 12h8M12 8v8"/>
+      </g>
+  
+      <!-- Lines (Droites/Cercles) -->
+      <g id="icon-lines">
+        <line x1="4" y1="20" x2="20" y2="4"/>
+        <circle cx="12" cy="12" r="3"/>
+        <circle cx="12" cy="12" r="9"/>
+      </g>
+  
+      <!-- Transformations (Homothétie/Rotation) -->
+      <g id="icon-transformations">
+        <path d="M20 12a8 8 0 1 1-8-8"/>
+        <path d="M12 4V1M20 12h3"/>
+      </g>
+  
+      <!-- 3D (Géométrie espace) -->
+      <g id="icon-3d">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+        <path d="M3.27 6.96L12 12.01l8.73-5.05"/>
+        <path d="M12 22.08V12"/>
+      </g>
+  
+      <!-- Sets (Ensembles de nombres) -->
+      <g id="icon-sets">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 8v8M8 12h8"/>
+      </g>
+  
+      <!-- Functions -->
+      <g id="icon-functions">
+        <path d="M3 3v18h18"/>
+        <path d="M3 18c4 0 6-6 10-6s4 6 8 6"/>
+      </g>
+  
+      <!-- Polynomials -->
+      <g id="icon-polynomials">
+        <path d="M3 4h18M3 12h18M3 20h18"/>
+        <path d="M9 4l2 6M15 4l-2 6"/>
+        <circle cx="12" cy="12" r="2"/>
+      </g>
+  
+      <!-- Equations -->
+      <g id="icon-equations">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+        <path d="M14 6l-4 12"/>
+      </g>
+  
+      <!-- Function Study -->
+      <g id="icon-function-study">
+        <path d="M3 3v18h18"/>
+        <path d="M3 12l4-4 5 5 6-6"/>
+      </g>
+  
+      <!-- Trig Equations -->
+      <g id="icon-trig-equations">
+        <path d="M6 8c-2 2-3 6 0 8"/>
+        <path d="M18 8c2 2 3 6 0 8"/>
+        <path d="M12 6v12M8 12h8"/>
+      </g>
+  
+      <!-- Stats -->
+      <g id="icon-stats">
+        <path d="M4 20h16M4 20l4-8 4 4 4-8 4 4"/>
+      </g>
+  
+      <!-- Barycenter -->
+      <g id="icon-barycenter">
+        <circle cx="12" cy="12" r="2"/>
+        <circle cx="6" cy="6" r="2"/>
+        <circle cx="18" cy="6" r="2"/>
+        <line x1="8" y1="8" x2="10" y2="10"/>
+        <line x1="16" y1="8" x2="14" y2="10"/>
+      </g>
+  
+      <!-- Geometry (Analytique) -->
+      <g id="icon-geometry">
+        <path d="M4 20h16M4 20L20 4"/>
+        <circle cx="12" cy="12" r="2"/>
+      </g>
+  
+      <!-- Homothety -->
+      <g id="icon-homothety">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M12 12v10"/>
+        <path d="M10 14l-6-3M14 14l6-3"/>
+      </g>
+  
+      <!-- Limits -->
+      <g id="icon-limits">
+        <path d="M3 3v18h18"/>
+        <path d="M3 18l4-4 4 4 6-6"/>
+        <circle cx="17" cy="10" r="2" fill="currentColor"/>
+        <circle cx="17" cy="10" r="4" fill="none"/>
+      </g>
+  
+      <!-- Derivatives -->
+      <g id="icon-derivatives">
+        <path d="M4 20h16M4 4l4 12 4-8 4 8 4-4"/>
+      </g>
+  
+      <!-- Logarithms -->
+      <g id="icon-logarithms">
+        <path d="M3 3v18h18"/>
+        <path d="M6 12l3-6 3 6 3-6 3 6"/>
+      </g>
+  
+      <!-- Exponential -->
+      <g id="icon-exponential">
+        <path d="M3 3v18h18"/>
+        <path d="M3 6c4 0 8-4 12 0s4 8 8 8"/>
+      </g>
+  
+      <!-- Powers -->
+      <g id="icon-powers">
+        <path d="M4 20h16M4 20l2-6M10 20l2-6M16 20l2-6"/>
+        <circle cx="12" cy="8" r="2"/>
+      </g>
+  
+      <!-- Integrals -->
+      <g id="icon-integrals">
+        <path d="M4 4v16M20 4v16"/>
+        <path d="M4 12l8-4 8 4-8 4z"/>
+        <path d="M12 8v8"/>
+      </g>
+  
+      <!-- Sequences -->
+      <g id="icon-sequences">
+        <path d="M2 12h20"/>
+        <path d="M6 12l4-4M6 12l4 4"/>
+        <path d="M18 12l-4-4M18 12l-4 4"/>
+      </g>
+  
+      <!-- Differential -->
+      <g id="icon-differential">
+        <path d="M3 3v18h18"/>
+        <path d="M9 6v12M15 6v12"/>
+        <path d="M6 12h12"/>
+      </g>
+  
+      <!-- Complexes -->
+      <g id="icon-complexes">
+        <circle cx="12" cy="12" r="8"/>
+        <path d="M12 4v16M4 12h16"/>
+        <circle cx="12" cy="12" r="2" fill="currentColor"/>
+      </g>
+  
+      <!-- Complexes Geometry -->
+      <g id="icon-complexes-geometry">
+        <path d="M5 3h14v14H5z"/>
+        <circle cx="12" cy="10" r="2"/>
+        <path d="M12 14v6M7 17l10 0"/>
+      </g>
+  
+      <!-- Systems (Linéaires) -->
+      <g id="icon-systems">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+        <circle cx="12" cy="7" r="2"/>
+        <circle cx="12" cy="12" r="2"/>
+        <circle cx="12" cy="17" r="2"/>
+      </g>
+  
+      <!-- Probabilities -->
+      <g id="icon-probabilities">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 2v20"/>
+        <path d="M2 12h20"/>
+        <path d="M12 12l4-6"/>
+      </g>
+  
+      <!-- Conditional Probabilities -->
+      <g id="icon-conditional-probabilities">
+        <path d="M4 16l4-4 4 4 6-6"/>
+        <path d="M18 8h4v4"/>
+        <path d="M14 12l4-4"/>
+      </g>
+  
+      <!-- Synthesis -->
+      <g id="icon-synthesis">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+        <path d="M12 12v10"/>
+      </g>
+    </defs>
+  </svg>

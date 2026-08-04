@@ -1,0 +1,1121 @@
+{
+  "classes": [
+    {
+      "id": "seconde",
+      "label": "Seconde",
+      "modules": [
+        {
+          "id": "alphabet-grec",
+          "title": "Module 1 : L'alphabet Grec",
+          "description": "Origines, évolution et utilisation des lettres grecques en mathématiques.",
+          "svgIcon": "/icons/sprite.svg#icon-alphabet",
+          "chapters": [
+            {
+              "id": "histoire-alphabet",
+              "title": "Chapitre 1 : Histoire et origines",
+              "contentFile": "content/seconde/alphabet-grec/histoire.html"
+            },
+            {
+              "id": "symboles-utilises",
+              "title": "Chapitre 2 : Symboles mathématiques (α, β, γ, Σ, π)",
+              "contentFile": "content/seconde/alphabet-grec/symboles.html"
+            }
+          ]
+        },
+        {
+          "id": "angles-inscrits",
+          "title": "Module 2 : Angles inscrits et polygones réguliers",
+          "description": "Angles inscrits, géométrie dynamique et polygones réguliers.",
+          "svgIcon": "/icons/sprite.svg#icon-angles",
+          "chapters": [
+            {
+              "id": "angles-inscrits-proprietes",
+              "title": "Chapitre 1 : Angles inscrits",
+              "contentFile": "content/seconde/angles-inscrits/angles-inscrits.html"
+            },
+            {
+              "id": "lieux-geometriques",
+              "title": "Chapitre 2 : Lieux géométriques des points M",
+              "contentFile": "content/seconde/angles-inscrits/lieux-geometriques.html"
+            },
+            {
+              "id": "quadrilateres-inscriptibles",
+              "title": "Chapitre 3 : Quadrilatères inscriptibles",
+              "contentFile": "content/seconde/angles-inscrits/quadrilateres.html"
+            },
+            {
+              "id": "relations-metriques",
+              "title": "Chapitre 4 : Relations métriques dans un triangle",
+              "contentFile": "content/seconde/angles-inscrits/relations-metriques.html"
+            },
+            {
+              "id": "polygones-reguliers",
+              "title": "Chapitre 5 : Polygones réguliers",
+              "contentFile": "content/seconde/angles-inscrits/polygones.html"
+            }
+          ]
+        },
+        {
+          "id": "vecteurs",
+          "title": "Module 3 : Vecteurs et produits scalaire",
+          "description": "Vecteurs, mesure algébrique, bases et repères.",
+          "svgIcon": "/icons/sprite.svg#icon-vectors",
+          "chapters": [
+            {
+              "id": "vecteurs-base",
+              "title": "Chapitre 1 : Vecteurs",
+              "contentFile": "content/seconde/vecteurs/vecteurs.html"
+            },
+            {
+              "id": "mesure-algebrique",
+              "title": "Chapitre 2 : Mesure algébrique",
+              "contentFile": "content/seconde/vecteurs/mesure-algebrique.html"
+            },
+            {
+              "id": "bases-reperes",
+              "title": "Chapitre 3 : Bases et repères",
+              "contentFile": "content/seconde/vecteurs/bases-reperes.html"
+            }
+          ]
+        },
+        {
+          "id": "angles-orientes",
+          "title": "Module 4 : Angles orientés - Trigonométrie",
+          "description": "Compléments sur les angles et introduction à la trigonométrie.",
+          "svgIcon": "/icons/sprite.svg#icon-trigonometry",
+          "chapters": [
+            {
+              "id": "complements-angles",
+              "title": "Chapitre 1 : Compléments sur les angles",
+              "contentFile": "content/seconde/angles-orientes/complements.html"
+            },
+            {
+              "id": "trigonometrie",
+              "title": "Chapitre 2 : Trigonométrie",
+              "contentFile": "content/seconde/angles-orientes/trigonometrie.html"
+            }
+          ]
+        },
+        {
+          "id": "produit-scalaire",
+          "title": "Module 5 : Produit scalaire",
+          "description": "Définition, propriétés et applications du produit scalaire.",
+          "svgIcon": "/icons/sprite.svg#icon-product",
+          "chapters": [
+            {
+              "id": "definitions-proprietes",
+              "title": "Chapitre 1 : Définitions et premières propriétés",
+              "contentFile": "content/seconde/produit-scalaire/definitions.html"
+            },
+            {
+              "id": "proprietes-scalaire",
+              "title": "Chapitre 2 : Propriétés du produit scalaire",
+              "contentFile": "content/seconde/produit-scalaire/proprietes.html"
+            },
+            {
+              "id": "relations-triangle",
+              "title": "Chapitre 3 : Relations métriques dans un triangle",
+              "contentFile": "content/seconde/produit-scalaire/relations-triangle.html"
+            },
+            {
+              "id": "formule-analytique",
+              "title": "Chapitre 4 : Forme analytique du produit scalaire",
+              "contentFile": "content/seconde/produit-scalaire/analytique.html"
+            }
+          ]
+        },
+        {
+          "id": "droites-cercles",
+          "title": "Module 6 : Droites et cercles dans le plan",
+          "description": "Équations de droites, de cercles et applications.",
+          "svgIcon": "/icons/sprite.svg#icon-lines",
+          "chapters": [
+            {
+              "id": "droites",
+              "title": "Chapitre 1 : Droites",
+              "contentFile": "content/seconde/droites-cercles/droites.html"
+            },
+            {
+              "id": "cercles",
+              "title": "Chapitre 2 : Cercles",
+              "contentFile": "content/seconde/droites-cercles/cercles.html"
+            }
+          ]
+        },
+        {
+          "id": "homothetie-rotation",
+          "title": "Module 7 : Homothétie - Rotation",
+          "description": "Propriétés des homothéties et des rotations du plan.",
+          "svgIcon": "/icons/sprite.svg#icon-transformations",
+          "chapters": [
+            {
+              "id": "homothetie",
+              "title": "Chapitre 1 : Homothétie",
+              "contentFile": "content/seconde/homothetie-rotation/homothetie.html"
+            },
+            {
+              "id": "proprietes-homothetie",
+              "title": "Chapitre 2 : Propriétés de l'homothétie",
+              "contentFile": "content/seconde/homothetie-rotation/proprietes-homothetie.html"
+            },
+            {
+              "id": "caracterisations-rotation",
+              "title": "Chapitre 3 : Caractérisations d'une homothétie",
+              "contentFile": "content/seconde/homothetie-rotation/caracterisations.html"
+            },
+            {
+              "id": "rotation",
+              "title": "Chapitre 4 : Rotation",
+              "contentFile": "content/seconde/homothetie-rotation/rotation.html"
+            }
+          ]
+        },
+        {
+          "id": "geometrie-espace",
+          "title": "Module 8 : Géométrie de l'espace",
+          "description": "Positions relatives de droites et de plans dans l'espace, parallélisme.",
+          "svgIcon": "/icons/sprite.svg#icon-3d",
+          "chapters": [
+            {
+              "id": "positions-relatives",
+              "title": "Chapitre 1 : Positions relatives de droites et de plans",
+              "contentFile": "content/seconde/geometrie-espace/positions.html"
+            },
+            {
+              "id": "parallelisme",
+              "title": "Chapitre 2 : Étude du parallélisme",
+              "contentFile": "content/seconde/geometrie-espace/parallelisme.html"
+            }
+          ]
+        },
+        {
+          "id": "ensembles-reels",
+          "title": "Module 9 : L'ensemble des nombres réels",
+          "description": "Nombres rationnels, irrationnels, ordre et valeur absolue.",
+          "svgIcon": "/icons/sprite.svg#icon-sets",
+          "chapters": [
+            {
+              "id": "rationnels-irrationnels",
+              "title": "Chapitre 1 : Nombres rationnels et irrationnels",
+              "contentFile": "content/seconde/ensembles-reels/rationnels.html"
+            },
+            {
+              "id": "ordre-dans-r",
+              "title": "Chapitre 2 : Ordre dans R et comparaison",
+              "contentFile": "content/seconde/ensembles-reels/ordre.html"
+            },
+            {
+              "id": "valeur-absolue",
+              "title": "Chapitre 3 : Valeur absolue et distance",
+              "contentFile": "content/seconde/ensembles-reels/valeur-absolue.html"
+            },
+            {
+              "id": "td-ensembles-reels",
+              "title": "Chapitre 4: TD sur les ensembles reels",
+              "contentFile": "content/seconde/ensembles-reels/td-ensembles-reels.html"
+            }
+          ]
+        },
+        {
+          "id": "fonctions",
+          "title": "Module 10 : Les Fonctions",
+          "description": "Généralités, étude graphique et variations.",
+          "svgIcon": "/icons/sprite.svg#icon-functions",
+          "chapters": [
+            {
+              "id": "generalites",
+              "title": "Chapitre 1 : Généralités sur les fonctions",
+              "contentFile": "content/seconde/fonctions/generalites.html"
+            },
+            {
+              "id": "etude-graphique",
+              "title": "Chapitre 2 : Étude graphique",
+              "contentFile": "content/seconde/fonctions/etude-graphique.html"
+            },
+            {
+              "id": "variations",
+              "title": "Chapitre 3 : Variations d'une fonction",
+              "contentFile": "content/seconde/fonctions/variations.html"
+            }
+          ]
+        },
+        {
+          "id": "polynomes-fractions",
+          "title": "Module 11 : Polynômes et fractions rationnelles",
+          "description": "Factorisation, racines, fractions rationnelles.",
+          "svgIcon": "/icons/sprite.svg#icon-polynomials",
+          "chapters": [
+            {
+              "id": "generalites-polynomes",
+              "title": "Chapitre 1 : Généralités sur les polynômes",
+              "contentFile": "content/seconde/polynomes-fractions/generalites.html"
+            },
+            {
+              "id": "second-degre",
+              "title": "Chapitre 2 : Polynômes du second degré",
+              "contentFile": "content/seconde/polynomes-fractions/second-degre.html"
+            },
+            {
+              "id": "factorisation",
+              "title": "Chapitre 3 : Factorisation par x - a",
+              "contentFile": "content/seconde/polynomes-fractions/factorisation.html"
+            },
+            {
+              "id": "fractions-rationnelles",
+              "title": "Chapitre 4 : Fractions rationnelles",
+              "contentFile": "content/seconde/polynomes-fractions/fractions.html"
+            }
+          ]
+        },
+        {
+          "id": "equations-inequations",
+          "title": "Module 12 : Équations et inéquations dans R",
+          "description": "Résolution d'équations et d'inéquations avec valeurs absolues.",
+          "svgIcon": "/icons/sprite.svg#icon-equations",
+          "chapters": [
+            {
+              "id": "generalites-equations",
+              "title": "Chapitre 1 : Généralités",
+              "contentFile": "content/seconde/equations-inequations/generalites.html"
+            },
+            {
+              "id": "equations-produit",
+              "title": "Chapitre 2 : Équations et inéquations liant des polynômes",
+              "contentFile": "content/seconde/equations-inequations/equations-produit.html"
+            },
+            {
+              "id": "equations-rationnelles",
+              "title": "Chapitre 3 : Équations et inéquations liant des fractions",
+              "contentFile": "content/seconde/equations-inequations/equations-rationnelles.html"
+            },
+            {
+              "id": "valeurs-absolues",
+              "title": "Chapitre 4 : Équations et inéquations avec valeurs absolues",
+              "contentFile": "content/seconde/equations-inequations/valeurs-absolues.html"
+            },
+            {
+              "id": "exemples-complexes",
+              "title": "Chapitre 5 : Autres exemples",
+              "contentFile": "content/seconde/equations-inequations/exemples.html"
+            }
+          ]
+        },
+        {
+          "id": "etudes-fonctions",
+          "title": "Module 13 : Études de fonctions",
+          "description": "Fonctions affines, de référence et variations.",
+          "svgIcon": "/icons/sprite.svg#icon-function-study",
+          "chapters": [
+            {
+              "id": "fonctions-affines",
+              "title": "Chapitre 1 : Fonctions affines sur des intervalles",
+              "contentFile": "content/seconde/etudes-fonctions/affines.html"
+            },
+            {
+              "id": "fonctions-reference",
+              "title": "Chapitre 2 : Fonctions de référence",
+              "contentFile": "content/seconde/etudes-fonctions/reference.html"
+            },
+            {
+              "id": "utilisation-reference",
+              "title": "Chapitre 3 : Utilisation des fonctions de référence",
+              "contentFile": "content/seconde/etudes-fonctions/utilisation.html"
+            }
+          ]
+        },
+        {
+          "id": "equations-trigo",
+          "title": "Module 14 : Équations et inéquations trigonométriques",
+          "description": "Généralités et résolutions d'équations trigonométriques.",
+          "svgIcon": "/icons/sprite.svg#icon-trig-equations",
+          "chapters": [
+            {
+              "id": "generalites-trigo",
+              "title": "Chapitre 1 : Généralités",
+              "contentFile": "content/seconde/equations-trigo/generalites.html"
+            },
+            {
+              "id": "resolutions-trigo",
+              "title": "Chapitre 2 : Résolutions",
+              "contentFile": "content/seconde/equations-trigo/resolutions.html"
+            }
+          ]
+        },
+        {
+          "id": "statistiques",
+          "title": "Module 15 : Statistiques",
+          "description": "Organisation des données, caractéristiques de dispersion et de position.",
+          "svgIcon": "/icons/sprite.svg#icon-stats",
+          "chapters": [
+            {
+              "id": "organisation-donnees",
+              "title": "Chapitre 1 : Organisation des données",
+              "contentFile": "content/seconde/statistiques/organisation.html"
+            },
+            {
+              "id": "graphiques",
+              "title": "Chapitre 2 : Graphiques",
+              "contentFile": "content/seconde/statistiques/graphiques.html"
+            },
+            {
+              "id": "caracteristiques-position",
+              "title": "Chapitre 3 : Caractéristiques de position",
+              "contentFile": "content/seconde/statistiques/position.html"
+            },
+            {
+              "id": "caracteristiques-dispersion",
+              "title": "Chapitre 4 : Caractéristiques de dispersion",
+              "contentFile": "content/seconde/statistiques/dispersion.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premiere",
+      "label": "Première",
+      "modules": [
+        {
+          "id": "barycentre",
+          "title": "Module 1 : Barycentre",
+          "description": "Barycentres de deux et de plusieurs points pondérés.",
+          "svgIcon": "/icons/sprite.svg#icon-barycenter",
+          "chapters": [
+            {
+              "id": "barycentre-deux-points",
+              "title": "Chapitre 1 : Barycentres de deux points pondérés",
+              "contentFile": "content/premiere/barycentre/deux-points.html"
+            },
+            {
+              "id": "barycentre-plusieurs-points",
+              "title": "Chapitre 2 : Barycentre de plus de deux points pondérés",
+              "contentFile": "content/premiere/barycentre/plusieurs-points.html"
+            },
+            {
+              "id": "utilisations-barycentre",
+              "title": "Chapitre 3 : Utilisations du barycentre",
+              "contentFile": "content/premiere/barycentre/utilisations.html"
+            }
+          ]
+        },
+        {
+          "id": "angles-orientes-trigo",
+          "title": "Module 2 : Angles orientés et Trigonométrie",
+          "description": "Angles orientés, propriétés, équations et inéquations trigonométriques.",
+          "svgIcon": "/icons/sprite.svg#icon-trigonometry",
+          "chapters": [
+            {
+              "id": "angles-orientes-proprietes",
+              "title": "Chapitre 1 : Angles orientés",
+              "contentFile": "content/premiere/angles-orientes-trigo/angles-orientes.html"
+            },
+            {
+              "id": "proprietes-angles-orientes",
+              "title": "Chapitre 2 : Propriétés des angles orientés",
+              "contentFile": "content/premiere/angles-orientes-trigo/proprietes.html"
+            },
+            {
+              "id": "trigonometrie",
+              "title": "Chapitre 3 : Trigonométrie",
+              "contentFile": "content/premiere/angles-orientes-trigo/trigonometrie.html"
+            },
+            {
+              "id": "equations-trigonometriques",
+              "title": "Chapitre 4 : Équations trigonométriques",
+              "contentFile": "content/premiere/angles-orientes-trigo/equations.html"
+            },
+            {
+              "id": "inequations-trigonometriques",
+              "title": "Chapitre 5 : Inéquations trigonométriques",
+              "contentFile": "content/premiere/angles-orientes-trigo/inequations.html"
+            }
+          ]
+        },
+        {
+          "id": "geometrie-analytique-plan",
+          "title": "Module 3 : Géométrie analytique du plan",
+          "description": "Orthogonalité, droites du plan et cercles.",
+          "svgIcon": "/icons/sprite.svg#icon-geometry",
+          "chapters": [
+            {
+              "id": "orthogonalite-droites",
+              "title": "Chapitre 1 : Orthogonalité et droites du plan",
+              "contentFile": "content/premiere/geometrie-analytique-plan/orthogonalite.html"
+            },
+            {
+              "id": "cercles",
+              "title": "Chapitre 2 : Cercles",
+              "contentFile": "content/premiere/geometrie-analytique-plan/cercles.html"
+            }
+          ]
+        },
+        {
+          "id": "isometries-plan",
+          "title": "Module 4 : Isométries du plan",
+          "description": "Translations, symétries orthogonales, rotations et isométries.",
+          "svgIcon": "/icons/sprite.svg#icon-transformations",
+          "chapters": [
+            {
+              "id": "translations-symetries",
+              "title": "Chapitre 1 : Translations et symétries orthogonales",
+              "contentFile": "content/premiere/isometries-plan/translations.html"
+            },
+            {
+              "id": "rotations",
+              "title": "Chapitre 2 : Rotations",
+              "contentFile": "content/premiere/isometries-plan/rotations.html"
+            },
+            {
+              "id": "isometries",
+              "title": "Chapitre 3 : Isométries",
+              "contentFile": "content/premiere/isometries-plan/isometries.html"
+            },
+            {
+              "id": "compositions-isometries",
+              "title": "Chapitre 4 : Composés sur les isométries",
+              "contentFile": "content/premiere/isometries-plan/compositions.html"
+            }
+          ]
+        },
+        {
+          "id": "homotheties",
+          "title": "Module 5 : Homothéties",
+          "description": "Les homothéties, leurs utilisations et leur composition avec les isométries.",
+          "svgIcon": "/icons/sprite.svg#icon-homothety",
+          "chapters": [
+            {
+              "id": "homotheties-utilisations",
+              "title": "Chapitre 1 : Les homothéties et leurs utilisations",
+              "contentFile": "content/premiere/homotheties/homotheties.html"
+            },
+            {
+              "id": "composition-homotheties-isometries",
+              "title": "Chapitre 2 : Composition d'homothéties et d'isométries",
+              "contentFile": "content/premiere/homotheties/composition.html"
+            }
+          ]
+        },
+        {
+          "id": "orthogonalite-espace",
+          "title": "Module 6 : Orthogonalité dans l'espace",
+          "description": "Droites et plans orthogonaux, plans perpendiculaires.",
+          "svgIcon": "/icons/sprite.svg#icon-3d",
+          "chapters": [
+            {
+              "id": "droites-plans-orthogonaux",
+              "title": "Chapitre 1 : Droites et plans orthogonaux",
+              "contentFile": "content/premiere/orthogonalite-espace/droites-plans.html"
+            },
+            {
+              "id": "plans-perpendiculaires",
+              "title": "Chapitre 2 : Plans perpendiculaires",
+              "contentFile": "content/premiere/orthogonalite-espace/plans.html"
+            }
+          ]
+        },
+        {
+          "id": "vecteurs-espace",
+          "title": "Module 7 : Vecteurs de l'espace",
+          "description": "Extension des vecteurs du plan à l'espace, bases et repères.",
+          "svgIcon": "/icons/sprite.svg#icon-vectors",
+          "chapters": [
+            {
+              "id": "extension-vecteurs",
+              "title": "Chapitre 1 : Extension à l'espace de la notion de vecteur",
+              "contentFile": "content/premiere/vecteurs-espace/extension.html"
+            },
+            {
+              "id": "bases-reperes",
+              "title": "Chapitre 2 : Bases et repères",
+              "contentFile": "content/premiere/vecteurs-espace/bases.html"
+            },
+            {
+              "id": "produit-scalaire",
+              "title": "Chapitre 3 : Produit scalaire",
+              "contentFile": "content/premiere/vecteurs-espace/produit-scalaire.html"
+            }
+          ]
+        },
+        {
+          "id": "geometrie-analytique-espace",
+          "title": "Module 8 : Géométrie analytique de l'espace",
+          "description": "Équations cartésiennes, paramétriques et positions relatives.",
+          "svgIcon": "/icons/sprite.svg#icon-geometry",
+          "chapters": [
+            {
+              "id": "equations-cartesiennes",
+              "title": "Chapitre 1 : Équations cartésiennes",
+              "contentFile": "content/premiere/geometrie-analytique-espace/cartesiennes.html"
+            },
+            {
+              "id": "representations-parametriques",
+              "title": "Chapitre 2 : Représentations paramétriques",
+              "contentFile": "content/premiere/geometrie-analytique-espace/parametriques.html"
+            },
+            {
+              "id": "positions-relatives",
+              "title": "Chapitre 3 : Positions relatives de droites et de plans",
+              "contentFile": "content/premiere/geometrie-analytique-espace/positions.html"
+            }
+          ]
+        },
+        {
+          "id": "fonctions-generales",
+          "title": "Module 9 : Fonctions (Généralités)",
+          "description": "Généralités sur les fonctions, applications particulières et fonctions numériques.",
+          "svgIcon": "/icons/sprite.svg#icon-functions",
+          "chapters": [
+            {
+              "id": "generalites-fonctions",
+              "title": "Chapitre 1 : Généralités",
+              "contentFile": "content/premiere/fonctions-generales/generalites.html"
+            },
+            {
+              "id": "applications-particulieres",
+              "title": "Chapitre 2 : Applications particulières",
+              "contentFile": "content/premiere/fonctions-generales/applications.html"
+            },
+            {
+              "id": "fonctions-numeriques",
+              "title": "Chapitre 3 : Fonctions numériques",
+              "contentFile": "content/premiere/fonctions-generales/numeriques.html"
+            }
+          ]
+        },
+        {
+          "id": "equations-systemes-lineaires",
+          "title": "Module 10 : Équations, inéquations, systèmes linéaires",
+          "description": "Du second degré, équations et inéquations se ramenant au second degré.",
+          "svgIcon": "/icons/sprite.svg#icon-equations",
+          "chapters": [
+            {
+              "id": "polynomes-second-degre",
+              "title": "Chapitre 1 : Problèmes du second degré",
+              "contentFile": "content/premiere/equations-systemes-lineaires/second-degre.html"
+            },
+            {
+              "id": "equations-second-degre",
+              "title": "Chapitre 2 : Équations et inéquations se ramenant au second degré",
+              "contentFile": "content/premiere/equations-systemes-lineaires/equations-second-degre.html"
+            },
+            {
+              "id": "systemes-lineaires",
+              "title": "Chapitre 3 : Systèmes linéaires d'équations et d'inéquations",
+              "contentFile": "content/premiere/equations-systemes-lineaires/systemes.html"
+            }
+          ]
+        },
+        {
+          "id": "denombrement",
+          "title": "Module 11 : Dénombrement",
+          "description": "Premiers outils, ensembles, arrangements et combinaisons.",
+          "svgIcon": "/icons/sprite.svg#icon-stats",
+          "chapters": [
+            {
+              "id": "premiers-outils",
+              "title": "Chapitre 1 : Premiers outils pour dénombrer",
+              "contentFile": "content/premiere/denombrement/premiers-outils.html"
+            },
+            {
+              "id": "complements-ensembles",
+              "title": "Chapitre 2 : Compléments sur les ensembles",
+              "contentFile": "content/premiere/denombrement/complements.html"
+            },
+            {
+              "id": "p-uplets-arrangements",
+              "title": "Chapitre 3 : p-uplets, arrangements, permutations",
+              "contentFile": "content/premiere/denombrement/p-uplets.html"
+            },
+            {
+              "id": "combinaisons",
+              "title": "Chapitre 4 : Combinaisons",
+              "contentFile": "content/premiere/denombrement/combinaisons.html"
+            },
+            {
+              "id": "problemes-denombrement",
+              "title": "Chapitre 5 : Problèmes de dénombrement",
+              "contentFile": "content/premiere/denombrement/problemes.html"
+            }
+          ]
+        },
+        {
+          "id": "limites-continuite",
+          "title": "Module 12 : Limites et continuité",
+          "description": "Approche intuitive des limites, calculs et continuité.",
+          "svgIcon": "/icons/sprite.svg#icon-limits",
+          "chapters": [
+            {
+              "id": "approche-limites",
+              "title": "Chapitre 1 : Approche intuitive de la notion de limite",
+              "contentFile": "content/premiere/limites-continuite/approche.html"
+            },
+            {
+              "id": "calculs-limites",
+              "title": "Chapitre 2 : Calculs de limites",
+              "contentFile": "content/premiere/limites-continuite/calculs.html"
+            },
+            {
+              "id": "continuite",
+              "title": "Chapitre 3 : Continuité",
+              "contentFile": "content/premiere/limites-continuite/continuite.html"
+            }
+          ]
+        },
+        {
+          "id": "derivation",
+          "title": "Module 13 : Dérivation",
+          "description": "Dérivation en x₀, calculs de dérivées et applications.",
+          "svgIcon": "/icons/sprite.svg#icon-derivatives",
+          "chapters": [
+            {
+              "id": "derivation-en-x0",
+              "title": "Chapitre 1 : Dérivation en x₀",
+              "contentFile": "content/premiere/derivation/derivation-x0.html"
+            },
+            {
+              "id": "calculs-derivees",
+              "title": "Chapitre 2 : Calculs de dérivées",
+              "contentFile": "content/premiere/derivation/calculs.html"
+            },
+            {
+              "id": "applications-derivation",
+              "title": "Chapitre 3 : Applications de la dérivation",
+              "contentFile": "content/premiere/derivation/applications.html"
+            }
+          ]
+        },
+        {
+          "id": "etudes-fonctions-premiere",
+          "title": "Module 14 : Études de fonctions",
+          "description": "Fonctions polynômes, rationnelles et trigonométriques.",
+          "svgIcon": "/icons/sprite.svg#icon-function-study",
+          "chapters": [
+            {
+              "id": "generalites-fonctions-premiere",
+              "title": "Chapitre 1 : Généralités sur les fonctions",
+              "contentFile": "content/premiere/etudes-fonctions-premiere/generalites.html"
+            },
+            {
+              "id": "fonctions-polynomes-rationnelles",
+              "title": "Chapitre 2 : Fonctions polynômes, fonctions rationnelles",
+              "contentFile": "content/premiere/etudes-fonctions-premiere/polynomes.html"
+            },
+            {
+              "id": "fonctions-trigonometriques",
+              "title": "Chapitre 3 : Fonctions trigonométriques",
+              "contentFile": "content/premiere/etudes-fonctions-premiere/trigonometriques.html"
+            }
+          ]
+        },
+        {
+          "id": "suites-numeriques",
+          "title": "Module 15 : Suites numériques",
+          "description": "Généralités, étude d'une suite numérique, suites arithmétiques et géométriques.",
+          "svgIcon": "/icons/sprite.svg#icon-sequences",
+          "chapters": [
+            {
+              "id": "generalites-suites",
+              "title": "Chapitre 1 : Généralités",
+              "contentFile": "content/premiere/suites-numeriques/generalites.html"
+            },
+            {
+              "id": "etude-suite",
+              "title": "Chapitre 2 : Étude d'une suite numérique",
+              "contentFile": "content/premiere/suites-numeriques/etude.html"
+            },
+            {
+              "id": "suites-arithmetiques-geometriques",
+              "title": "Chapitre 3 : Suites arithmétiques, suites géométriques",
+              "contentFile": "content/premiere/suites-numeriques/arithmetiques.html"
+            }
+          ]
+        },
+        {
+          "id": "statistiques-premiere",
+          "title": "Module 16 : Statistiques",
+          "description": "Séries statistiques présentant un regroupement en classes.",
+          "svgIcon": "/icons/sprite.svg#icon-stats",
+          "chapters": [
+            {
+              "id": "series-regroupement-classes",
+              "title": "Chapitre 1 : Séries statistiques présentant un regroupement en classes",
+              "contentFile": "content/premiere/statistiques-premiere/classes.html"
+            },
+            {
+              "id": "series-deux-caracteres",
+              "title": "Chapitre 2 : Séries statistiques à deux caractères",
+              "contentFile": "content/premiere/statistiques-premiere/deux-caracteres.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terminale",
+      "label": "Terminale",
+      "modules": [
+        {
+          "id": "limites-continuite-term",
+          "title": "Module 1 : Limites et continuité",
+          "description": "Limites en un point, continuité sur un intervalle et fonctions continues strictement monotones.",
+          "svgIcon": "/icons/sprite.svg#icon-limits",
+          "chapters": [
+            {
+              "id": "limites-en-a",
+              "title": "Chapitre 1 : Limites et continuité en a",
+              "contentFile": "content/terminale/limites-continuite-term/limites-en-a.html"
+            },
+            {
+              "id": "continuite-intervalle",
+              "title": "Chapitre 2 : Continuité sur un intervalle",
+              "contentFile": "content/terminale/limites-continuite-term/continuite-intervalle.html"
+            },
+            {
+              "id": "fonctions-strictement-monotones",
+              "title": "Chapitre 3 : Fonctions continues strictement monotones",
+              "contentFile": "content/terminale/limites-continuite-term/fonctions-monotones.html"
+            }
+          ]
+        },
+        {
+          "id": "derivee-primitives",
+          "title": "Module 2 : Dérivée - Primitives",
+          "description": "Dérivation, fonctions dérivées et primitives.",
+          "svgIcon": "/icons/sprite.svg#icon-derivatives",
+          "chapters": [
+            {
+              "id": "derivee",
+              "title": "Chapitre 1 : Dérivation",
+              "contentFile": "content/terminale/derivee-primitives/derivee.html"
+            },
+            {
+              "id": "fonctions-derivees",
+              "title": "Chapitre 2 : Fonctions dérivées",
+              "contentFile": "content/terminale/derivee-primitives/fonctions-derivees.html"
+            },
+            {
+              "id": "primitives",
+              "title": "Chapitre 3 : Primitives",
+              "contentFile": "content/terminale/derivee-primitives/primitives.html"
+            }
+          ]
+        },
+        {
+          "id": "etudes-fonctions-term",
+          "title": "Module 3 : Études de fonctions",
+          "description": "Qualités générales et exemples d'études de fonctions.",
+          "svgIcon": "/icons/sprite.svg#icon-function-study",
+          "chapters": [
+            {
+              "id": "qualites-generales",
+              "title": "Chapitre 1 : Qualités générales sur les fonctions",
+              "contentFile": "content/terminale/etudes-fonctions-term/qualites.html"
+            },
+            {
+              "id": "exemples-etudes",
+              "title": "Chapitre 2 : Exemples d'études de fonctions",
+              "contentFile": "content/terminale/etudes-fonctions-term/exemples.html"
+            }
+          ]
+        },
+        {
+          "id": "fonction-logarithme-neperien",
+          "title": "Module 4 : Fonction logarithme népérien",
+          "description": "Définition, propriétés, dérivées et exemples.",
+          "svgIcon": "/icons/sprite.svg#icon-logarithms",
+          "chapters": [
+            {
+              "id": "definition-proprietes",
+              "title": "Chapitre 1 : Définition - Propriétés",
+              "contentFile": "content/terminale/fonction-logarithme-neperien/definition.html"
+            },
+            {
+              "id": "derivees-primitives-limites",
+              "title": "Chapitre 2 : Dérivées - Primitives - Limites",
+              "contentFile": "content/terminale/fonction-logarithme-neperien/derivees.html"
+            },
+            {
+              "id": "exemples-etudes-fonctions",
+              "title": "Chapitre 3 : Exemples d'études de fonctions",
+              "contentFile": "content/terminale/fonction-logarithme-neperien/exemples.html"
+            }
+          ]
+        },
+        {
+          "id": "fonction-exponentielle-neperienne",
+          "title": "Module 5 : Fonction exponentielle népérienne",
+          "description": "Définition, propriétés algébriques et études de fonctions.",
+          "svgIcon": "/icons/sprite.svg#icon-exponential",
+          "chapters": [
+            {
+              "id": "definition-proprietes-algebriques",
+              "title": "Chapitre 1 : Définition - Propriétés algébriques",
+              "contentFile": "content/terminale/fonction-exponentielle-neperienne/definition.html"
+            },
+            {
+              "id": "derivees-primitives-limites-exp",
+              "title": "Chapitre 2 : Dérivées - Primitives - Limites",
+              "contentFile": "content/terminale/fonction-exponentielle-neperienne/derivees.html"
+            },
+            {
+              "id": "exemples-etudes-exp",
+              "title": "Chapitre 3 : Exemples d'études de fonctions",
+              "contentFile": "content/terminale/fonction-exponentielle-neperienne/exemples.html"
+            }
+          ]
+        },
+        {
+          "id": "fonctions-exponentielles-puissances",
+          "title": "Module 6 : Fonctions exponentielles - Fonctions puissances",
+          "description": "Les nombres réels a^x, exponentielles de base a et études de fonctions.",
+          "svgIcon": "/icons/sprite.svg#icon-powers",
+          "chapters": [
+            {
+              "id": "nombres-reels-a-x",
+              "title": "Chapitre 1 : Les nombres réels a^x",
+              "contentFile": "content/terminale/fonctions-exponentielles-puissances/nombres-reels.html"
+            },
+            {
+              "id": "exponentielles-base-a",
+              "title": "Chapitre 2 : Les fonctions exponentielles de base a",
+              "contentFile": "content/terminale/fonctions-exponentielles-puissances/exponentielles.html"
+            },
+            {
+              "id": "fonctions-puissances",
+              "title": "Chapitre 3 : Les fonctions puissances d'exposant α",
+              "contentFile": "content/terminale/fonctions-exponentielles-puissances/puissances.html"
+            },
+            {
+              "id": "exemples-etudes-puissances",
+              "title": "Chapitre 4 : Exemples d'études de fonctions",
+              "contentFile": "content/terminale/fonctions-exponentielles-puissances/exemples.html"
+            }
+          ]
+        },
+        {
+          "id": "calcul-integral",
+          "title": "Module 7 : Calcul intégral",
+          "description": "Intégrale d'une fonction continue, techniques de calcul et applications.",
+          "svgIcon": "/icons/sprite.svg#icon-integrals",
+          "chapters": [
+            {
+              "id": "integrale-fonction-continue",
+              "title": "Chapitre 1 : Intégrale d'une fonction continue",
+              "contentFile": "content/terminale/calcul-integral/integrale.html"
+            },
+            {
+              "id": "techniques-calcul-integral",
+              "title": "Chapitre 2 : Techniques du calcul d'intégrales",
+              "contentFile": "content/terminale/calcul-integral/techniques.html"
+            },
+            {
+              "id": "calcul-grandeurs",
+              "title": "Chapitre 3 : Calcul de grandeurs",
+              "contentFile": "content/terminale/calcul-integral/grandeurs.html"
+            }
+          ]
+        },
+        {
+          "id": "suites-numeriques-term",
+          "title": "Module 8 : Suites numériques",
+          "description": "Généralités, convergence, suites arithmétiques et géométriques.",
+          "svgIcon": "/icons/sprite.svg#icon-sequences",
+          "chapters": [
+            {
+              "id": "generalites-suites-term",
+              "title": "Chapitre 1 : Généralités",
+              "contentFile": "content/terminale/suites-numeriques-term/generalites.html"
+            },
+            {
+              "id": "convergence",
+              "title": "Chapitre 2 : Convergence",
+              "contentFile": "content/terminale/suites-numeriques-term/convergence.html"
+            },
+            {
+              "id": "suites-arithmetiques-geometriques-term",
+              "title": "Chapitre 3 : Suites arithmétiques et géométriques",
+              "contentFile": "content/terminale/suites-numeriques-term/arithmetiques.html"
+            },
+            {
+              "id": "resolution-problemes-concrets",
+              "title": "Chapitre 4 : Résolution de problèmes concrets",
+              "contentFile": "content/terminale/suites-numeriques-term/problemes.html"
+            }
+          ]
+        },
+        {
+          "id": "equations-differentielles",
+          "title": "Module 9 : Équations différentielles",
+          "description": "Résolution d'équations différentielles et problèmes.",
+          "svgIcon": "/icons/sprite.svg#icon-differential",
+          "chapters": [
+            {
+              "id": "resolution-equations-differentielles",
+              "title": "Chapitre 1 : Résolution d'équations différentielles",
+              "contentFile": "content/terminale/equations-differentielles/resolution.html"
+            },
+            {
+              "id": "resolution-problemes-equations",
+              "title": "Chapitre 2 : Résolution de problèmes",
+              "contentFile": "content/terminale/equations-differentielles/problemes.html"
+            }
+          ]
+        },
+        {
+          "id": "nombres-complexes",
+          "title": "Module 10 : Nombres complexes",
+          "description": "Nombres complexes, forme algébrique, forme trigonométrique et résolution d'équations.",
+          "svgIcon": "/icons/sprite.svg#icon-complexes",
+          "chapters": [
+            {
+              "id": "nombres-complexes-algebrigue",
+              "title": "Chapitre 1 : Nombres complexes, forme algébrique",
+              "contentFile": "content/terminale/nombres-complexes/algebrique.html"
+            },
+            {
+              "id": "formes-trigonometriques-exponentielles",
+              "title": "Chapitre 2 : Formes trigonométriques et exponentielles",
+              "contentFile": "content/terminale/nombres-complexes/trigonométrique.html"
+            },
+            {
+              "id": "resolution-equations",
+              "title": "Chapitre 3 : Résolution d'équations",
+              "contentFile": "content/terminale/nombres-complexes/resolution.html"
+            }
+          ]
+        },
+        {
+          "id": "nombres-complexes-geometrie",
+          "title": "Module 11 : Nombres complexes et géométrie",
+          "description": "Configurations du plan et transformations par des complexes.",
+          "svgIcon": "/icons/sprite.svg#icon-complexes-geometry",
+          "chapters": [
+            {
+              "id": "complexes-configurations",
+              "title": "Chapitre 1 : Nombres complexes et configurations du plan",
+              "contentFile": "content/terminale/nombres-complexes-geometrie/configurations.html"
+            },
+            {
+              "id": "transformations-complexes",
+              "title": "Chapitre 2 : Nombres complexes et transformations du plan",
+              "contentFile": "content/terminale/nombres-complexes-geometrie/transformations.html"
+            }
+          ]
+        },
+        {
+          "id": "geometrie-dans-espace",
+          "title": "Module 12 : Géométrie dans l'espace",
+          "description": "Vecteurs, points de l'espace, produit scalaire et vectoriel.",
+          "svgIcon": "/icons/sprite.svg#icon-3d",
+          "chapters": [
+            {
+              "id": "vecteurs-points-espace",
+              "title": "Chapitre 1 : Vecteurs et points de l'espace",
+              "contentFile": "content/terminale/geometrie-dans-espace/vecteurs.html"
+            },
+            {
+              "id": "produit-scalaire-espace",
+              "title": "Chapitre 2 : Produit scalaire",
+              "contentFile": "content/terminale/geometrie-dans-espace/produit-scalaire.html"
+            },
+            {
+              "id": "produit-vectoriel",
+              "title": "Chapitre 3 : Produit vectoriel",
+              "contentFile": "content/terminale/geometrie-dans-espace/produit-vectoriel.html"
+            }
+          ]
+        },
+        {
+          "id": "systemes-lineaires-term",
+          "title": "Module 13 : Systèmes linéaires",
+          "description": "Résolution de systèmes, méthode du pivot de Gauss et résolution de problèmes.",
+          "svgIcon": "/icons/sprite.svg#icon-systems",
+          "chapters": [
+            {
+              "id": "resolution-systemes-lineaires",
+              "title": "Chapitre 1 : Résolution d'un système linéaire",
+              "contentFile": "content/terminale/systemes-lineaires-term/resolution.html"
+            },
+            {
+              "id": "methode-pivot-gauss",
+              "title": "Chapitre 2 : La méthode du pivot de Gauss",
+              "contentFile": "content/terminale/systemes-lineaires-term/pivot.html"
+            },
+            {
+              "id": "resolution-problemes-lineaires",
+              "title": "Chapitre 3 : Résolution de problèmes",
+              "contentFile": "content/terminale/systemes-lineaires-term/problemes.html"
+            }
+          ]
+        },
+        {
+          "id": "statistiques-term",
+          "title": "Module 14 : Statistiques",
+          "description": "Séries statistiques doubles, nuage de points, ajustement et corrélation.",
+          "svgIcon": "/icons/sprite.svg#icon-stats",
+          "chapters": [
+            {
+              "id": "series-doubles-nuage",
+              "title": "Chapitre 1 : Séries statistiques doubles - Nuage de points",
+              "contentFile": "content/terminale/statistiques-term/series-doubles.html"
+            },
+            {
+              "id": "ajustement-correlation",
+              "title": "Chapitre 2 : Ajustement et corrélation linéaire",
+              "contentFile": "content/terminale/statistiques-term/ajustement.html"
+            }
+          ]
+        },
+        {
+          "id": "probabilites",
+          "title": "Module 15 : Probabilités",
+          "description": "Analyse combinatoire et probabilités d'un événement.",
+          "svgIcon": "/icons/sprite.svg#icon-probabilities",
+          "chapters": [
+            {
+              "id": "analyse-combinatoire",
+              "title": "Chapitre 1 : Analyse combinatoire",
+              "contentFile": "content/terminale/probabilites/analyse-combinatoire.html"
+            },
+            {
+              "id": "probabilites-evenement",
+              "title": "Chapitre 2 : Probabilités d'un événement",
+              "contentFile": "content/terminale/probabilites/evenement.html"
+            }
+          ]
+        },
+        {
+          "id": "probabilites-conditionnelles",
+          "title": "Module 16 : Probabilités conditionnelles et variable aléatoire",
+          "description": "Probabilités conditionnelles et variables aléatoires.",
+          "svgIcon": "/icons/sprite.svg#icon-conditional-probabilities",
+          "chapters": [
+            {
+              "id": "probabilites-conditionnelles",
+              "title": "Chapitre 1 : Probabilités conditionnelles",
+              "contentFile": "content/terminale/probabilites-conditionnelles/conditionnelles.html"
+            },
+            {
+              "id": "variables-aleatoires",
+              "title": "Chapitre 2 : Variables aléatoires",
+              "contentFile": "content/terminale/probabilites-conditionnelles/variables.html"
+            }
+          ]
+        },
+        {
+          "id": "problemes-synthese",
+          "title": "Module 17 : Problèmes de synthèse",
+          "description": "Problèmes de synthèse",
+          "svgIcon": "/icons/sprite.svg#icon-synthesis",
+          "chapters": [
+            {
+              "id": "problemes-synthese",
+              "title": "Chapitre 1 : Problèmes de synthèse",
+              "contentFile": "content/terminale/problemes-synthese/problemes.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

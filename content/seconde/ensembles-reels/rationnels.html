@@ -1,0 +1,1489 @@
+<!-- content/seconde/ensembles-reels/rationnels.html -->
+<div class="font-serif text-[#1E293B] dark:text-slate-200 max-w-4xl mx-auto">
+
+    <!-- EN-TÊTE DE CHAPITRE -->
+    <div class="mb-10 pb-8 border-b border-slate-200 dark:border-slate-700">
+        <h1 class="text-4xl font-bold text-[#1E293B] dark:text-white mb-3 tracking-tight">
+            Nombres Rationnels et Irrationnels
+        </h1>
+        <p class="text-lg text-slate-500 dark:text-slate-400 font-light">
+            Structure des ensembles numériques — Définitions rigoureuses — Démonstration par l'absurde — Calculs dans \(
+            \mathbb{R} \).
+        </p>
+    </div>
+
+    <!-- OBJECTIFS -->
+    <div class="mb-10 p-6 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h2 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">
+            Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-2">
+                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+                <span>Maîtriser la hiérarchie des ensembles de nombres et leurs inclusions</span>
+            </li>
+            <li class="flex items-start gap-2">
+                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+                <span>Distinguer nombres rationnels et irrationnels avec rigueur</span>
+            </li>
+            <li class="flex items-start gap-2">
+                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+                <span>Démontrer l'irrationalité de \( \sqrt{2} \) et maîtriser les calculs dans \( \mathbb{R} \)</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 1 : HIÉRARCHIE DES ENSEMBLES DE NOMBRES -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-10 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">1</span>
+        Hiérarchie des ensembles de nombres
+    </h2>
+
+    <!-- Notions préliminaires : appartenance et inclusion -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">
+            1.0 Notions fondamentales : appartenance et inclusion
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Appartenance -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-2">📌 Appartenance : \( \in \) et \( \notin \)</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">
+                    L'appartenance relie un <strong>élément</strong> à un <strong>ensemble</strong>.
+                </p>
+                <div class="space-y-1 text-sm">
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( 5 \in \mathbb{N} \) : "5 appartient à
+                        l'ensemble \( \mathbb{N} \)"</p>
+                    <p class="text-rose-700 dark:text-rose-300">❌ \( -3 \notin \mathbb{N} \) : "−3 n'appartient pas à \(
+                        \mathbb{N} \)"</p>
+                    <p class="text-rose-700 dark:text-rose-300">❌ \( \frac{1}{2} \notin \mathbb{Z} \) : "1/2
+                        n'appartient pas à \( \mathbb{Z} \)"</p>
+                </div>
+            </div>
+
+            <!-- Inclusion -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-2">📌 Inclusion : \( \subset \) et \( \not\subset
+                    \)</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">
+                    L'inclusion relie un <strong>ensemble</strong> à un autre <strong>ensemble</strong>.
+                </p>
+                <div class="space-y-1 text-sm">
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \mathbb{N} \subset \mathbb{Z} \) : "tout
+                        entier naturel est un entier relatif"</p>
+                    <p class="text-rose-700 dark:text-rose-300">❌ \( \mathbb{Z} \not\subset \mathbb{N} \) : "−3 est dans
+                        \( \mathbb{Z} \) mais pas dans \( \mathbb{N} \)"</p>
+                    <p class="text-slate-500 dark:text-slate-400 text-xs italic mt-2">⚠️ Ne pas confondre \( \in \)
+                        (élément) et \( \subset \) (ensemble)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="space-y-8">
+        <!-- 1.1 N -->
+        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                1.1 Entiers naturels — \( \mathbb{N} \)
+            </h3>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-3">
+                <p class="text-sm font-bold text-amber-700 dark:text-amber-300 mb-1">📖 Histoire</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                    Les entiers naturels sont les premiers nombres utilisés par l'humanité pour <strong>compter</strong>
+                    des objets.
+                    Le symbole \( \mathbb{N} \) vient de l'italien <em>Naturale</em>. La notation a été introduite par
+                    Giuseppe Peano à la fin du XIXᵉ siècle.
+                </p>
+            </div>
+
+            <p
+                class="text-slate-600 dark:text-slate-300 mb-3 font-mono text-sm bg-slate-50 dark:bg-slate-800/50 p-3 rounded-lg inline-block">
+                \( \mathbb{N} = \{0, 1, 2, 3, 4, 5, \ldots \} \)
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 text-sm mt-3">
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                    <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✓ Exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( 0 \in \mathbb{N} \), \( 7 \in \mathbb{N}
+                        \), \( 2024 \in \mathbb{N} \)</span>
+                </div>
+                <div class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                    <span class="text-rose-700 dark:text-rose-300 font-semibold">✗ Contre-exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( -5 \notin \mathbb{N} \), \( \frac{2}{3}
+                        \notin \mathbb{N} \), \( \sqrt{2} \notin \mathbb{N} \)</span>
+                </div>
+            </div>
+
+            <div
+                class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
+                <span class="font-bold text-red-600 dark:text-red-400">⚠️ Piège :</span> Certains auteurs définissent \(
+                \mathbb{N} = \{1, 2, 3, \ldots\} \) sans le 0. Au Burkina Faso, le programme inclut <strong>0</strong> dans \(
+                \mathbb{N} \).
+            </div>
+        </div>
+
+        <!-- 1.2 Z -->
+        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                1.2 Entiers relatifs — \( \mathbb{Z} \)
+            </h3>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-3">
+                <p class="text-sm font-bold text-amber-700 dark:text-amber-300 mb-1">📖 Histoire</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                    Le symbole \( \mathbb{Z} \) vient de l'allemand <em>Zahlen</em> (nombres). Les nombres négatifs ont
+                    mis du temps à être acceptés :
+                    ils apparaissent en Chine au IIᵉ siècle avant J.-C. mais ne sont vraiment admis en Europe qu'au
+                    XVIIᵉ siècle.
+                </p>
+            </div>
+
+            <p
+                class="text-slate-600 dark:text-slate-300 mb-3 font-mono text-sm bg-slate-50 dark:bg-slate-800/50 p-3 rounded-lg inline-block">
+                \( \mathbb{Z} = \{\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots \} \)
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 text-sm mt-3">
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                    <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✓ Exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( -12 \in \mathbb{Z} \), \( 0 \in \mathbb{Z}
+                        \), \( 42 \in \mathbb{Z} \)</span>
+                </div>
+                <div class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                    <span class="text-rose-700 dark:text-rose-300 font-semibold">✗ Contre-exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( \frac{1}{2} \notin \mathbb{Z} \), \( \pi
+                        \notin \mathbb{Z} \), \( 3{,}14 \notin \mathbb{Z} \)</span>
+                </div>
+            </div>
+
+            <div
+                class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300 mt-3">
+                <span class="font-bold text-blue-700 dark:text-blue-300">Inclusion :</span> \( \mathbb{N} \subset
+                \mathbb{Z} \)
+            </div>
+        </div>
+
+        <!-- 1.3 D -->
+        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                1.3 Nombres décimaux — \( \mathbb{D} \)
+            </h3>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-3">
+                <p class="text-sm font-bold text-amber-700 dark:text-amber-300 mb-1">📖 Histoire</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                    Les nombres décimaux sont liés à l'invention de la <strong>numération décimale de position</strong>.
+                    Simon Stevin (1548-1620) popularise l'usage des fractions décimales en Europe avec son ouvrage
+                    <em>La Disme</em>.
+                </p>
+            </div>
+
+            <div
+                class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
+                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition rigoureuse</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                    \( x \in \mathbb{D} \iff \exists\, a \in \mathbb{Z},\; \exists\, n \in \mathbb{N} \) tel que \( x =
+                    \dfrac{a}{10^n} \)
+                </p>
+                <p class="text-xs text-slate-400 text-center mt-2">Autrement dit : un nombre décimal possède un
+                    <strong>nombre fini</strong> de chiffres après la virgule.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm">
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                    <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✓ Exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( 3{,}14 = \frac{314}{10^2} \), \( -0{,}5 =
+                        \frac{-5}{10} \), \( 7 = \frac{7}{10^0} \)</span>
+                </div>
+                <div class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                    <span class="text-rose-700 dark:text-rose-300 font-semibold">✗ Contre-exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( \frac{1}{3} = 0{,}333\ldots \), \(
+                        \frac{2}{7} \), \( \sqrt{2} \)</span>
+                </div>
+            </div>
+
+            <div
+                class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
+                <span class="font-bold text-red-600 dark:text-red-400">⚠️ Piège :</span> \( \frac{1}{3} \) n'est
+                <strong>pas</strong> un nombre décimal car son développement décimal est <strong>illimité</strong> (\(
+                0{,}333\ldots \)).
+                Pourtant, \( \frac{1}{3} \) est un quotient d'entiers.
+            </div>
+
+            <div
+                class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300 mt-3">
+                <span class="font-bold text-blue-700 dark:text-blue-300">Inclusion :</span> \( \mathbb{Z} \subset
+                \mathbb{D} \)
+            </div>
+        </div>
+
+        <!-- 1.4 Q -->
+        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                1.4 Nombres rationnels — \( \mathbb{Q} \)
+            </h3>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-3">
+                <p class="text-sm font-bold text-amber-700 dark:text-amber-300 mb-1">📖 Histoire</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">
+                    Le symbole \( \mathbb{Q} \) vient de l'italien <em>Quoziente</em> (quotient). La notion de fraction
+                    remonte à l'Égypte antique
+                    (papyrus Rhind, vers 1650 av. J.-C.). Les Grecs les utilisaient déjà pour exprimer des rapports de
+                    grandeurs.
+                </p>
+            </div>
+
+            <div
+                class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
+                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition rigoureuse</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                    \( x \in \mathbb{Q} \iff \exists\, a \in \mathbb{Z},\; \exists\, b \in \mathbb{Z}^* \) tel que \( x
+                    = \dfrac{a}{b} \)
+                </p>
+                <p class="text-xs text-slate-400 text-center mt-2">Un rationnel est un <strong>quotient de deux
+                        entiers</strong> (dénominateur non nul).</p>
+            </div>
+
+            <p class="text-slate-600 dark:text-slate-300 text-sm mb-3 font-bold">🔍 Caractérisation par le développement
+                décimal :</p>
+            <div
+                class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700 text-sm text-slate-600 dark:text-slate-300 mb-3">
+                <p>Un nombre est <strong>rationnel</strong> si et seulement si son développement décimal est
+                    <strong>périodique</strong> à partir d'un certain rang.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm">
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                    <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✓ Exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( \frac{22}{7} \), \( \frac{1}{3} =
+                        0{,}\overline{3} \), \( 0{,}75 = \frac{3}{4} \), \( -5 = \frac{-5}{1} \)</span>
+                </div>
+                <div class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                    <span class="text-rose-700 dark:text-rose-300 font-semibold">✗ Contre-exemples :</span>
+                    <span class="text-slate-600 dark:text-slate-400 ml-1">\( \sqrt{2} \), \( \pi \), \( e \), \(
+                        \sqrt{3} \)</span>
+                </div>
+            </div>
+
+            <div
+                class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300 mt-3">
+                <span class="font-bold text-blue-700 dark:text-blue-300">Chaîne d'inclusion :</span> \( \mathbb{N}
+                \subset \mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q} \subset \mathbb{R} \)
+            </div>
+        </div>
+    </div>
+
+    <!-- 1.5 R -->
+    <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+            1.5 Nombres réels — \( \mathbb{R} \)
+        </h3>
+    
+        <div class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-3">
+            <p class="text-sm font-bold text-amber-700 dark:text-amber-300 mb-1">📖 Histoire</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400">
+                La notion de nombre réel émerge progressivement pour combler les « trous » laissés par les rationnels.
+                Richard Dedekind (1831-1916) et Georg Cantor (1845-1918) en donnent les premières constructions rigoureuses
+                au XIXᵉ siècle. Le symbole \( \mathbb{R} \) vient de l'allemand <em>Reelle Zahlen</em> (nombres réels).
+            </p>
+        </div>
+    
+        <div class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                \( \mathbb{R} \) est l'ensemble de <strong>tous les nombres</strong> que l'on peut placer sur une droite
+                graduée.
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center mt-2">
+                \( \mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q}) \)
+            </p>
+            <p class="text-xs text-slate-400 text-center mt-1">
+                Les réels sont l'union des rationnels et des irrationnels. Ces deux sous-ensembles sont
+                <strong>disjoints</strong>.
+            </p>
+        </div>
+    
+        <p class="text-slate-600 dark:text-slate-300 text-sm mb-3 font-bold">🔍 Caractérisation :</p>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3">
+            Un nombre réel possède un développement décimal <strong>illimité</strong> (fini ou infini, périodique ou non).
+            Chaque point de la droite réelle correspond à un unique réel.
+        </p>
+    
+        <div class="grid grid-cols-2 gap-3 text-sm">
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✓ Exemples :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( 5 \in \mathbb{R} \), \( \frac{1}{3} \in \mathbb{R}
+                    \), \( \pi \in \mathbb{R} \), \( \sqrt{2} \in \mathbb{R} \)</span>
+            </div>
+            <div class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                <span class="text-rose-700 dark:text-rose-300 font-semibold">✗ Contre-exemples :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">Les nombres complexes : \( i \notin \mathbb{R} \), \(
+                    2+3i \notin \mathbb{R} \)</span>
+            </div>
+        </div>
+    
+        <div
+            class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300 mt-3">
+            <span class="font-bold text-blue-700 dark:text-blue-300">Chaîne complète :</span> \( \mathbb{N} \subset
+            \mathbb{Z} \subset \mathbb{D} \subset \mathbb{Q} \subset \mathbb{R} \)
+        </div>
+    
+        <div
+            class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
+            <span class="font-bold text-red-600 dark:text-red-400">⚠️ Piège :</span> Tous les nombres manipulés au lycée
+            sont des réels.
+            Mais \( \mathbb{R} \) n'est pas « le plus grand » ensemble : il existe les nombres <strong>complexes</strong> \(
+            \mathbb{C} \)
+            (avec \( i^2 = -1 \)) qui contiennent \( \mathbb{R} \) et bien d'autres nombres.
+        </div>
+    
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3 text-sm">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">📐 Intervalles de \( \mathbb{R} \)</p>
+                <p class="text-slate-600 dark:text-slate-400">
+                    \( [a,b] = \{x \in \mathbb{R} \mid a \leqslant x \leqslant b\} \) (fermé)<br>
+                    \( ]a,b[ = \{x \in \mathbb{R} \mid a < x < b\} \) (ouvert)<br>
+                        \( ]-\infty, a] = \{x \in \mathbb{R} \mid x \leqslant a\} \)
+                </p>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">🔢 Densité</p>
+                <p class="text-slate-600 dark:text-slate-400">
+                    Entre deux réels distincts, il existe une <strong>infinité</strong> de rationnels
+                    <strong>et</strong> une infinité d'irrationnels.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCHÉMA RÉCAPITULATIF -->
+    <div
+        class="my-10 p-6 bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm text-center">
+        <p class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-4">Vue d'ensemble des inclusions</p>
+        <div class="flex justify-center items-center gap-2 md:gap-4 font-mono text-xs md:text-sm flex-wrap">
+            <span
+                class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600">\(
+                \mathbb{N} \)</span>
+            <span class="text-slate-400">⊂</span>
+            <span
+                class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600">\(
+                \mathbb{Z} \)</span>
+            <span class="text-slate-400">⊂</span>
+            <span
+                class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600">\(
+                \mathbb{D} \)</span>
+            <span class="text-slate-400">⊂</span>
+            <span class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] px-4 py-2 rounded-full font-bold">\(
+                \mathbb{Q} \)</span>
+            <span class="text-slate-400">⊂</span>
+            <span
+                class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600">\(
+                \mathbb{R} \)</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-4">Les irrationnels (\( \mathbb{R} \setminus \mathbb{Q} \)) sont dans \(
+            \mathbb{R} \) mais hors de \( \mathbb{Q} \).</p>
+    </div>
+
+    <!-- TABLEAU RÉCAPITULATIF DES ENSEMBLES -->
+    <div class="my-8 overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+            <thead>
+                <tr class="bg-slate-100 dark:bg-slate-800">
+                    <th
+                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                        Ensemble</th>
+                    <th
+                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                        Notation</th>
+                    <th
+                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                        Définition</th>
+                    <th
+                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                        Exemples</th>
+                </tr>
+            </thead>
+            <tbody class="text-slate-600 dark:text-slate-300">
+                <tr>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Naturels</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \mathbb{N} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700">Entiers positifs ou nuls</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">0, 1, 2, 3, …</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Relatifs</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \mathbb{Z} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700">Entiers positifs, négatifs ou nuls
+                    </td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">…, −2, −1, 0, 1, 2, …</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Décimaux</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \mathbb{D} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700">\( \frac{a}{10^n} \) avec \( a \in
+                        \mathbb{Z}, n \in \mathbb{N} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">3,14 ; −0,5 ; 7,0</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Rationnels</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \mathbb{Q} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700">\( \frac{a}{b} \) avec \( a \in
+                        \mathbb{Z}, b \in \mathbb{Z}^* \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \frac{1}{3} \), \(
+                        \frac{22}{7} \), −5</td>
+                </tr>
+                <tr>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Réels</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \mathbb{R} \)</td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700">Tous les nombres sur la droite réelle
+                    </td>
+                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( \pi, \sqrt{2}, e,
+                        \frac{1}{3}, 5 \)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 2 : NOMBRES RATIONNELS -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">2</span>
+        Nombres rationnels — Étude détaillée
+    </h2>
+
+    <!-- 2.1 Construction d'un rationnel -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">2.1 Construction et représentation</h3>
+
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+            Un nombre rationnel est construit comme le <strong>quotient de deux entiers</strong>.
+            Tout entier relatif est un cas particulier de rationnel (dénominateur = 1).
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-2">📐 Écriture fractionnaire</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">\( \dfrac{a}{b} \) où \( a \in \mathbb{Z} \)
+                    (numérateur) et \( b \in \mathbb{Z}^* \) (dénominateur).</p>
+                <ul class="text-xs text-slate-500 dark:text-slate-400 mt-2 space-y-1 list-disc list-inside">
+                    <li>Si \( b = 1 \) : c'est un entier relatif</li>
+                    <li>Si \( b = 10^n \) : c'est un nombre décimal</li>
+                    <li>Écriture irréductible : \( a \) et \( b \) premiers entre eux</li>
+                </ul>
+            </div>
+
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-2">🔄 Écriture décimale</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">Le développement décimal d'un rationnel est
+                    <strong>périodique</strong>.
+                </p>
+                <ul class="text-xs text-slate-500 dark:text-slate-400 mt-2 space-y-1 list-disc list-inside">
+                    <li>\( \frac{1}{3} = 0{,}\overline{3} \) (période 3)</li>
+                    <li>\( \frac{1}{7} = 0{,}\overline{142857} \) (période 142857)</li>
+                    <li>\( \frac{1}{2} = 0{,}5 \) (cas fini = période 0)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2.2 Propriétés de Q -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">2.2 Propriétés de \( \mathbb{Q} \)</h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+            <div
+                class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">➕ Addition</p>
+                <p class="text-slate-600 dark:text-slate-400">La somme de deux rationnels est un rationnel.</p>
+                <p class="font-mono text-emerald-700 dark:text-emerald-300 mt-1">\( \frac{a}{b} + \frac{c}{d} =
+                    \frac{ad+bc}{bd} \)</p>
+            </div>
+            <div
+                class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">✖️ Multiplication</p>
+                <p class="text-slate-600 dark:text-slate-400">Le produit de deux rationnels est un rationnel.</p>
+                <p class="font-mono text-emerald-700 dark:text-emerald-300 mt-1">\( \frac{a}{b} \times \frac{c}{d} =
+                    \frac{ac}{bd} \)</p>
+            </div>
+            <div
+                class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">📏 Densité</p>
+                <p class="text-slate-600 dark:text-slate-400">Entre deux rationnels distincts, il existe une infinité de
+                    rationnels.</p>
+                <p class="font-mono text-emerald-700 dark:text-emerald-300 mt-1 text-xs">\( \frac{a}{b} <
+                        \frac{a+c}{b+d} < \frac{c}{d} \)</p>
+            </div>
+        </div>
+
+        <div
+            class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mt-4">
+            <span class="font-bold text-red-600 dark:text-red-400">⚠️ Attention :</span> \( \mathbb{Q} \) est
+            <strong>dense</strong> dans \( \mathbb{R} \) mais il ne remplit pas toute la droite réelle.
+            Il existe des "trous" : les irrationnels.
+        </div>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 3 : NOMBRES IRRATIONNELS -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">3</span>
+        Nombres irrationnels — Étude détaillée
+    </h2>
+
+    <!-- 3.1 Définition -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <div>
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">3.1 Définition</h3>
+            <div class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border border-rose-200 dark:border-rose-800">
+                <p class="text-rose-700 dark:text-rose-300 font-semibold text-center">
+                    Un nombre est <strong>irrationnel</strong> s'il est réel mais non rationnel.
+                </p>
+                <p class="text-center text-slate-600 dark:text-slate-400 text-sm mt-2">
+                    \( x \in \mathbb{R} \setminus \mathbb{Q} \)
+                </p>
+                <p class="text-xs text-slate-400 mt-2 text-center">Son développement décimal est <strong>illimité et non
+                        périodique</strong>.</p>
+            </div>
+        </div>
+        <div>
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">3.2 Exemples classiques</h3>
+            <div class="grid grid-cols-3 gap-3">
+                <div
+                    class="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-lg text-center border border-slate-200 dark:border-slate-700">
+                    <p class="text-xl font-bold font-mono text-[#1E293B] dark:text-white">\( \sqrt{2} \)</p>
+                    <p class="text-[10px] text-slate-400">≈ 1.41421356…</p>
+                </div>
+                <div
+                    class="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-lg text-center border border-slate-200 dark:border-slate-700">
+                    <p class="text-xl font-bold font-mono text-[#1E293B] dark:text-white">\( \pi \)</p>
+                    <p class="text-[10px] text-slate-400">≈ 3.14159265…</p>
+                </div>
+                <div
+                    class="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-lg text-center border border-slate-200 dark:border-slate-700">
+                    <p class="text-xl font-bold font-mono text-[#1E293B] dark:text-white">\( e \)</p>
+                    <p class="text-[10px] text-slate-400">≈ 2.71828182…</p>
+                </div>
+            </div>
+            <p class="text-xs text-slate-400 mt-3 italic">Ainsi que : \( \sqrt{3}, \sqrt{5}, \sqrt{7}, \ln 2, \varphi \)
+                (nombre d'or), …</p>
+        </div>
+    </div>
+
+    <!-- 3.3 Construction géométrique de √2 -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">3.3 Construction géométrique de \( \sqrt{2} \)
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="text-sm text-slate-600 dark:text-slate-300 space-y-3">
+                <p>
+                    Considérons un <strong>carré</strong> de côté 1.
+                </p>
+                <p>
+                    D'après le <strong>théorème de Pythagore</strong>, la diagonale \( d \) vérifie :
+                </p>
+                <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
+                    \( d^2 = 1^2 + 1^2 = 2 \)
+                </p>
+                <p>
+                    Donc \( d = \sqrt{2} \).
+                </p>
+                <p>
+                    La diagonale d'un carré de côté 1 mesure exactement \( \sqrt{2} \).
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <div
+                    class="w-32 h-32 border-2 border-[#1E293B] dark:border-white relative flex items-center justify-center">
+                    <span class="absolute bottom-1 text-[10px] text-slate-400">1</span>
+                    <span class="absolute left-1 text-[10px] text-slate-400">1</span>
+                    <div
+                        class="absolute inset-0 w-full h-0.5 bg-red-400 dark:bg-red-500 top-0 left-0 origin-top-left rotate-[45deg] scale-[1.414]">
+                    </div>
+                    <span
+                        class="absolute text-xs text-red-500 dark:text-red-400 rotate-[45deg] translate-x-16 translate-y-4">\(
+                        \sqrt{2} \)</span>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="mt-4 p-3 bg-amber-50 dark:bg-amber-950/20 rounded-lg border border-amber-200 dark:border-amber-800 text-sm text-slate-600 dark:text-slate-400">
+            <span class="font-bold text-amber-700 dark:text-amber-300">📖 Historique :</span>
+            Cette construction montre que \( \sqrt{2} \) existe géométriquement, même s'il ne peut pas s'écrire comme
+            une fraction.
+            Les Pythagoriciens (Vᵉ siècle av. J.-C.) furent troublés par cette découverte qui remettait en cause leur
+            vision
+            "tout est nombre" (entendu comme rapport d'entiers).
+        </div>
+    </div>
+
+    <!-- 3.4 Irrationalité de √2 -->
+    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">3.4 Démonstration de l'irrationalité de \(
+        \sqrt{2} \)</h3>
+
+    <div
+        class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 shadow-sm mb-8">
+        <div class="text-center mb-6">
+            <span
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Théorème</span>
+            <p class="text-xl font-bold text-[#1E293B] dark:text-white mt-3">
+                \( \sqrt{2} \notin \mathbb{Q} \)
+            </p>
+        </div>
+
+        <p class="text-sm font-bold text-slate-500 dark:text-slate-400 mb-4 uppercase tracking-wider">Démonstration par
+            l'absurde</p>
+
+        <div class="space-y-4 text-sm text-slate-700 dark:text-slate-300">
+            <!-- Étape 1 -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-l-4 border-[#1E293B] dark:border-white">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">① Hypothèse</p>
+                <p>Supposons \( \sqrt{2} \in \mathbb{Q} \). Alors il existe deux entiers \( a \) et \( b \neq 0 \),
+                    <strong>premiers entre eux</strong>, tels que :
+                </p>
+                <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white mt-2">\( \sqrt{2} = \dfrac{a}{b}
+                    \)</p>
+                <p class="text-xs text-slate-400 mt-1">(On peut toujours réduire une fraction pour que le numérateur et
+                    le dénominateur soient premiers entre eux.)</p>
+            </div>
+
+            <!-- Étape 2 -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-l-4 border-[#1E293B] dark:border-white">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">② Élévation au carré</p>
+                <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">\( 2 = \dfrac{a^2}{b^2} \iff a^2
+                    = 2b^2 \)</p>
+                <p class="mt-2">Ainsi, \( a^2 \) est un nombre <strong>pair</strong> (car égal à \( 2 \times b^2 \)).
+                </p>
+            </div>
+
+            <!-- Étape 3 -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-l-4 border-[#1E293B] dark:border-white">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">③ Parité de \( a \)</p>
+                <p>Si le carré d'un entier est pair, alors cet entier est lui-même pair.</p>
+                <div
+                    class="p-2 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 mt-2 text-xs">
+                    <span class="font-bold">Justification :</span> Si \( a \) était impair, \( a = 2k+1 \), alors \( a^2
+                    = 4k^2 + 4k + 1 = 2(2k^2+2k) + 1 \) serait impair.
+                </div>
+                <p class="mt-2">Donc \( a \) est pair : on peut écrire \( a = 2k \) avec \( k \in \mathbb{Z} \).</p>
+            </div>
+
+            <!-- Étape 4 -->
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-l-4 border-[#1E293B] dark:border-white">
+                <p class="font-bold text-[#1E293B] dark:text-white mb-1">④ Substitution</p>
+                <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
+                    \( (2k)^2 = 2b^2 \iff 4k^2 = 2b^2 \iff b^2 = 2k^2 \)
+                </p>
+                <p class="mt-2">Donc \( b^2 \) est pair, et par conséquent \( b \) est également <strong>pair</strong>.
+                </p>
+            </div>
+
+            <!-- Contradiction -->
+            <div
+                class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-300 dark:border-rose-700 text-center">
+                <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">⚠️ Contradiction</p>
+                <p class="text-rose-700 dark:text-rose-300 mt-1">
+                    \( a \) et \( b \) sont tous les deux pairs → ils admettent 2 comme diviseur commun.<br>
+                    Ils ne sont donc <strong>pas premiers entre eux</strong>, ce qui contredit l'hypothèse initiale.
+                </p>
+            </div>
+
+            <!-- Conclusion -->
+            <div
+                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-300 dark:border-emerald-700 text-center">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Conclusion</p>
+                <p class="text-emerald-700 dark:text-emerald-300 mt-1">
+                    L'hypothèse « \( \sqrt{2} \in \mathbb{Q} \) » conduit à une contradiction.<br>
+                    Elle est donc fausse : <span class="font-bold">\( \sqrt{2} \) est irrationnel.</span> ∎
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 4 : LES NOMBRES RÉELS -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">4</span>
+        L'ensemble des nombres réels — \( \mathbb{R} \)
+    </h2>
+
+    <div class="space-y-6">
+        <!-- 4.1 Définition -->
+        <div class="p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">4.1 Qu'est-ce que \( \mathbb{R} \) ?</h3>
+
+            <div
+                class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+                <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                    <strong>\( \mathbb{R} \)</strong> est l'ensemble de <strong>tous les nombres</strong> que l'on peut
+                    placer sur une droite graduée.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">📐 Vision géométrique</p>
+                    <p class="text-slate-600 dark:text-slate-400">
+                        Chaque point d'une droite graduée correspond à un unique nombre réel, et réciproquement.
+                        On parle de <strong>droite réelle</strong>.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">🔢 Décomposition</p>
+                    <p class="text-slate-600 dark:text-slate-400">
+                        \( \mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q}) \)
+                    </p>
+                    <p class="text-xs text-slate-400 mt-1">
+                        Les réels sont l'union des rationnels et des irrationnels.
+                        Ces deux ensembles sont <strong>disjoints</strong> : un nombre ne peut pas être à la fois
+                        rationnel et irrationnel.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4.2 Propriétés de R -->
+        <div class="p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">4.2 Propriétés fondamentales de \(
+                \mathbb{R} \)</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-2">🔒 Complétude</p>
+                    <p class="text-slate-600 dark:text-slate-400">
+                        Contrairement à \( \mathbb{Q} \), la droite réelle n'a pas de "trous".
+                        Toute suite de Cauchy converge dans \( \mathbb{R} \).
+                    </p>
+                </div>
+                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-2">📏 Ordre total</p>
+                    <p class="text-slate-600 dark:text-slate-400">
+                        Pour deux réels \( x \) et \( y \), on a toujours \( x < y \), \( x=y \) ou \( x> y \).
+                            L'ordre est compatible avec les opérations.
+                    </p>
+                </div>
+                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-2">🔗 Intervalles</p>
+                    <p class="text-slate-600 dark:text-slate-400">
+                        \( [a,b] = \{x \in \mathbb{R} \mid a \leqslant x \leqslant b\} \)<br>
+                        \( ]a,b[ = \{x \in \mathbb{R} \mid a < x < b\} \) </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4.3 Arbre des ensembles -->
+        <div
+            class="p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 text-center">
+            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">4.3 Arborescence complète des ensembles
+                numériques</h3>
+            <div class="flex flex-col items-center gap-3 font-mono text-sm">
+                <div class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] px-6 py-2 rounded-full font-bold">
+                    \( \mathbb{R} \) — Réels</div>
+                <div class="h-4 w-0.5 bg-slate-400"></div>
+                <div class="flex gap-8">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600">
+                            \( \mathbb{Q} \) — Rationnels</div>
+                        <div class="text-[10px] text-slate-400 mt-1">Quotients d'entiers</div>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="bg-rose-100 dark:bg-rose-950/30 px-4 py-2 rounded-full border border-rose-300 dark:border-rose-700">
+                            Irrrationnels</div>
+                        <div class="text-[10px] text-slate-400 mt-1">\( \sqrt{2}, \pi, e, \ldots \)</div>
+                    </div>
+                </div>
+                <div class="h-4 w-0.5 bg-slate-400"></div>
+                <div class="flex gap-6">
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="bg-slate-100 dark:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-xs">
+                            \( \mathbb{D} \)</div>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div
+                            class="bg-slate-100 dark:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-xs">
+                            \( \mathbb{Q} \setminus \mathbb{D} \)</div>
+                        <div class="text-[10px] text-slate-400">ex: \( \frac{1}{3} \)</div>
+                    </div>
+                </div>
+                <div class="h-4 w-0.5 bg-slate-400"></div>
+                <div class="flex gap-6">
+                    <div
+                        class="bg-slate-100 dark:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-xs">
+                        \( \mathbb{Z} \)</div>
+                    <div
+                        class="bg-slate-100 dark:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-xs">
+                        \( \mathbb{D} \setminus \mathbb{Z} \)</div>
+                </div>
+                <div class="h-4 w-0.5 bg-slate-400"></div>
+                <div
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-600 text-xs">
+                    \( \mathbb{N} \)</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 5 : RAPPELS DE CALCULS DANS R -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">5</span>
+        Rappels de calculs dans \( \mathbb{R} \)
+    </h2>
+
+    <!-- 5.1 Quotients -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">5.1 Quotients</h3>
+
+        <div
+            class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                Pour \( a \in \mathbb{R} \) et \( b \in \mathbb{R}^* \), le <strong>quotient</strong> de \( a \) par \(
+                b \) est le nombre \( \dfrac{a}{b} \) tel que \( b \times \dfrac{a}{b} = a \).
+            </p>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-4">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Égalité :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \dfrac{a}{b} = \dfrac{c}{d} \iff ad = bc \)
+                    (produits en croix)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Addition :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \dfrac{a}{b} + \dfrac{c}{d} = \dfrac{ad + bc}{bd}
+                    \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Multiplication :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \dfrac{a}{b} \times \dfrac{c}{d} = \dfrac{ac}{bd}
+                    \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Division :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \dfrac{\frac{a}{b}}{\frac{c}{d}} = \dfrac{a}{b}
+                    \times \dfrac{d}{c} = \dfrac{ad}{bc} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Opposé :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( -\dfrac{a}{b} = \dfrac{-a}{b} = \dfrac{a}{-b}
+                    \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Inverse :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \left(\dfrac{a}{b}\right)^{-1} = \dfrac{b}{a} \) (si
+                    \( a \neq 0 \))</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Exemple 1 :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( \dfrac{2}{3} + \dfrac{1}{4} = \dfrac{8}{12} +
+                    \dfrac{3}{12} = \dfrac{11}{12} \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Exemple 2 :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( \dfrac{\frac{3}{5}}{\frac{2}{7}} = \dfrac{3}{5}
+                    \times \dfrac{7}{2} = \dfrac{21}{10} \)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5.2 Puissances d'un nombre -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">5.2 Puissances d'un nombre</h3>
+
+        <div
+            class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                Pour \( a \in \mathbb{R} \) et \( n \in \mathbb{N}^* \) : \( a^n = \underbrace{a \times a \times \cdots
+                \times a}_{n \text{ facteurs}} \)
+            </p>
+            <p class="text-xs text-slate-400 text-center mt-1">
+                Par convention : \( a^0 = 1 \) (pour \( a \neq 0 \)) et \( a^1 = a \).
+            </p>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés (pour \( a, b \in \mathbb{R}^* \)
+            et \( m, n \in \mathbb{Z} \))</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-4">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Produit :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( a^m \times a^n = a^{m+n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Quotient :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \dfrac{a^m}{a^n} = a^{m-n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Puissance de puissance :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( (a^m)^n = a^{m \times n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Puissance d'un produit :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( (a \times b)^n = a^n \times b^n \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Puissance d'un quotient :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \left(\dfrac{a}{b}\right)^n = \dfrac{a^n}{b^n}
+                    \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Exposant négatif :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( a^{-n} = \dfrac{1}{a^n} \)</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( 2^3 \times 2^4 = 2^7 = 128 \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( (3^2)^3 = 3^6 = 729 \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( 5^{-2} = \dfrac{1}{5^2} = \dfrac{1}{25}
+                    \)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5.3 Puissances de 10 -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">5.3 Puissances de 10</h3>
+
+        <div
+            class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                Pour \( n \in \mathbb{N}^* \) : \( 10^n = \underbrace{10 \times 10 \times \cdots \times 10}_{n \text{
+                facteurs}} = 1\underbrace{00\ldots0}_{n \text{ zéros}} \)
+            </p>
+            <p class="text-xs text-slate-400 text-center mt-1">
+                \( 10^{-n} = \dfrac{1}{10^n} = 0{,}\underbrace{00\ldots0}_{n-1 \text{ zéros}}1 \)
+            </p>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-4">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">\( 10^m \times 10^n = 10^{m+n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">\( \dfrac{10^m}{10^n} = 10^{m-n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">\( (10^m)^n = 10^{m \times n} \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">\( 10^{-n} = \dfrac{1}{10^n} \)</span>
+            </div>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">✍️ Notation scientifique</p>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-3">
+            Tout nombre réel non nul peut s'écrire sous la forme \( a \times 10^n \) avec \( a \in [1, 10[ \) et \( n
+            \in \mathbb{Z} \).
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Exemple :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( 345\,000 = 3{,}45 \times 10^5 \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Exemple :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( 0{,}000\,72 = 7{,}2 \times 10^{-4} \)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5.4 Racine carrée et valeur absolue -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+        <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-4">5.4 Racine carrée et valeur absolue</h3>
+
+        <!-- Racine carrée -->
+        <div
+            class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Racine carrée — Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                Pour \( a \geqslant 0 \), \( \sqrt{a} \) est l'unique nombre <strong>positif ou nul</strong> dont le
+                carré vaut \( a \) :
+                \( \sqrt{a} \geqslant 0 \) et \( (\sqrt{a})^2 = a \)
+            </p>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés de la racine carrée</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-4">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Produit :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \sqrt{a \times b} = \sqrt{a} \times \sqrt{b} \) (\(
+                    a,b \geqslant 0 \))</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Quotient :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \sqrt{\dfrac{a}{b}} = \dfrac{\sqrt{a}}{\sqrt{b}} \)
+                    (\( a \geqslant 0, b > 0 \))</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Carré :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \sqrt{a^2} = |a| \) (valeur absolue !)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Simplification :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \sqrt{a^2 \times b} = a\sqrt{b} \) (si \( a
+                    \geqslant 0 \))</span>
+            </div>
+        </div>
+
+        <div
+            class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mb-4">
+            <span class="font-bold text-red-600 dark:text-red-400">⚠️ Attention :</span>
+            \( \sqrt{a + b} \neq \sqrt{a} + \sqrt{b} \) en général ! Par exemple : \( \sqrt{9 + 16} = \sqrt{25} = 5 \)
+            mais \( \sqrt{9} + \sqrt{16} = 3 + 4 = 7 \).
+        </div>
+
+        <!-- Valeur absolue -->
+        <div
+            class="p-4 bg-slate-100 dark:bg-slate-800/50 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
+            <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Valeur absolue — Définition</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                Pour \( x \in \mathbb{R} \), \( |x| = \begin{cases} x & \text{si } x \geqslant 0 \\ -x & \text{si } x <
+                    0 \end{cases} \) </p>
+                    <p class="text-xs text-slate-400 text-center mt-1">
+                        La valeur absolue représente la <strong>distance</strong> de \( x \) à 0 sur la droite réelle.
+                    </p>
+        </div>
+
+        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés de la valeur absolue</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Positivité :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( |x| \geqslant 0 \) et \( |x| = 0 \iff x = 0
+                    \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Symétrie :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( |-x| = |x| \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Produit :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( |x \times y| = |x| \times |y| \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Quotient :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \left|\dfrac{x}{y}\right| = \dfrac{|x|}{|y|} \) (\(
+                    y \neq 0 \))</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Inégalité triangulaire :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( |x + y| \leqslant |x| + |y| \)</span>
+            </div>
+            <div class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                <span class="font-bold text-[#1E293B] dark:text-white">Lien avec racine :</span>
+                <span class="text-slate-600 dark:text-slate-400">\( \sqrt{x^2} = |x| \)</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm mt-4">
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( | -5 | = 5 \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( \sqrt{(-7)^2} = | -7 | = 7 \)</span>
+            </div>
+            <div
+                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Ex :</span>
+                <span class="text-slate-600 dark:text-slate-400 ml-1">\( |3 \times (-4)| = |3| \times |-4| = 12
+                    \)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================================== -->
+    <!-- SECTION 6 : EXERCICES -->
+    <!-- ================================================================================== -->
+    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+        <span
+            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">6</span>
+        Exercices d'application
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">1</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Classification</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Indiquer le plus petit ensemble (\(
+                        \mathbb{N}, \mathbb{Z}, \mathbb{D}, \mathbb{Q}, \mathbb{R} \)) auquel appartient chaque nombre.
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3 font-mono text-sm mt-2">
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    -4 \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    \frac{5}{2} \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    \sqrt{16} \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    \frac{7}{3} \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    \pi \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    \sqrt{8} \)</span>
+                <span
+                    class="bg-slate-100 dark:bg-slate-700 px-4 py-2 rounded-full border border-slate-200 dark:border-slate-600">\(
+                    0{,}\overline{6} \)</span>
+            </div>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-1.5 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( -4 \in \mathbb{Z} \) (entier relatif, pas
+                        naturel car négatif)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \frac{5}{2} = 2{,}5 \in \mathbb{D} \) (nombre
+                        fini de décimales)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \sqrt{16} = 4 \in \mathbb{N} \) (entier
+                        naturel)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \frac{7}{3} = 2{,}\overline{3} \in \mathbb{Q}
+                        \) (rationnel non décimal, période infinie)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \pi \in \mathbb{R} \setminus \mathbb{Q} \)
+                        (irrationnel célèbre)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( \sqrt{8} = 2\sqrt{2} \in \mathbb{R} \setminus
+                        \mathbb{Q} \) (produit d'un entier par un irrationnel)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">✅ \( 0{,}\overline{6} = \frac{2}{3} \in \mathbb{Q}
+                        \) (rationnel : développement périodique)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">2</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Simplification de radicaux</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Simplifier les expressions suivantes en
+                        utilisant les propriétés des racines carrées.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                <p>a) \( A = \sqrt{48} + \sqrt{12} - \sqrt{27} \)</p>
+                <p>b) \( B = \sqrt{75} \times \sqrt{3} \)</p>
+                <p>c) \( C = \sqrt{18} + \sqrt{50} - \sqrt{8} \)</p>
+                <p>d) \( D = \sqrt{45} - \sqrt{20} + \sqrt{125} \)</p>
+            </div>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Décomposons chaque terme :</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{48} = \sqrt{16 \times 3} = 4\sqrt{3}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{27} = \sqrt{9 \times 3} = 3\sqrt{3}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( A = 4\sqrt{3} + 2\sqrt{3} - 3\sqrt{3} =
+                        \mathbf{3\sqrt{3}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-2"><strong>b)</strong> \( B = \sqrt{75 \times 3}
+                        = \sqrt{225} = \mathbf{15} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-2"><strong>c)</strong> Décomposons :</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{18} = \sqrt{9 \times 2} = 3\sqrt{2}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{8} = \sqrt{4 \times 2} = 2\sqrt{2}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( C = 3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2} =
+                        \mathbf{6\sqrt{2}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-2"><strong>d)</strong> Décomposons :</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{45} = \sqrt{9 \times 5} = 3\sqrt{5}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{20} = \sqrt{4 \times 5} = 2\sqrt{5}
+                        \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( \sqrt{125} = \sqrt{25 \times 5} =
+                        5\sqrt{5} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( D = 3\sqrt{5} - 2\sqrt{5} + 5\sqrt{5} =
+                        \mathbf{6\sqrt{5}} \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">3</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Calculs avec les puissances</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Simplifier les expressions suivantes.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                <p>a) \( A = 2^3 \times 2^5 \)</p>
+                <p>b) \( B = \dfrac{5^7}{5^3} \)</p>
+                <p>c) \( C = (3^2)^4 \)</p>
+                <p>d) \( D = 4^{-2} \times 4^5 \)</p>
+                <p>e) \( E = \dfrac{10^6 \times 10^{-2}}{10^3} \)</p>
+            </div>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( A = 2^{3+5} = 2^8 =
+                        \mathbf{256} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( B = 5^{7-3} = 5^4 =
+                        \mathbf{625} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( C = 3^{2 \times 4} = 3^8 =
+                        \mathbf{6\,561} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( D = 4^{-2+5} = 4^3 =
+                        \mathbf{64} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( E =
+                        \dfrac{10^{6+(-2)}}{10^3} = \dfrac{10^4}{10^3} = 10^{4-3} = 10^1 = \mathbf{10} \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">4</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Valeur absolue et racine carrée</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Calculer les expressions suivantes.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                <p>a) \( A = | -7 | + | 3 | \)</p>
+                <p>b) \( B = \sqrt{(-9)^2} \)</p>
+                <p>c) \( C = | 2 - 5 | \)</p>
+                <p>d) \( D = \sqrt{(3 - \pi)^2} \)</p>
+            </div>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( | -7 | = 7 \) et \( | 3 | =
+                        3 \), donc \( A = 7 + 3 = \mathbf{10} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \sqrt{(-9)^2} = | -9 | =
+                        \mathbf{9} \) (ne pas oublier la valeur absolue !)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( 2 - 5 = -3 \), donc \( | 2
+                        - 5 | = | -3 | = \mathbf{3} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( 3 - \pi \approx
+                        -0{,}14159... < 0 \), donc \( \sqrt{(3-\pi)^2}=|3-\pi|=\pi - 3=\mathbf{\pi - 3} \)</p>
+                            <p class="text-emerald-700 dark:text-emerald-300 text-xs italic mt-1">Car \( \pi \approx
+                                3{,}14 > 3 \), donc \( 3 - \pi \) est négatif.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">5</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Démonstration guidée</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Démontrer que \( \sqrt{3} \) est irrationnel
+                        en s'inspirant de la preuve pour \( \sqrt{2} \).</p>
+                </div>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300 ml-9 mb-3">
+                <strong>Indication :</strong> Si \( a^2 \) est divisible par 3, alors \( a \) est divisible par 3.
+            </p>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>Étape 1 — Hypothèse :</strong> Supposons
+                        \( \sqrt{3} = \dfrac{a}{b} \) avec \( a, b \in \mathbb{Z}^* \) premiers entre eux.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>Étape 2 — Élévation au carré :</strong> \(
+                        3 = \dfrac{a^2}{b^2} \iff a^2 = 3b^2 \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">Donc \( a^2 \) est <strong>divisible par
+                            3</strong>.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>Étape 3 — Parité modulo 3 :</strong> Si \(
+                        a^2 \) est divisible par 3, alors \( a \) est divisible par 3. Posons \( a = 3k \) (\( k \in
+                        \mathbb{Z} \)).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>Étape 4 — Substitution :</strong> \(
+                        (3k)^2 = 3b^2 \iff 9k^2 = 3b^2 \iff b^2 = 3k^2 \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">Ainsi \( b^2 \) est divisible par 3, donc \( b \)
+                        est aussi divisible par 3.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>Contradiction :</strong> \( a \) et \( b
+                        \) sont tous les deux divisibles par 3 → ils ne sont pas premiers entre eux.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 font-bold">✅ Conclusion : \( \sqrt{3} \notin
+                        \mathbb{Q} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 6 -->
+        <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-3 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">6</span>
+                <div>
+                    <h3 class="font-bold text-[#1E293B] dark:text-white">Notation scientifique</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Écrire les nombres suivants en notation
+                        scientifique.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                <p>a) \( 45\,000\,000 \)</p>
+                <p>b) \( 0{,}000\,003\,2 \)</p>
+                <p>c) \( 789 \times 10^4 \)</p>
+                <p>d) \( 0{,}056 \times 10^{-3} \)</p>
+            </div>
+
+            <details class="mt-4 group">
+                <summary
+                    class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
+                    <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                        Afficher le corrigé</span>
+                    <span
+                        class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 45\,000\,000 =
+                        \mathbf{4{,}5 \times 10^7} \) (on décale la virgule de 7 rangs vers la gauche)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( 0{,}000\,003\,2 =
+                        \mathbf{3{,}2 \times 10^{-6}} \) (on décale la virgule de 6 rangs vers la droite)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( 789 \times 10^4 = 7{,}89
+                        \times 10^2 \times 10^4 = \mathbf{7{,}89 \times 10^6} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( 0{,}056 \times 10^{-3} =
+                        5{,}6 \times 10^{-2} \times 10^{-3} = \mathbf{5{,}6 \times 10^{-5}} \)</p>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- MÉMENTO FINAL -->
+    <div
+        class="mt-12 p-6 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Rationnel</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \frac{a}{b} \) avec \( b \neq 0 \)<br>Développement
+                    périodique</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Irrationnel</p>
+                <p class="text-slate-500 dark:text-slate-400">Développement infini<br>non périodique</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Inclusions</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \mathbb{N} \subset \mathbb{Z} \subset \mathbb{D}
+                    \subset \mathbb{Q} \subset \mathbb{R} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Absurde</p>
+                <p class="text-slate-500 dark:text-slate-400">Supposer le contraire<br>→ contradiction</p>
+            </div>
+        </div>
+    </div>
+
+</div>
