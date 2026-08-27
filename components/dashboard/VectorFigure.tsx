@@ -1,224 +1,244 @@
 // components/dashboard/VectorFigure.tsx
-'use client';
+"use client";
 
-import React from 'react';
+import React, { useId } from "react";
 
-interface VectorFigureProps {
-    type: 'coordinates' | 'triangle' | 'parallelogram' | 'vector-sum';
-    points?: { label: string; x: number; y: number }[];
-    vectors?: { from: string; to: string; label?: string }[];
-    width?: number;
-    height?: number;
+interface Point {
+  label: string;
+  x: number;
+  y: number;
 }
 
+interface VectorDef {
+  from: string;
+  to: string;
+  label?: string;
+  color?: string;
+}
+
+interface VectorFigureProps {
+  type: "coordinates" | "triangle" | "parallelogram" | "vector-sum";
+  points?: Point[];
+  vectors?: VectorDef[];
+  width?: number;
+  height?: number;
+}
+
+// Palette pour différencier visuellement plusieurs vecteurs
+const DEFAULT_COLORS = ["#F59E0B", "#3B82F6", "#10B981", "#EF4444", "#8B5CF6"];
+
+// Convertit \vec{u} -> u⃗ (lettre + flèche combinante) pour un affichage lisible
+// sans dépendre de KaTeX à l'intérieur du SVG.
+function formatLabel(label: string): string {
+  return label.replace(/\\vec\{([^}]*)\}/g, (_, inner: string) =>
+    inner
+      .split("")
+      .map((c) => (/[a-zA-Z]/.test(c) ? `${c}\u20D7` : c))
+      .join(""),
+  );
+}
+
+const PRESETS: Record<
+  Exclude<VectorFigureProps["type"], "coordinates">,
+  { points: Point[]; vectors: VectorDef[] }
+> = {
+  triangle: {
+    points: [
+      { label: "A", x: -2, y: -1 },
+      { label: "B", x: 3, y: -1.5 },
+      { label: "C", x: 0, y: 2.5 },
+    ],
+    vectors: [
+      { from: "A", to: "B", label: "\\vec{u}" },
+      { from: "B", to: "C", label: "\\vec{v}" },
+      { from: "A", to: "C", label: "\\vec{u}+\\vec{v}" },
+    ],
+  },
+  parallelogram: {
+    points: [
+      { label: "A", x: -2, y: -1 },
+      { label: "B", x: 2, y: -1 },
+      { label: "D", x: -3, y: 2 },
+      { label: "C", x: 1, y: 2 },
+    ],
+    vectors: [
+      { from: "A", to: "B", label: "\\vec{u}" },
+      { from: "A", to: "D", label: "\\vec{v}" },
+      { from: "A", to: "C", label: "\\vec{u}+\\vec{v}" },
+    ],
+  },
+  "vector-sum": {
+    points: [
+      { label: "A", x: -2, y: 0 },
+      { label: "B", x: 0, y: 0 },
+      { label: "C", x: 1, y: 2 },
+      { label: "D", x: -1, y: 2 },
+    ],
+    vectors: [
+      { from: "A", to: "B", label: "\\vec{u}" },
+      { from: "B", to: "C", label: "\\vec{v}" },
+      { from: "A", to: "C", label: "\\vec{u}+\\vec{v}" },
+    ],
+  },
+};
+
 export default function VectorFigure({
-    type,
-    points = [],
-    vectors = [],
-    width = 400,
-    height = 300
+  type,
+  points: pointsProp = [],
+  vectors: vectorsProp = [],
+  width = 400,
+  height = 300,
 }: VectorFigureProps) {
-    // Pour simplifier, on va utiliser du SVG pour dessiner les figures
-    const renderFigure = () => {
-        switch (type) {
-            case 'coordinates':
-                return renderCoordinates();
-            case 'triangle':
-                return renderTriangle();
-            case 'parallelogram':
-                return renderParallelogram();
-            case 'vector-sum':
-                return renderVectorSum();
-            default:
-                return renderCoordinates();
-        }
-    };
+  // id unique par instance -> évite les collisions de <marker id="arrowhead">
+  // quand plusieurs figures sont affichées sur la même page.
+  const uid = useId().replace(/[:]/g, "");
+  const arrowId = `arrowhead-${uid}`;
 
-    const renderCoordinates = () => {
-        const xMin = -5, xMax = 5, yMin = -4, yMax = 4;
-        const scale = 40;
-        const centerX = width / 2;
-        const centerY = height / 2;
+  const isCoordinates = type === "coordinates";
+  const pts: Point[] = isCoordinates ? pointsProp : PRESETS[type].points;
+  const vecs: VectorDef[] = isCoordinates ? vectorsProp : PRESETS[type].vectors;
 
-        return (
-            <svg width={width} height={height} className="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                {/* Grille */}
-                <g stroke="#e2e8f0" strokeWidth="0.5">
-                    {Array.from({ length: 11 }, (_, i) => i - 5).map(i => (
-                        <line key={`v-${i}`} x1={centerX + i * scale} y1={20} x2={centerX + i * scale} y2={height - 20} />
-                    ))}
-                    {Array.from({ length: 9 }, (_, i) => i - 4).map(i => (
-                        <line key={`h-${i}`} x1={20} y1={centerY - i * scale} x2={width - 20} y2={centerY - i * scale} />
-                    ))}
-                </g>
+  const scale = isCoordinates ? 40 : 50;
+  const centerX = width / 2;
+  const centerY = height / 2;
 
-                {/* Axes */}
-                <g stroke="#1E293B" strokeWidth="2">
-                    <line x1={20} y1={centerY} x2={width - 20} y2={centerY} />
-                    <line x1={centerX} y1={20} x2={centerX} y2={height - 20} />
-                </g>
+  const toSvgX = (x: number) => centerX + x * scale;
+  const toSvgY = (y: number) => centerY - y * scale;
 
-                {/* Points */}
-                {points.map((p, i) => (
-                    <g key={i}>
-                        <circle cx={centerX + p.x * scale} cy={centerY - p.y * scale} r="4" fill="#FCD34D" />
-                        <text x={centerX + p.x * scale + 8} y={centerY - p.y * scale - 8} className="text-sm font-bold fill-[#1E293B] dark:fill-white">
-                            {p.label}
-                        </text>
-                    </g>
-                ))}
+  return (
+    <svg
+      width={width}
+      height={height}
+      viewBox={`0 0 ${width} ${height}`}
+      className="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900"
+    >
+      <defs>
+        {/* Flèche : plus grande, avec un léger contour pour ressortir sur fond clair/sombre */}
+        <marker
+          id={arrowId}
+          viewBox="0 0 10 10"
+          refX="8.5"
+          refY="5"
+          markerWidth="7"
+          markerHeight="7"
+          markerUnits="userSpaceOnUse"
+          orient="auto-start-reverse"
+        >
+          <path d="M0,0 L10,5 L0,10 L2.5,5 Z" fill="currentColor" />
+        </marker>
+      </defs>
 
-                {/* Vecteurs */}
-                {vectors.map((v, i) => {
-                    const from = points.find(p => p.label === v.from);
-                    const to = points.find(p => p.label === v.to);
-                    if (!from || !to) return null;
-                    return (
-                        <g key={i}>
-                            <line
-                                x1={centerX + from.x * scale}
-                                y1={centerY - from.y * scale}
-                                x2={centerX + to.x * scale}
-                                y2={centerY - to.y * scale}
-                                stroke="#FCD34D"
-                                strokeWidth="2.5"
-                                markerEnd="url(#arrowhead)"
-                            />
-                            {v.label && (
-                                <text
-                                    x={(centerX + from.x * scale + centerX + to.x * scale) / 2 + 10}
-                                    y={(centerY - from.y * scale + centerY - to.y * scale) / 2 - 10}
-                                    className="text-sm font-bold fill-[#FCD34D]"
-                                >
-                                    {v.label}
-                                </text>
-                            )}
-                        </g>
-                    );
-                })}
+      {/* Grille */}
+      <g stroke="#e2e8f0" strokeWidth="0.5">
+        {Array.from(
+          { length: Math.round(width / scale) + 1 },
+          (_, i) => i - Math.floor(width / scale / 2),
+        ).map((i) => (
+          <line
+            key={`v-${i}`}
+            x1={centerX + i * scale}
+            y1={20}
+            x2={centerX + i * scale}
+            y2={height - 20}
+          />
+        ))}
+        {Array.from(
+          { length: Math.round(height / scale) + 1 },
+          (_, i) => i - Math.floor(height / scale / 2),
+        ).map((i) => (
+          <line
+            key={`h-${i}`}
+            x1={20}
+            y1={centerY - i * scale}
+            x2={width - 20}
+            y2={centerY - i * scale}
+          />
+        ))}
+      </g>
 
-                {/* Définition de la flèche */}
-                <defs>
-                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-                        <polygon points="0 0, 10 3.5, 0 7" fill="#FCD34D" />
-                    </marker>
-                </defs>
-            </svg>
-        );
-    };
+      {/* Axes */}
+      <g stroke="#1E293B" strokeWidth="1.5" opacity={0.6}>
+        <line x1={20} y1={centerY} x2={width - 20} y2={centerY} />
+        <line x1={centerX} y1={20} x2={centerX} y2={height - 20} />
+      </g>
 
-    const renderTriangle = () => {
-        // Triangle avec points A, B, C
-        const triPoints = [
-            { label: 'A', x: -2, y: -1 },
-            { label: 'B', x: 3, y: -1.5 },
-            { label: 'C', x: 0, y: 2.5 }
-        ];
-        const triVectors = [
-            { from: 'A', to: 'B', label: '\\vec{u}' },
-            { from: 'B', to: 'C', label: '\\vec{v}' },
-            { from: 'A', to: 'C', label: '\\vec{u}+\\vec{v}' }
-        ];
-        return renderWithPoints(triPoints, triVectors);
-    };
+      {/* Vecteurs (dessinés avant les points pour que les points restent bien visibles au-dessus) */}
+      {vecs.map((v, i) => {
+        const from = pts.find((p) => p.label === v.from);
+        const to = pts.find((p) => p.label === v.to);
+        if (!from || !to) return null;
 
-    const renderParallelogram = () => {
-        const paraPoints = [
-            { label: 'A', x: -2, y: -1 },
-            { label: 'B', x: 2, y: -1 },
-            { label: 'D', x: -3, y: 2 },
-            { label: 'C', x: 1, y: 2 }
-        ];
-        const paraVectors = [
-            { from: 'A', to: 'B', label: '\\vec{u}' },
-            { from: 'A', to: 'D', label: '\\vec{v}' },
-            { from: 'A', to: 'C', label: '\\vec{u}+\\vec{v}' }
-        ];
-        return renderWithPoints(paraPoints, paraVectors);
-    };
+        const color = v.color ?? DEFAULT_COLORS[i % DEFAULT_COLORS.length];
+        const x1 = toSvgX(from.x);
+        const y1 = toSvgY(from.y);
+        const x2 = toSvgX(to.x);
+        const y2 = toSvgY(to.y);
 
-    const renderVectorSum = () => {
-        const sumPoints = [
-            { label: 'A', x: -2, y: 0 },
-            { label: 'B', x: 0, y: 0 },
-            { label: 'C', x: 1, y: 2 },
-            { label: 'D', x: -1, y: 2 }
-        ];
-        const sumVectors = [
-            { from: 'A', to: 'B', label: '\\vec{u}' },
-            { from: 'B', to: 'C', label: '\\vec{v}' },
-            { from: 'A', to: 'C', label: '\\vec{u}+\\vec{v}' }
-        ];
-        return renderWithPoints(sumPoints, sumVectors);
-    };
+        // Racourcit légèrement la ligne pour que la pointe de la flèche
+        // ne soit pas "mangée" par le point d'arrivée.
+        const dx = x2 - x1;
+        const dy = y2 - y1;
+        const len = Math.hypot(dx, dy) || 1;
+        const shorten = 6;
+        const ex = x2 - (dx / len) * shorten;
+        const ey = y2 - (dy / len) * shorten;
 
-    const renderWithPoints = (pts: typeof points, vecs: typeof vectors) => {
-        // Utiliser les points et vecteurs passés en paramètres
-        const scale = 50;
-        const centerX = width / 2;
-        const centerY = height / 2;
+        const midX = (x1 + ex) / 2;
+        const midY = (y1 + ey) / 2;
 
         return (
-            <svg width={width} height={height} className="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                <g stroke="#e2e8f0" strokeWidth="0.5">
-                    {Array.from({ length: 11 }, (_, i) => i - 5).map(i => (
-                        <line key={`v-${i}`} x1={centerX + i * scale} y1={20} x2={centerX + i * scale} y2={height - 20} />
-                    ))}
-                    {Array.from({ length: 9 }, (_, i) => i - 4).map(i => (
-                        <line key={`h-${i}`} x1={20} y1={centerY - i * scale} x2={width - 20} y2={centerY - i * scale} />
-                    ))}
-                </g>
-
-                <g stroke="#1E293B" strokeWidth="2">
-                    <line x1={20} y1={centerY} x2={width - 20} y2={centerY} />
-                    <line x1={centerX} y1={20} x2={centerX} y2={height - 20} />
-                </g>
-
-                {pts.map((p, i) => (
-                    <g key={i}>
-                        <circle cx={centerX + p.x * scale} cy={centerY - p.y * scale} r="4" fill="#FCD34D" />
-                        <text x={centerX + p.x * scale + 8} y={centerY - p.y * scale - 8} className="text-sm font-bold fill-[#1E293B] dark:fill-white">
-                            {p.label}
-                        </text>
-                    </g>
-                ))}
-
-                {vecs.map((v, i) => {
-                    const from = pts.find(p => p.label === v.from);
-                    const to = pts.find(p => p.label === v.to);
-                    if (!from || !to) return null;
-                    return (
-                        <g key={i}>
-                            <line
-                                x1={centerX + from.x * scale}
-                                y1={centerY - from.y * scale}
-                                x2={centerX + to.x * scale}
-                                y2={centerY - to.y * scale}
-                                stroke="#FCD34D"
-                                strokeWidth="2.5"
-                                markerEnd="url(#arrowhead)"
-                            />
-                            {v.label && (
-                                <text
-                                    x={(centerX + from.x * scale + centerX + to.x * scale) / 2 + 10}
-                                    y={(centerY - from.y * scale + centerY - to.y * scale) / 2 - 10}
-                                    className="text-sm font-bold fill-[#FCD34D]"
-                                >
-                                    {v.label}
-                                </text>
-                            )}
-                        </g>
-                    );
-                })}
-
-                <defs>
-                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
-                        <polygon points="0 0, 10 3.5, 0 7" fill="#FCD34D" />
-                    </marker>
-                </defs>
-            </svg>
+          <g key={i} color={color}>
+            <line
+              x1={x1}
+              y1={y1}
+              x2={ex}
+              y2={ey}
+              stroke={color}
+              strokeWidth="3"
+              strokeLinecap="round"
+              markerEnd={`url(#${arrowId})`}
+            />
+            {v.label && (
+              <g transform={`translate(${midX + 10}, ${midY - 10})`}>
+                <rect
+                  x={-4}
+                  y={-14}
+                  width={formatLabel(v.label).length * 8 + 8}
+                  height={18}
+                  rx={4}
+                  fill="white"
+                  className="dark:fill-slate-800"
+                  opacity={0.85}
+                />
+                <text x={0} y={0} fontSize="14" fontWeight={700} fill={color}>
+                  {formatLabel(v.label)}
+                </text>
+              </g>
+            )}
+          </g>
         );
-    };
+      })}
 
-    return renderFigure();
+      {/* Points */}
+      {pts.map((p, i) => (
+        <g key={i}>
+          <circle
+            cx={toSvgX(p.x)}
+            cy={toSvgY(p.y)}
+            r="4.5"
+            fill="#1E293B"
+            stroke="white"
+            strokeWidth="1.5"
+          />
+          <text
+            x={toSvgX(p.x) + 8}
+            y={toSvgY(p.y) - 8}
+            className="text-sm font-bold fill-[#1E293B] dark:fill-white"
+          >
+            {p.label}
+          </text>
+        </g>
+      ))}
+    </svg>
+  );
 }

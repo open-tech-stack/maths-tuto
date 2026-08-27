@@ -39,7 +39,7 @@ export default function LoadingOverlay() {
           </p>
           
           <div className="w-64 h-1.5 bg-slate-800 rounded-full overflow-hidden mt-4">
-            <div className="h-full bg-gradient-to-r from-[#FCD34D] to-yellow-400 rounded-full animate-progress-bar shadow-[0_0_10px_rgba(252,211,77,0.5)]"></div>
+            <div className="h-full bg-linear-to-r from-[#FCD34D] to-yellow-400 rounded-full animate-progress-bar shadow-[0_0_10px_rgba(252,211,77,0.5)]"></div>
           </div>
         </div>
       </div>

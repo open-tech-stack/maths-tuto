@@ -54,7 +54,7 @@ export default function Sidebar({ onToggle }: { onToggle?: (expanded: boolean) =
         onClick={toggleSidebar}
       >
         {/* Effet de brillance au survol du header */}
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"></div>
+        <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-in-out"></div>
 
         <div className="flex items-center gap-3 px-4 relative z-10">
           <div className="relative">
@@ -63,7 +63,7 @@ export default function Sidebar({ onToggle }: { onToggle?: (expanded: boolean) =
             <LogoIcon className="w-10 h-10 relative z-10" />
           </div>
           {isExpanded && (
-            <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300 transition-all duration-300 whitespace-nowrap">
+            <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-linear-to-r from-white to-slate-300 transition-all duration-300 whitespace-nowrap">
               WP Maths
             </span>
           )}
@@ -92,8 +92,8 @@ export default function Sidebar({ onToggle }: { onToggle?: (expanded: boolean) =
               )}
 
               <item.icon size={20} className={clsx(
-                isExpanded ? "min-w-[20px]" : "mx-auto",
-                "transition-all duration-300 group-hover:scale-110 flex-shrink-0"
+                isExpanded ? "min-w-5" : "mx-auto",
+                "transition-all duration-300 group-hover:scale-110 shrink-0"
               )} />
 
               {isExpanded && <span className="font-medium whitespace-nowrap">{item.name}</span>}

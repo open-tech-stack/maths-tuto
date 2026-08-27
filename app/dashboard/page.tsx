@@ -6,6 +6,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import data from '@/data/cours.data.json';
 import StatCard from '@/components/dashboard/StatCard';
+import ModuleIcon from '@/components/dashboard/ModuleIcon';
 
 export default function DashboardPage() {
   const [greeting, setGreeting] = useState('Bonjour');
@@ -46,13 +47,13 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-8 p-6 md:p-8">
-
       <div className="relative overflow-hidden rounded-2xl bg-linear-to-br from-[#FCD34D]/20 via-[#FCD34D]/5 to-transparent backdrop-blur-xl border border-white/20 dark:border-slate-700/50 p-8 shadow-xl">
         <div className="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
           <div className="space-y-2">
             <div className="flex items-center gap-3 flex-wrap">
               <h1 className="text-3xl md:text-4xl font-extrabold text-[#1E293B] dark:text-white">
-                {greeting}, <span className="text-[#FCD34D]">Cher(e) Étudiant(e)</span> 👋
+                {greeting},{" "}
+                <span className="text-[#FCD34D]">Cher(e) Étudiant(e)</span> 👋
               </h1>
               <span className="flex h-3 w-3 relative">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
@@ -60,9 +61,14 @@ export default function DashboardPage() {
               </span>
             </div>
             <p className="text-slate-600 dark:text-slate-300 max-w-2xl text-sm md:text-base leading-relaxed">
-              Bienvenue au cours d&apos;appui <span className="font-bold text-[#FCD34D]">WEND-PANGA</span> chez
-              <span className="font-semibold text-[#1E293B] dark:text-white"> M. LUC</span>.
-              Découvrez nos modules complets et progressez en mathématiques à votre rythme.
+              Bienvenue au cours d&apos;appui{" "}
+              <span className="font-bold text-[#FCD34D]">WEND-PANGA</span> chez
+              <span className="font-semibold text-[#1E293B] dark:text-white">
+                {" "}
+                M. LUC
+              </span>
+              . Découvrez nos modules complets et progressez en mathématiques à
+              votre rythme.
             </p>
             <div className="flex items-center gap-4 mt-2 text-xs text-slate-500 dark:text-slate-400">
               <span className="flex items-center gap-1">
@@ -119,11 +125,11 @@ export default function DashboardPage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
         <div className="lg:col-span-2 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 shadow-xl space-y-6">
           <div className="flex justify-between items-center">
             <h2 className="font-bold text-lg text-[#1E293B] dark:text-white flex items-center gap-2">
-              <BarChart size={20} className="text-[#FCD34D]" /> Distribution des cours
+              <BarChart size={20} className="text-[#FCD34D]" /> Distribution des
+              cours
             </h2>
             <span className="text-xs font-medium text-slate-400 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-full">
               {data.classes.length} niveaux
@@ -132,30 +138,50 @@ export default function DashboardPage() {
 
           <div className="space-y-4">
             {classStats.map((stat, index) => (
-              <div key={index} className="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-xl border border-slate-100 dark:border-slate-600/50 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all">
+              <div
+                key={index}
+                className="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-xl border border-slate-100 dark:border-slate-600/50 hover:bg-slate-100 dark:hover:bg-slate-700 transition-all"
+              >
                 <div className="flex items-center justify-between mb-2">
                   <div className="flex items-center gap-3">
-                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white text-sm
-                      ${stat.label === 'Seconde' ? 'bg-yellow-500' :
-                        stat.label === 'Première' ? 'bg-green-500' : 'bg-purple-500'}`}>
+                    <div
+                      className={`w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white text-sm
+                      ${
+                        stat.label === "Seconde"
+                          ? "bg-yellow-500"
+                          : stat.label === "Première"
+                            ? "bg-green-500"
+                            : "bg-purple-500"
+                      }`}
+                    >
                       {stat.label.slice(0, 2)}
                     </div>
                     <div>
-                      <p className="font-bold text-[#1E293B] dark:text-white">{stat.label}</p>
-                      <p className="text-xs text-slate-500 dark:text-slate-400">{stat.modules} modules • {stat.chapters} chapitres</p>
+                      <p className="font-bold text-[#1E293B] dark:text-white">
+                        {stat.label}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">
+                        {stat.modules} modules • {stat.chapters} chapitres
+                      </p>
                     </div>
                   </div>
                   <div className="flex items-center gap-4 text-sm">
-                    <span className="font-bold text-[#FCD34D]">{stat.modules}</span>
+                    <span className="font-bold text-[#FCD34D]">
+                      {stat.modules}
+                    </span>
                     <span className="text-slate-400">modules</span>
                   </div>
                 </div>
                 <div className="w-full bg-slate-200 dark:bg-slate-600 rounded-full h-2 overflow-hidden">
                   <div
                     className={`h-full rounded-full transition-all duration-1000 ease-out shadow-[0_0_10px_rgba(252,211,77,0.3)]
-                      ${stat.label === 'Seconde' ? 'bg-linear-to-r from-yellow-400 to-yellow-500' :
-                        stat.label === 'Première' ? 'bg-linear-to-r from-green-400 to-green-500' :
-                          'bg-linear-to-r from-purple-400 to-purple-500'}`}
+                      ${
+                        stat.label === "Seconde"
+                          ? "bg-linear-to-r from-yellow-400 to-yellow-500"
+                          : stat.label === "Première"
+                            ? "bg-linear-to-r from-green-400 to-green-500"
+                            : "bg-linear-to-r from-purple-400 to-purple-500"
+                      }`}
                     style={{ width: `${(stat.modules / totalModules) * 100}%` }}
                   ></div>
                 </div>
@@ -167,18 +193,24 @@ export default function DashboardPage() {
         <div className="bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 shadow-xl space-y-6">
           <div className="flex justify-between items-center">
             <h2 className="font-bold text-lg text-[#1E293B] dark:text-white flex items-center gap-2">
-              <BookOpen size={20} className="text-[#FCD34D]" /> Modules disponibles
+              <BookOpen size={20} className="text-[#FCD34D]" /> Modules
+              disponibles
             </h2>
           </div>
 
           <div className="space-y-3 max-h-100 overflow-y-auto pr-1 scrollbar-thin scrollbar-thumb-slate-300 dark:scrollbar-thumb-slate-600">
             {recentModules.map((module, index) => (
-              <div key={index} className="group p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-600/50 hover:border-[#FCD34D]/50 transition-all cursor-pointer hover:shadow-md">
+              <div
+                key={index}
+                className="group p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-100 dark:border-slate-600/50 hover:border-[#FCD34D]/50 transition-all cursor-pointer hover:shadow-md"
+              >
                 <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 shrink-0 bg-[#1E293B] rounded-lg flex items-center justify-center shadow-md group-hover:shadow-[0_0_15px_rgba(252,211,77,0.2)] transition-shadow">
-                    <svg className="w-4 h-4 text-[#FCD34D] [&_path]:stroke-[2.5] [&_path]:stroke-[#FCD34D]">
-                      <use href={module.svgIcon} />
-                    </svg>
+                  <div className="w-12 h-12 shrink-0 bg-[#1E293B] rounded-xl flex items-center justify-center shadow-md group-hover:shadow-[0_0_15px_rgba(252,211,77,0.2)] transition-shadow duration-300">
+                    <ModuleIcon
+                      icon={module.svgIcon}
+                      className="w-6 h-6 text-[#FCD34D]"
+                      strokeWidth={2.5}
+                    />
                   </div>
                   <div className="flex-1 min-w-0">
                     <p className="text-sm font-semibold text-[#1E293B] dark:text-white truncate group-hover:text-[#FCD34D] transition-colors">
@@ -213,16 +245,26 @@ export default function DashboardPage() {
               <Phone size={24} className="text-[#FCD34D]" />
             </div>
             <div>
-              <h3 className="font-bold text-[#1E293B] dark:text-white">Besoin d&apos;aide ?</h3>
-              <p className="text-sm text-slate-500 dark:text-slate-400">Contactez-nous pour tout support pédagogique</p>
+              <h3 className="font-bold text-[#1E293B] dark:text-white">
+                Besoin d&apos;aide ?
+              </h3>
+              <p className="text-sm text-slate-500 dark:text-slate-400">
+                Contactez-nous pour tout support pédagogique
+              </p>
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-4">
-            <a href="tel:+22661780391" className="flex items-center gap-2 px-4 py-2 bg-[#1E293B] text-white rounded-xl hover:bg-slate-800 transition-colors text-sm font-medium shadow-md hover:shadow-lg">
+            <a
+              href="tel:+22661780391"
+              className="flex items-center gap-2 px-4 py-2 bg-[#1E293B] text-white rounded-xl hover:bg-slate-800 transition-colors text-sm font-medium shadow-md hover:shadow-lg"
+            >
               <Phone size={16} className="text-[#FCD34D]" />
               +226 61 78 03 91
             </a>
-            <a href="tel:+22665033742" className="flex items-center gap-2 px-4 py-2 bg-[#1E293B] text-white rounded-xl hover:bg-slate-800 transition-colors text-sm font-medium shadow-md hover:shadow-lg">
+            <a
+              href="tel:+22665033742"
+              className="flex items-center gap-2 px-4 py-2 bg-[#1E293B] text-white rounded-xl hover:bg-slate-800 transition-colors text-sm font-medium shadow-md hover:shadow-lg"
+            >
               <Phone size={16} className="text-[#FCD34D]" />
               +226 65 03 37 42
             </a>

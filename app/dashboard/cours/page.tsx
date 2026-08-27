@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import data from '@/data/cours.data.json';
 import { clsx } from 'clsx';
+import ModuleIcon from '@/components/dashboard/ModuleIcon';
 
 export default function CoursPage() {
   const [selectedClassId, setSelectedClassId] = useState<string>('seconde');
@@ -47,7 +48,7 @@ export default function CoursPage() {
                 {/* Ligne lumineuse jaune qui coulisse */}
                 <span 
                   className={clsx(
-                    "absolute -bottom-[1px] left-0 w-full h-[3px] bg-[#FCD34D] rounded-t-full transition-all duration-300 ease-out",
+                    "absolute -bottom-px left-0 w-full h-0.75 bg-[#FCD34D] rounded-t-full transition-all duration-300 ease-out",
                     isActive 
                       ? "opacity-100 scale-x-100 shadow-[0_0_12px_rgba(252,211,77,0.6)]" 
                       : "opacity-0 scale-x-0 group-hover:opacity-50 group-hover:scale-x-75"
@@ -63,7 +64,7 @@ export default function CoursPage() {
       {currentClass && (
         <div className="flex-1 px-6 md:px-8 py-8 pb-20">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {currentClass.modules.map((module, index) => {
+            {currentClass.modules.map((module) => {
               const chapterCount = module.chapters.length;
 
               return (
@@ -77,12 +78,13 @@ export default function CoursPage() {
                   <div className="absolute -top-4 -right-4 w-12 h-12 bg-[#FCD34D]/5 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
 
                   <div className="flex items-start gap-4 relative z-10">
-                    
-                    {/* 🟡 ICÔNE UNIFORME */}
-                    <div className="w-12 h-12 flex-shrink-0 bg-[#1E293B] rounded-xl flex items-center justify-center shadow-md group-hover:shadow-[0_0_15px_rgba(252,211,77,0.2)] transition-shadow duration-300">
-                      <svg className="w-6 h-6 text-[#FCD34D] [&_path]:stroke-[2.5] [&_path]:stroke-[#FCD34D]">
-                        <use href={module.svgIcon} />
-                      </svg>
+                    {/* ICÔNE UNIFORME */}
+                    <div className="w-12 h-12 shrink-0 bg-[#1E293B] rounded-xl flex items-center justify-center shadow-md group-hover:shadow-[0_0_15px_rgba(252,211,77,0.2)] transition-shadow duration-300">
+                      <ModuleIcon
+                        icon={module.svgIcon}
+                        className="w-6 h-6 text-[#FCD34D]"
+                        strokeWidth={2.5}
+                      />
                     </div>
 
                     <div className="flex-1 min-w-0">
@@ -92,7 +94,7 @@ export default function CoursPage() {
                       <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 leading-snug">
                         {module.description}
                       </p>
-                      
+
                       {/* 🖤 COMPTEUR UNIFORME */}
                       <div className="mt-4 flex items-center gap-2.5">
                         <div className="w-7 h-7 rounded-full bg-[#1E293B] flex items-center justify-center shadow-inner">

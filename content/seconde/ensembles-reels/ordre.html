@@ -1,262 +1,269 @@
 <!-- content/seconde/ordre/ordre.html -->
-<div class="font-serif text-[#1E293B] dark:text-slate-200 max-w-4xl mx-auto">
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
 
-    <!-- EN-TÊTE DE CHAPITRE -->
-    <div class="mb-10 pb-8 border-b border-slate-200 dark:border-slate-700">
-        <h1 class="text-4xl font-bold text-[#1E293B] dark:text-white mb-3 tracking-tight">
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
             Ordre dans \( \mathbb{R} \)
         </h1>
-        <p class="text-lg text-slate-500 dark:text-slate-400 font-light">
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
             Comparer, encadrer, majorer, minorer : maîtriser la notion d'ordre sur les nombres réels.
         </p>
     </div>
 
-    <!-- OBJECTIFS -->
-    <div class="mb-10 p-6 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-700">
-        <h2 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">
-            Objectifs du chapitre
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
         </h2>
-        <ul class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-slate-700 dark:text-slate-300">
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Maîtriser les inégalités et leurs propriétés dans \( \mathbb{R} \)</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Encadrer une somme, une différence, un produit, un quotient</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Comprendre et utiliser les notions de majorant, minorant, maximum, minimum</span>
             </li>
         </ul>
     </div>
 
-    <!-- ================================================================================== -->
-    <!-- SECTION 1 : LA NOTION D'ORDRE -->
-    <!-- ================================================================================== -->
-    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-10 mb-6 flex items-center gap-3">
+    <!-- ============================================================ -->
+    <!-- SECTION 1 : LA NOTION D'ORDRE                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">1</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
         La notion d'ordre dans \( \mathbb{R} \)
     </h2>
 
-    <div class="space-y-6">
+    <div class="space-y-8">
 
         <!-- 1.1 Qu'est-ce que l'ordre ? -->
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.1 Qu'est-ce que l'ordre ?
             </h3>
 
-            <p class="text-slate-600 dark:text-slate-300 mb-3 leading-relaxed">
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                 Dans la vie courante, <strong>ordonner</strong> des nombres, c'est les ranger du plus petit au plus
                 grand
                 (ou du plus grand au plus petit). En mathématiques, l'<strong>ordre</strong> est une
-                <strong>relation</strong>
-                qui permet de <strong>comparer</strong> deux nombres réels entre eux.
+                <strong>relation</strong> qui permet de <strong>comparer</strong> deux nombres réels entre eux.
             </p>
 
             <div
-                class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition fondamentale</p>
-                <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition fondamentale</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center">
                     Pour deux réels \( a \) et \( b \), <strong>une et une seule</strong> des trois situations suivantes
                     est vraie :
                 </p>
-                <div class="flex justify-center gap-6 mt-3 text-sm font-mono">
+                <div class="flex flex-wrap justify-center gap-4 mt-4 text-lg font-mono">
                     <span
-                        class="bg-white dark:bg-slate-900 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-600">\(
+                        class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">\(
                         a < b \)</span>
-                            <span class="text-slate-400">ou</span>
+                            <span class="text-slate-400 text-xl">ou</span>
                             <span
-                                class="bg-white dark:bg-slate-900 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-600">\(
+                                class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">\(
                                 a = b \)</span>
-                            <span class="text-slate-400">ou</span>
+                            <span class="text-slate-400 text-xl">ou</span>
                             <span
-                                class="bg-white dark:bg-slate-900 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-600">\(
+                                class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">\(
                                 a > b \)</span>
                 </div>
-                <p class="text-xs text-slate-400 text-center mt-2">Cette propriété s'appelle la
+                <p class="text-sm text-slate-400 text-center mt-3">Cette propriété s'appelle la
                     <strong>trichotomie</strong>.</p>
             </div>
 
-            <p class="text-slate-600 dark:text-slate-300 text-sm">
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300">
                 On peut visualiser cette notion sur une <strong>droite graduée</strong> : si \( a < b \), alors le point
                     d'abscisse \( a \) est placé <strong>à gauche</strong> du point d'abscisse \( b \).
             </p>
 
             <div
-                class="mt-3 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 text-center">
-                <div class="flex items-center justify-center gap-1">
-                    <span class="text-sm font-mono text-[#1E293B] dark:text-white">\( a \)</span>
-                    <span class="text-slate-400">———</span>
-                    <span class="text-sm font-mono text-[#1E293B] dark:text-white">\( b \)</span>
-                    <span class="text-slate-400">———</span>
+                class="mt-4 p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+                <div class="flex items-center justify-center gap-2 text-lg">
+                    <span class="font-mono text-[#1E293B] dark:text-white">\( a \)</span>
+                    <span class="text-slate-400 text-2xl">———</span>
+                    <span class="font-mono text-[#1E293B] dark:text-white">\( b \)</span>
+                    <span class="text-slate-400 text-2xl">———</span>
                 </div>
-                <p class="text-xs text-slate-400 mt-1">Si \( a < b \), alors \( a \) est à gauche de \( b \) sur la
+                <p class="text-sm text-slate-400 mt-2">Si \( a < b \), alors \( a \) est à gauche de \( b \) sur la
                         droite réelle.</p>
             </div>
         </div>
 
         <!-- 1.2 Les symboles de comparaison -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.2 Les symboles de comparaison
             </h3>
 
             <div class="overflow-x-auto">
-                <table class="w-full text-sm border-collapse mb-3">
+                <table class="w-full text-base md:text-lg border-collapse mb-4">
                     <thead>
                         <tr class="bg-slate-100 dark:bg-slate-800">
                             <th
-                                class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                 Symbole</th>
                             <th
-                                class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                 Signification</th>
                             <th
-                                class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                 Exemple</th>
                             <th
-                                class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                 Traduction</th>
                         </tr>
                     </thead>
                     <tbody class="text-slate-600 dark:text-slate-300">
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( = \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Égalité</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( 3 + 2 = 5 \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">3 + 2 est égal à 5</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Égalité</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( 3 + 2 =
+                                5 \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">3 + 2 est égal à 5</td>
                         </tr>
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( \neq \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Différent de</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( 3 \neq 7 \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">3 est différent de 7</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Différent de</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( 3 \neq
+                                7 \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">3 est différent de 7</td>
                         </tr>
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( < \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Strictement inférieur à</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( 2 < 5 \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">2 est strictement plus petit
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Strictement inférieur à</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( 2 < 5
+                                    \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">2 est strictement plus petit
                                 que 5</td>
                         </tr>
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( > \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Strictement supérieur à</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( 7 > 4 \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">7 est strictement plus grand
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Strictement supérieur à</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( 7 > 4
+                                \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">7 est strictement plus grand
                                 que 4</td>
                         </tr>
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( \leqslant \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Inférieur ou égal à</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( x \leqslant 3 \)
-                            </td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">x est plus petit ou égal à 3
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Inférieur ou égal à</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( x
+                                \leqslant 3 \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">x est plus petit ou égal à 3
                             </td>
                         </tr>
                         <tr>
                             <td
-                                class="p-3 border border-slate-200 dark:border-slate-700 font-mono font-bold text-center">
+                                class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono font-bold text-center text-xl">
                                 \( \geqslant \)</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">Supérieur ou égal à</td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">\( y \geqslant -1 \)
-                            </td>
-                            <td class="p-3 border border-slate-200 dark:border-slate-700">y est plus grand ou égal à −1
-                            </td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Supérieur ou égal à</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-lg">\( y
+                                \geqslant -1 \)</td>
+                            <td class="p-4 border-2 border-slate-200 dark:border-slate-700">y est plus grand ou égal à
+                                −1</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
             <div
-                class="p-3 bg-rose-50 dark:bg-rose-950/20 rounded-lg border border-rose-200 dark:border-rose-800 text-sm text-slate-600 dark:text-slate-400">
-                <span class="font-bold text-rose-600 dark:text-rose-400">⚠️ Attention :</span>
+                class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">⚠️ Attention :</span>
                 Ne pas confondre \( < \) (strictement inférieur) et \( \leqslant \) (inférieur ou égal). Par exemple, \(
                     3 \leqslant 3 \) est <strong>vrai</strong>, mais \( 3 < 3 \) est <strong>faux</strong>.
             </div>
         </div>
     </div>
 
-    <!-- ================================================================================== -->
-    <!-- SECTION 2 : INÉGALITÉS DANS R -->
-    <!-- ================================================================================== -->
-    <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+    <!-- ============================================================ -->
+    <!-- SECTION 2 : INÉGALITÉS DANS R                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">2</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
         Inégalités dans \( \mathbb{R} \)
     </h2>
 
-    <div class="space-y-6">
+    <div class="space-y-8">
 
         <!-- 2.1 Définitions et propriétés immédiates -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.1 Définitions et propriétés immédiates
             </h3>
 
             <div
-                class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition : inégalité</p>
-                <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition : inégalité</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center">
                     Une <strong>inégalité</strong> est une relation entre deux expressions utilisant l'un des symboles
                     \( < \), \(> \), \( \leqslant \) ou \( \geqslant \).
                 </p>
             </div>
 
-            <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-3">📐 Propriétés immédiates</p>
+            <p class="font-bold text-lg text-[#1E293B] dark:text-white mb-4">📐 Propriétés immédiates</p>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm mb-3">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg mb-4">
                 <div
-                    class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <span class="font-bold text-[#1E293B] dark:text-white">Réflexivité :</span>
                     <span class="text-slate-600 dark:text-slate-400">Pour tout réel \( a \) : \( a \leqslant a \)</span>
                 </div>
                 <div
-                    class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <span class="font-bold text-[#1E293B] dark:text-white">Antisymétrie :</span>
                     <span class="text-slate-600 dark:text-slate-400">Si \( a \leqslant b \) et \( b \leqslant a \),
                         alors \( a = b \)</span>
                 </div>
                 <div
-                    class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700 md:col-span-2">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700 md:col-span-2">
                     <span class="font-bold text-[#1E293B] dark:text-white">Transitivité :</span>
                     <span class="text-slate-600 dark:text-slate-400">
                         Si \( a \leqslant b \) et \( b \leqslant c \), alors \( a \leqslant c \)
                     </span>
-                    <p class="text-xs text-slate-400 mt-1">
+                    <p class="text-sm text-slate-400 mt-2">
                         Exemple concret : si \( x \leqslant 3 \) et \( 3 \leqslant 5 \), alors \( x \leqslant 5 \).
                     </p>
                 </div>
             </div>
 
             <div
-                class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300">
+                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300">
                 <span class="font-bold text-blue-700 dark:text-blue-300">💡 Interprétation géométrique :</span>
                 Si \( a < b \), le point d'abscisse \( a \) est strictement à gauche du point d'abscisse \( b \) sur la
                     droite réelle. La distance entre les deux points est \( b - a \). </div>
             </div>
 
             <!-- 2.2 Ordre et opérations dans R -->
-            <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-                <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                     2.2 Ordre et opérations dans \( \mathbb{R} \)
                 </h3>
 
-                <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                     Quand on effectue des opérations sur une inégalité, il faut respecter des <strong>règles
                         précises</strong>
                     pour ne pas la « casser ».
@@ -264,62 +271,67 @@
 
                 <!-- Addition et soustraction -->
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">➕ Addition et soustraction</p>
-                    <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                    <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-3">➕ Addition et soustraction
+                    </p>
+                    <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                         <p><strong>Règle :</strong> On peut <strong>ajouter</strong> ou <strong>soustraire</strong> un
                             même nombre aux deux membres d'une inégalité <strong>sans changer le sens</strong>.</p>
                         <div
-                            class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700 font-mono text-center">
+                            class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 font-mono text-center text-lg">
                             Si \( a \leqslant b \) alors \( a + c \leqslant b + c \) et \( a - c \leqslant b - c \)
                         </div>
-                        <p class="text-xs"><strong>Exemple :</strong> Si \( x \leqslant 5 \), alors \( x + 3 \leqslant 8
+                        <p class="text-sm"><strong>Exemple :</strong> Si \( x \leqslant 5 \), alors \( x + 3 \leqslant 8
                             \) et \( x - 2 \leqslant 3 \).</p>
                     </div>
                 </div>
 
                 <!-- Multiplication et division -->
                 <div
-                    class="p-4 bg-amber-50 dark:bg-amber-950/30 rounded-xl border border-amber-200 dark:border-amber-800 mb-4">
-                    <p class="font-bold text-amber-700 dark:text-amber-300 mb-2">✖️ Multiplication et division</p>
-                    <div class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+                    class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                    <p class="font-bold text-xl text-amber-700 dark:text-amber-300 mb-3">✖️ Multiplication et division
+                    </p>
+                    <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
                         <p><strong>Règle cruciale :</strong> Cela dépend du <strong>signe</strong> du nombre par lequel
                             on multiplie ou divise.</p>
 
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div
-                                class="p-3 bg-emerald-100 dark:bg-emerald-900/30 rounded-lg border border-emerald-300 dark:border-emerald-700">
-                                <p class="font-bold text-emerald-700 dark:text-emerald-300">Cas 1 : \( c > 0 \)
+                                class="p-4 bg-emerald-100 dark:bg-emerald-900/30 rounded-xl border-2 border-emerald-300 dark:border-emerald-700">
+                                <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">Cas 1 : \( c > 0 \)
                                     (positif)</p>
-                                <p class="font-mono text-emerald-700 dark:text-emerald-300 text-center mt-1">
+                                <p class="font-mono text-emerald-700 dark:text-emerald-300 text-center mt-2 text-lg">
                                     Si \( a \leqslant b \) alors \( a \times c \leqslant b \times c \)
                                 </p>
-                                <p class="text-xs mt-1">Le sens de l'inégalité <strong>ne change pas</strong>.</p>
+                                <p class="text-sm mt-2">Le sens de l'inégalité <strong>ne change pas</strong>.</p>
                             </div>
                             <div
-                                class="p-3 bg-rose-100 dark:bg-rose-900/30 rounded-lg border border-rose-300 dark:border-rose-700">
-                                <p class="font-bold text-rose-700 dark:text-rose-300">Cas 2 : \( c < 0 \) (négatif)</p>
-                                        <p class="font-mono text-rose-700 dark:text-rose-300 text-center mt-1">
+                                class="p-4 bg-rose-100 dark:bg-rose-900/30 rounded-xl border-2 border-rose-300 dark:border-rose-700">
+                                <p class="font-bold text-lg text-rose-700 dark:text-rose-300">Cas 2 : \( c < 0 \)
+                                        (négatif)</p>
+                                        <p class="font-mono text-rose-700 dark:text-rose-300 text-center mt-2 text-lg">
                                             Si \( a \leqslant b \) alors \( a \times c \geqslant b \times c \)
                                         </p>
-                                        <p class="text-xs mt-1">Le sens de l'inégalité <strong>change !</strong></p>
+                                        <p class="text-sm mt-2">Le sens de l'inégalité <strong>change !</strong></p>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Exemples concrets -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
                     <div
-                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ Exemple (positif) :</span>
-                        <p class="text-slate-600 dark:text-slate-400 mt-1">
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ Exemple (positif)
+                            :</span>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">
                             \( 2 < 5 \) → on multiplie par 3 : \( 2 \times 3 < 5 \times 3 \) → \( 6 < 15 \) ✓ </p>
                     </div>
                     <div
-                        class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
-                        <span class="text-rose-700 dark:text-rose-300 font-semibold">⚠️ Exemple (négatif) :</span>
-                        <p class="text-slate-600 dark:text-slate-400 mt-1">
+                        class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <span class="text-rose-700 dark:text-rose-300 font-semibold text-lg">⚠️ Exemple (négatif)
+                            :</span>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">
                             \( 2 < 5 \) → on multiplie par −2 : \( 2 \times (-2) \boldsymbol{>} 5 \times (-2) \) → \( -4
                                 > -10 \) ✓
                         </p>
@@ -327,8 +339,8 @@
                 </div>
 
                 <div
-                    class="p-3 bg-rose-50 dark:bg-rose-950/20 rounded-lg border border-rose-200 dark:border-rose-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
-                    <span class="font-bold text-rose-600 dark:text-rose-400">🚨 Piège classique :</span>
+                    class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
+                    <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">🚨 Piège classique :</span>
                     Quand on multiplie ou divise par un nombre <strong>négatif</strong>, on <strong>inverse le
                         sens</strong> de l'inégalité.
                     C'est l'erreur la plus fréquente !
@@ -336,112 +348,118 @@
             </div>
 
             <!-- 2.3 Partie entière -->
-            <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-                <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                     2.3 Partie entière
                 </h3>
 
                 <div
-                    class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
-                    <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Définition</p>
-                    <p class="text-sm text-slate-600 dark:text-slate-300 text-center">
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                    <p class="text-lg text-slate-600 dark:text-slate-300 text-center">
                         La <strong>partie entière</strong> d'un réel \( x \), notée \( E(x) \) ou \( \lfloor x \rfloor
                         \),
                         est le <strong>plus grand entier relatif</strong> inférieur ou égal à \( x \).
                     </p>
                 </div>
 
-                <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                     Autrement dit, \( E(x) \) est l'entier « juste avant » \( x \) sur la droite réelle.
                     Pour un nombre positif, c'est le nombre <strong>sans sa partie décimale</strong>.
                 </p>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm mb-3">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg mb-4">
                     <div
-                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ \( E(3{,}14) = 3 \)</span>
-                        <p class="text-xs text-slate-500 mt-1">On enlève la partie décimale 0,14.</p>
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ \( E(3{,}14) = 3
+                            \)</span>
+                        <p class="text-sm text-slate-500 mt-2">On enlève la partie décimale 0,14.</p>
                     </div>
                     <div
-                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ \( E(-2{,}3) = -3 \)</span>
-                        <p class="text-xs text-slate-500 mt-1">Car −3 est le plus grand entier ≤ −2,3.</p>
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ \( E(-2{,}3) = -3
+                            \)</span>
+                        <p class="text-sm text-slate-500 mt-2">Car −3 est le plus grand entier ≤ −2,3.</p>
                     </div>
                     <div
-                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ \( E(5) = 5 \)</span>
-                        <p class="text-xs text-slate-500 mt-1">Si x est entier, E(x) = x.</p>
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ \( E(5) = 5
+                            \)</span>
+                        <p class="text-sm text-slate-500 mt-2">Si x est entier, E(x) = x.</p>
                     </div>
                 </div>
 
                 <div
-                    class="p-3 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800 text-sm text-slate-700 dark:text-slate-300 mb-3">
-                    <span class="font-bold text-blue-700 dark:text-blue-300">📐 Propriété fondamentale :</span>
-                    Pour tout réel \( x \) : <span class="font-mono">\( E(x) \leqslant x < E(x) + 1 \)</span>
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300 mb-4">
+                    <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Propriété fondamentale :</span>
+                    Pour tout réel \( x \) : <span class="font-mono text-lg">\( E(x) \leqslant x < E(x) + 1 \)</span>
                 </div>
 
                 <div
-                    class="p-3 bg-red-50 dark:bg-red-950/20 rounded-lg border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400">
-                    <span class="font-bold text-red-600 dark:text-red-400">⚠️ Piège :</span>
+                    class="p-4 bg-red-50 dark:bg-red-950/20 rounded-xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège :</span>
                     Pour les nombres <strong>négatifs</strong>, la partie entière n'est pas « ce qu'il y a avant la
                     virgule ».
                     Exemple : \( E(-2{,}3) = -3 \) et non \( -2 \) ! Car \( -3 \leqslant -2{,}3 < -2 \). </div>
                 </div>
             </div>
 
-            <!-- ================================================================================== -->
-            <!-- SECTION 3 : COMPARAISONS DE NOMBRES -->
-            <!-- ================================================================================== -->
-            <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+            <!-- ============================================================ -->
+            <!-- SECTION 3 : COMPARAISONS DE NOMBRES                           -->
+            <!-- ============================================================ -->
+            <h2
+                class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
                 <span
-                    class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">3</span>
+                    class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
                 Comparaisons de nombres : les encadrements
             </h2>
 
-            <div class="space-y-6">
+            <div class="space-y-8">
 
                 <!-- 3.1 Encadrement d'une somme, d'une différence -->
-                <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-                    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                         3.1 Encadrement d'une somme et d'une différence
                     </h3>
 
-                    <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                    <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                         Quand on connaît un encadrement de \( a \) et de \( b \), on peut en déduire un encadrement
                         de \( a + b \) et de \( a - b \).
                     </p>
 
                     <!-- Somme -->
                     <div
-                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                        <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">➕ Encadrement d'une somme</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                        <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-3">➕ Encadrement d'une
+                            somme</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p><strong>Règle :</strong> On additionne <strong>membre à membre</strong> les inégalités.
                             </p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 font-mono text-center text-lg">
                                 Si \( a \leqslant x \leqslant b \) et \( c \leqslant y \leqslant d \)<br>
                                 alors \( a + c \leqslant x + y \leqslant b + d \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 5 \) et \( 1
+                            <p class="text-sm"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 5 \) et \( 1
                                 \leqslant y \leqslant 3 \), alors \( 3 \leqslant x + y \leqslant 8 \).</p>
                         </div>
                     </div>
 
                     <!-- Différence -->
                     <div
-                        class="p-4 bg-amber-50 dark:bg-amber-950/30 rounded-xl border border-amber-200 dark:border-amber-800">
-                        <p class="font-bold text-amber-700 dark:text-amber-300 mb-2">➖ Encadrement d'une différence</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-xl text-amber-700 dark:text-amber-300 mb-3">➖ Encadrement d'une
+                            différence</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p><strong>Règle :</strong> Pour encadrer \( x - y \), on encadre d'abord \( -y \) (en
                                 multipliant par −1, ce qui <strong>inverse les bornes</strong>), puis on additionne avec
                                 l'encadrement de \( x \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-amber-200 dark:border-amber-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700 font-mono text-center text-lg">
                                 Si \( a \leqslant x \leqslant b \) et \( c \leqslant y \leqslant d \)<br>
                                 alors \( a - d \leqslant x - y \leqslant b - c \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 5 \) et \( 1
+                            <p class="text-sm"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 5 \) et \( 1
                                 \leqslant y \leqslant 3 \), alors \( 2 - 3 \leqslant x - y \leqslant 5 - 1 \), soit \(
                                 -1 \leqslant x - y \leqslant 4 \).</p>
                         </div>
@@ -449,203 +467,207 @@
                 </div>
 
                 <!-- 3.2 Encadrement d'un produit, d'un quotient -->
-                <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-                    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                         3.2 Encadrement d'un produit et d'un quotient
                     </h3>
 
                     <!-- Produit -->
                     <div
-                        class="p-4 bg-purple-50 dark:bg-purple-950/30 rounded-xl border border-purple-200 dark:border-purple-800 mb-4">
-                        <p class="font-bold text-purple-700 dark:text-purple-300 mb-2">✖️ Encadrement d'un produit</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800 mb-5">
+                        <p class="font-bold text-xl text-purple-700 dark:text-purple-300 mb-3">✖️ Encadrement d'un
+                            produit</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p><strong>Règle pour des nombres positifs :</strong> Si toutes les bornes sont positives,
                                 on peut multiplier membre à membre.</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-purple-200 dark:border-purple-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-purple-200 dark:border-purple-700 font-mono text-center text-lg">
                                 Si \( 0 < a \leqslant x \leqslant b \) et \( 0 < c \leqslant y \leqslant d \)<br>
                                     alors \( a \times c \leqslant x \times y \leqslant b \times d \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 4 \) et \( 1
+                            <p class="text-sm"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 4 \) et \( 1
                                 \leqslant y \leqslant 3 \), alors \( 2 \leqslant x \times y \leqslant 12 \).</p>
                         </div>
                     </div>
 
                     <!-- Quotient -->
                     <div
-                        class="p-4 bg-teal-50 dark:bg-teal-950/30 rounded-xl border border-teal-200 dark:border-teal-800">
-                        <p class="font-bold text-teal-700 dark:text-teal-300 mb-2">➗ Encadrement d'un quotient</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-teal-50 dark:bg-teal-950/30 rounded-2xl border-2 border-teal-200 dark:border-teal-800">
+                        <p class="font-bold text-xl text-teal-700 dark:text-teal-300 mb-3">➗ Encadrement d'un quotient
+                        </p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p><strong>Règle :</strong> Pour encadrer \( \frac{x}{y} \), on encadre d'abord \(
                                 \frac{1}{y} \) (en inversant les bornes si elles sont positives), puis on multiplie par
                                 l'encadrement de \( x \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-teal-200 dark:border-teal-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-teal-200 dark:border-teal-700 font-mono text-center text-lg">
                                 Si \( a \leqslant x \leqslant b \) et \( 0 < c \leqslant y \leqslant d \)<br>
                                     alors \( \dfrac{a}{d} \leqslant \dfrac{x}{y} \leqslant \dfrac{b}{c} \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 6 \) et \( 1
+                            <p class="text-sm"><strong>Exemple :</strong> Si \( 2 \leqslant x \leqslant 6 \) et \( 1
                                 \leqslant y \leqslant 2 \), alors \( \frac{2}{2} \leqslant \frac{x}{y} \leqslant
                                 \frac{6}{1} \), soit \( 1 \leqslant \frac{x}{y} \leqslant 6 \).</p>
                         </div>
                     </div>
 
                     <div
-                        class="p-3 bg-rose-50 dark:bg-rose-950/20 rounded-lg border border-rose-200 dark:border-rose-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
-                        <span class="font-bold text-rose-600 dark:text-rose-400">⚠️ Attention :</span>
+                        class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
+                        <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">⚠️ Attention :</span>
                         Ces règles pour le produit et le quotient supposent des nombres <strong>positifs</strong>.
                         Avec des signes négatifs, il faut être très prudent et traiter au cas par cas.
                     </div>
                 </div>
 
                 <!-- 3.3 Partie entière et encadrements -->
-                <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-                    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                         3.3 Partie entière et encadrements
                     </h3>
 
-                    <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                    <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                         La partie entière fournit <strong>naturellement</strong> un encadrement d'amplitude 1 pour tout
                         nombre réel.
                     </p>
 
                     <div
-                        class="p-4 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-3">
-                        <p class="font-bold text-[#1E293B] dark:text-white text-center mb-2">Encadrement fondamental</p>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 text-center font-mono">
+                        class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                        <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Encadrement
+                            fondamental</p>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 text-center font-mono">
                             Pour tout \( x \in \mathbb{R} \) : \( \quad E(x) \leqslant x < E(x) + 1 \) </p>
                     </div>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                            <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ \( x = 5{,}7 \)
+                            class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                            <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ \( x = 5{,}7 \)
                                 :</span>
-                            <span class="text-slate-600 dark:text-slate-400 ml-1">\( E(5{,}7) = 5 \), donc \( 5
-                                \leqslant 5{,}7 < 6 \)</span>
+                            <span class="text-slate-600 dark:text-slate-400">\( E(5{,}7) = 5 \), donc \( 5 \leqslant
+                                5{,}7 < 6 \)</span>
                         </div>
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
-                            <span class="text-emerald-700 dark:text-emerald-300 font-semibold">✅ \( x = -1{,}4 \)
-                                :</span>
-                            <span class="text-slate-600 dark:text-slate-400 ml-1">\( E(-1{,}4) = -2 \), donc \( -2
-                                \leqslant -1{,}4 < -1 \)</span>
+                            class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                            <span class="text-emerald-700 dark:text-emerald-300 font-semibold text-lg">✅ \( x = -1{,}4
+                                \) :</span>
+                            <span class="text-slate-600 dark:text-slate-400">\( E(-1{,}4) = -2 \), donc \( -2 \leqslant
+                                -1{,}4 < -1 \)</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- 3.4 Approximations décimales -->
-                <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-                    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                         3.4 Approximations décimales
                     </h3>
 
-                    <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                    <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                         Pour un nombre réel \( x \) et un entier \( n \), on peut définir des <strong>approximations
                             décimales</strong>
                         à \( 10^{-n} \) près.
                     </p>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
                         <div
-                            class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                            <p class="font-bold text-blue-700 dark:text-blue-300 mb-2">📉 Approximation par défaut</p>
+                            class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                            <p class="font-bold text-xl text-blue-700 dark:text-blue-300 mb-3">📉 Approximation par
+                                défaut</p>
                             <p class="text-slate-600 dark:text-slate-400">
                                 C'est le plus grand nombre décimal à \( n \) chiffres après la virgule qui est
                                 <strong>inférieur ou égal</strong> à \( x \).
                             </p>
-                            <p class="text-xs text-slate-500 mt-1">Exemple : pour \( \pi \) à \( 10^{-2} \) près par
+                            <p class="text-sm text-slate-500 mt-2">Exemple : pour \( \pi \) à \( 10^{-2} \) près par
                                 défaut : \( 3{,}14 \).</p>
                         </div>
                         <div
-                            class="p-4 bg-indigo-50 dark:bg-indigo-950/20 rounded-xl border border-indigo-200 dark:border-indigo-800">
-                            <p class="font-bold text-indigo-700 dark:text-indigo-300 mb-2">📈 Approximation par excès
-                            </p>
+                            class="p-5 bg-indigo-50 dark:bg-indigo-950/20 rounded-2xl border-2 border-indigo-200 dark:border-indigo-800">
+                            <p class="font-bold text-xl text-indigo-700 dark:text-indigo-300 mb-3">📈 Approximation par
+                                excès</p>
                             <p class="text-slate-600 dark:text-slate-400">
                                 C'est le plus petit nombre décimal à \( n \) chiffres après la virgule qui est
                                 <strong>supérieur ou égal</strong> à \( x \).
                             </p>
-                            <p class="text-xs text-slate-500 mt-1">Exemple : pour \( \pi \) à \( 10^{-2} \) près par
+                            <p class="text-sm text-slate-500 mt-2">Exemple : pour \( \pi \) à \( 10^{-2} \) près par
                                 excès : \( 3{,}15 \).</p>
                         </div>
                     </div>
 
                     <div
-                        class="p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700 text-sm text-slate-600 dark:text-slate-300 mt-3">
-                        <span class="font-bold text-[#1E293B] dark:text-white">📐 Encadrement :</span>
+                        class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-base md:text-lg text-slate-600 dark:text-slate-300 mt-4">
+                        <span class="font-bold text-[#1E293B] dark:text-white text-lg">📐 Encadrement :</span>
                         Approximation par défaut \( \leqslant x \leqslant \) Approximation par excès, avec un écart de
                         \( 10^{-n} \).
                     </div>
                 </div>
             </div>
 
-            <!-- ================================================================================== -->
-            <!-- SECTION 4 : NOTIONS D'ENSEMBLES -->
-            <!-- ================================================================================== -->
-            <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+            <!-- ============================================================ -->
+            <!-- SECTION 4 : NOTIONS D'ENSEMBLES                               -->
+            <!-- ============================================================ -->
+            <h2
+                class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
                 <span
-                    class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">4</span>
+                    class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
                 Notions d'ensembles : majorant, minorant, maximum, minimum
             </h2>
 
-            <div class="space-y-6">
+            <div class="space-y-8">
 
                 <!-- 4.1 Définitions -->
-                <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-                    <h3 class="text-lg font-bold text-[#1E293B] dark:text-white mb-3">
+                <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                         4.1 Définitions fondamentales
                     </h3>
 
-                    <p class="text-slate-600 dark:text-slate-300 text-sm mb-3">
+                    <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                         Soit \( A \) une <strong>partie</strong> (un sous-ensemble) de \( \mathbb{R} \). On s'intéresse
-                        aux nombres
-                        qui « bornent » cet ensemble.
+                        aux nombres qui « bornent » cet ensemble.
                     </p>
 
                     <!-- Majorant -->
                     <div
-                        class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800 mb-4">
-                        <p class="font-bold text-blue-700 dark:text-blue-300 mb-2">📊 Majorant</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                        <p class="font-bold text-xl text-blue-700 dark:text-blue-300 mb-3">📊 Majorant</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p>Un réel \( M \) est un <strong>majorant</strong> de \( A \) si <strong>tous les
                                     éléments</strong> de \( A \) sont inférieurs ou égaux à \( M \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-blue-200 dark:border-blue-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700 font-mono text-center text-lg">
                                 \( \forall x \in A,\; x \leqslant M \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le nombre 7 est un
+                            <p class="text-sm"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le nombre 7 est un
                                 majorant de \( A \) car tout élément de \( A \) est \( \leqslant 7 \).</p>
                         </div>
                     </div>
 
                     <!-- Minorant -->
                     <div
-                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                        <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2">📊 Minorant</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-emerald-50 dark:bg-emerald-950/20 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                        <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-3">📊 Minorant</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p>Un réel \( m \) est un <strong>minorant</strong> de \( A \) si <strong>tous les
                                     éléments</strong> de \( A \) sont supérieurs ou égaux à \( m \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 font-mono text-center text-lg">
                                 \( \forall x \in A,\; x \geqslant m \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le nombre 0 est un
+                            <p class="text-sm"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le nombre 0 est un
                                 minorant de \( A \) car tout élément de \( A \) est \( \geqslant 0 \).</p>
                         </div>
                     </div>
 
                     <!-- Maximum -->
                     <div
-                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 mb-4">
-                        <p class="font-bold text-amber-700 dark:text-amber-300 mb-2">🏆 Maximum</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                        <p class="font-bold text-xl text-amber-700 dark:text-amber-300 mb-3">🏆 Maximum</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p>Le <strong>maximum</strong> de \( A \) est le <strong>plus grand élément</strong> de \( A
                                 \), s'il existe. C'est un majorant <strong>qui appartient</strong> à \( A \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-amber-200 dark:border-amber-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700 font-mono text-center text-lg">
                                 \( M = \max(A) \iff M \in A \text{ et } \forall x \in A,\; x \leqslant M \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le maximum est 5 (il
+                            <p class="text-sm"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le maximum est 5 (il
                                 appartient à \( A \)). Pour \( A = [1, 5[ \), il n'y a <strong>pas de maximum</strong>
                                 car 5 n'appartient pas à \( A \).</p>
                         </div>
@@ -653,64 +675,66 @@
 
                     <!-- Minimum -->
                     <div
-                        class="p-4 bg-purple-50 dark:bg-purple-950/20 rounded-xl border border-purple-200 dark:border-purple-800">
-                        <p class="font-bold text-purple-700 dark:text-purple-300 mb-2">🏆 Minimum</p>
-                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                        class="p-6 bg-purple-50 dark:bg-purple-950/20 rounded-2xl border-2 border-purple-200 dark:border-purple-800">
+                        <p class="font-bold text-xl text-purple-700 dark:text-purple-300 mb-3">🏆 Minimum</p>
+                        <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                             <p>Le <strong>minimum</strong> de \( A \) est le <strong>plus petit élément</strong> de \( A
                                 \), s'il existe. C'est un minorant <strong>qui appartient</strong> à \( A \).</p>
                             <div
-                                class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-purple-200 dark:border-purple-700 font-mono text-center">
+                                class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-purple-200 dark:border-purple-700 font-mono text-center text-lg">
                                 \( m = \min(A) \iff m \in A \text{ et } \forall x \in A,\; x \geqslant m \)
                             </div>
-                            <p class="text-xs"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le minimum est 1. Pour
+                            <p class="text-sm"><strong>Exemple :</strong> Pour \( A = [1, 5] \), le minimum est 1. Pour
                                 \( A = ]1, 5] \), il n'y a <strong>pas de minimum</strong> car 1 n'appartient pas à \( A
                                 \).</p>
                         </div>
                     </div>
 
                     <!-- Tableau récapitulatif -->
-                    <div class="overflow-x-auto mt-3">
-                        <table class="w-full text-sm border-collapse">
+                    <div class="overflow-x-auto mt-5">
+                        <table class="w-full text-base md:text-lg border-collapse">
                             <thead>
                                 <tr class="bg-slate-100 dark:bg-slate-800">
                                     <th
-                                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                        class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                         Notion</th>
                                     <th
-                                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                        class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                         Doit appartenir à \( A \) ?</th>
                                     <th
-                                        class="p-3 border border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white">
+                                        class="p-4 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
                                         Exemple avec \( A = [2, 7[ \)</th>
                                 </tr>
                             </thead>
                             <tbody class="text-slate-600 dark:text-slate-300">
                                 <tr>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Majorant
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-bold">Majorant
                                     </td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700">Non</td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">8, 10, 100,
-                                        …</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Non</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono">8, 10,
+                                        100, …</td>
                                 </tr>
                                 <tr>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Minorant
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-bold">Minorant
                                     </td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700">Non</td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-mono">0, −5, 1, 2,
-                                        …</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Non</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono">0, −5, 1,
+                                        2, …</td>
                                 </tr>
                                 <tr>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Maximum</td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700">Oui</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-bold">Maximum
+                                    </td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Oui</td>
                                     <td
-                                        class="p-3 border border-slate-200 dark:border-slate-700 text-rose-600 dark:text-rose-400">
+                                        class="p-4 border-2 border-slate-200 dark:border-slate-700 text-rose-600 dark:text-rose-400 font-bold">
                                         Pas de maximum (7 ∉ A)</td>
                                 </tr>
                                 <tr>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700 font-bold">Minimum</td>
-                                    <td class="p-3 border border-slate-200 dark:border-slate-700">Oui</td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700 font-bold">Minimum
+                                    </td>
+                                    <td class="p-4 border-2 border-slate-200 dark:border-slate-700">Oui</td>
                                     <td
-                                        class="p-3 border border-slate-200 dark:border-slate-700 font-mono text-emerald-600 dark:text-emerald-400">
+                                        class="p-4 border-2 border-slate-200 dark:border-slate-700 font-mono text-emerald-600 dark:text-emerald-400 font-bold">
                                         2</td>
                                 </tr>
                             </tbody>
@@ -718,8 +742,9 @@
                     </div>
 
                     <div
-                        class="p-3 bg-rose-50 dark:bg-rose-950/20 rounded-lg border border-rose-200 dark:border-rose-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
-                        <span class="font-bold text-rose-600 dark:text-rose-400">⚠️ Distinction cruciale :</span>
+                        class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
+                        <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">⚠️ Distinction cruciale
+                            :</span>
                         Un <strong>majorant</strong> n'a pas besoin d'appartenir à l'ensemble. Un
                         <strong>maximum</strong> doit appartenir à l'ensemble.
                         Tout maximum est un majorant, mais la réciproque est fausse.
@@ -727,44 +752,48 @@
                 </div>
             </div>
 
-            <!-- ================================================================================== -->
-            <!-- SECTION 5 : EXERCICES -->
-            <!-- ================================================================================== -->
-            <h2 class="text-2xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+            <!-- ============================================================ -->
+            <!-- SECTION 5 : EXERCICES                                         -->
+            <!-- ============================================================ -->
+            <h2
+                class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
                 <span
-                    class="text-sm font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-8 h-8 rounded-full flex items-center justify-center">5</span>
+                    class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
                 Exercices d'application
             </h2>
 
             <div class="space-y-6">
 
                 <!-- Exercice 1 -->
-                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-                    <div class="flex items-start gap-3 mb-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                    <div class="flex items-start gap-4 mb-5">
                         <span
-                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">1</span>
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
                         <div>
-                            <h3 class="font-bold text-[#1E293B] dark:text-white">Inégalités et opérations</h3>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">Compléter avec \( < \) ou \(> \).</p>
+                            <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inégalités et
+                                opérations</h3>
+                            <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Compléter avec \( < \) ou
+                                    \(> \).</p>
                         </div>
                     </div>
-                    <div class="space-y-2 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                    <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
                         <p>a) Si \( x < 4 \), alors \( x + 2 \; \ldots \; 6 \)</p>
                                 <p>b) Si \( x < 4 \), alors \( -2x \; \ldots \; -8 \)</p>
                                         <p>c) Si \( x \geqslant -1 \), alors \( 3x - 1 \; \ldots \; -4 \)</p>
                     </div>
 
-                    <details class="mt-4 group">
+                    <details class="mt-5 group">
                         <summary
-                            class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                            <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                            class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                            <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶
                                 Afficher le corrigé</span>
                             <span
-                                class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                                class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
                                 Masquer le corrigé</span>
                         </summary>
                         <div
-                            class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                            class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Si \( x < 4 \), on
                                     ajoute 2 des deux côtés : \( x + 2 < 6 \). Réponse : \( \boldsymbol{<} \)</p>
                                     <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Si \( x < 4
@@ -778,34 +807,35 @@
                 </div>
 
                 <!-- Exercice 2 -->
-                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-                    <div class="flex items-start gap-3 mb-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                    <div class="flex items-start gap-4 mb-5">
                         <span
-                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">2</span>
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
                         <div>
-                            <h3 class="font-bold text-[#1E293B] dark:text-white">Encadrement d'une somme et d'une
-                                différence</h3>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">On donne \( 1 \leqslant x \leqslant 4
-                                \) et \( 2 \leqslant y \leqslant 5 \). Déterminer un encadrement de :</p>
+                            <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Encadrement d'une
+                                somme et d'une différence</h3>
+                            <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">On donne \( 1 \leqslant x
+                                \leqslant 4 \) et \( 2 \leqslant y \leqslant 5 \). Déterminer un encadrement de :</p>
                         </div>
                     </div>
-                    <div class="space-y-2 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                    <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
                         <p>a) \( x + y \)</p>
                         <p>b) \( x - y \)</p>
                         <p>c) \( 2x + 3y \)</p>
                     </div>
 
-                    <details class="mt-4 group">
+                    <details class="mt-5 group">
                         <summary
-                            class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                            <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                            class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                            <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶
                                 Afficher le corrigé</span>
                             <span
-                                class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                                class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
                                 Masquer le corrigé</span>
                         </summary>
                         <div
-                            class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                            class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 1 + 2 \leqslant x +
                                 y \leqslant 4 + 5 \) donc \( \boldsymbol{3 \leqslant x + y \leqslant 9} \)</p>
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Pour \( x - y = x +
@@ -819,34 +849,35 @@
                 </div>
 
                 <!-- Exercice 3 -->
-                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-                    <div class="flex items-start gap-3 mb-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                    <div class="flex items-start gap-4 mb-5">
                         <span
-                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">3</span>
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
                         <div>
-                            <h3 class="font-bold text-[#1E293B] dark:text-white">Partie entière</h3>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">Calculer la partie entière des nombres
-                                suivants.</p>
+                            <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Partie entière</h3>
+                            <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Calculer la partie
+                                entière des nombres suivants.</p>
                         </div>
                     </div>
-                    <div class="space-y-2 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                    <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
                         <p>a) \( 7{,}89 \)</p>
                         <p>b) \( -3{,}14 \)</p>
                         <p>c) \( \sqrt{10} \) (indication : \( 3^2 = 9 \) et \( 4^2 = 16 \))</p>
                         <p>d) \( \dfrac{22}{7} \)</p>
                     </div>
 
-                    <details class="mt-4 group">
+                    <details class="mt-5 group">
                         <summary
-                            class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                            <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                            class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                            <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶
                                 Afficher le corrigé</span>
                             <span
-                                class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                                class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
                                 Masquer le corrigé</span>
                         </summary>
                         <div
-                            class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                            class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( E(7{,}89) =
                                 \boldsymbol{7} \)</p>
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( E(-3{,}14) =
@@ -862,33 +893,34 @@
                 </div>
 
                 <!-- Exercice 4 -->
-                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-                    <div class="flex items-start gap-3 mb-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                    <div class="flex items-start gap-4 mb-5">
                         <span
-                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">4</span>
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
                         <div>
-                            <h3 class="font-bold text-[#1E293B] dark:text-white">Encadrement d'un produit et d'un
-                                quotient</h3>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">On donne \( 2 \leqslant a \leqslant 5
-                                \) et \( 1 \leqslant b \leqslant 3 \). Déterminer un encadrement de :</p>
+                            <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Encadrement d'un
+                                produit et d'un quotient</h3>
+                            <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">On donne \( 2 \leqslant a
+                                \leqslant 5 \) et \( 1 \leqslant b \leqslant 3 \). Déterminer un encadrement de :</p>
                         </div>
                     </div>
-                    <div class="space-y-2 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                    <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
                         <p>a) \( a \times b \)</p>
                         <p>b) \( \dfrac{a}{b} \)</p>
                     </div>
 
-                    <details class="mt-4 group">
+                    <details class="mt-5 group">
                         <summary
-                            class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                            <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                            class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                            <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶
                                 Afficher le corrigé</span>
                             <span
-                                class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                                class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
                                 Masquer le corrigé</span>
                         </summary>
                         <div
-                            class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-2 border border-emerald-200 dark:border-emerald-800">
+                            class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Toutes les bornes sont
                                 positives, on peut multiplier membre à membre :</p>
                             <p class="text-emerald-700 dark:text-emerald-300 ml-4">\( 2 \times 1 \leqslant a \times b
@@ -904,38 +936,40 @@
                 </div>
 
                 <!-- Exercice 5 -->
-                <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-                    <div class="flex items-start gap-3 mb-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                    <div class="flex items-start gap-4 mb-5">
                         <span
-                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center mt-0.5">5</span>
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
                         <div>
-                            <h3 class="font-bold text-[#1E293B] dark:text-white">Majorant, minorant, maximum, minimum
-                            </h3>
-                            <p class="text-sm text-slate-500 dark:text-slate-400">Pour chacun des ensembles suivants,
-                                déterminer (s'ils existent) un majorant, un minorant, le maximum et le minimum.</p>
+                            <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Majorant, minorant,
+                                maximum, minimum</h3>
+                            <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Pour chacun des ensembles
+                                suivants, déterminer (s'ils existent) un majorant, un minorant, le maximum et le
+                                minimum.</p>
                         </div>
                     </div>
-                    <div class="space-y-2 font-mono text-sm text-[#1E293B] dark:text-white ml-9">
+                    <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
                         <p>a) \( A = [ -2 ; 3 ] \)</p>
                         <p>b) \( B = ] 0 ; 5 [ \)</p>
                         <p>c) \( C = \{1, 2, 3, 4, 5\} \)</p>
                         <p>d) \( D = [ 1 ; +\infty [ \)</p>
                     </div>
 
-                    <details class="mt-4 group">
+                    <details class="mt-5 group">
                         <summary
-                            class="text-sm font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                            <span class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶
+                            class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                            <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶
                                 Afficher le corrigé</span>
                             <span
-                                class="text-xs bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
+                                class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
                                 Masquer le corrigé</span>
                         </summary>
                         <div
-                            class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-sm space-y-3 border border-emerald-200 dark:border-emerald-800">
+                            class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-4 border-2 border-emerald-200 dark:border-emerald-800">
                             <div class="text-emerald-700 dark:text-emerald-300">
                                 <p><strong>a) \( A = [-2 ; 3] \)</strong></p>
-                                <ul class="list-disc list-inside ml-2 space-y-0.5">
+                                <ul class="list-disc list-inside ml-4 space-y-1">
                                     <li>Majorants : tous les réels \( \geqslant 3 \) (ex : 3, 5, 100)</li>
                                     <li>Minorants : tous les réels \( \leqslant -2 \) (ex : −2, −5, −100)</li>
                                     <li><strong>Maximum = 3</strong> (car 3 ∈ A)</li>
@@ -944,7 +978,7 @@
                             </div>
                             <div class="text-emerald-700 dark:text-emerald-300">
                                 <p><strong>b) \( B = ]0 ; 5[ \)</strong></p>
-                                <ul class="list-disc list-inside ml-2 space-y-0.5">
+                                <ul class="list-disc list-inside ml-4 space-y-1">
                                     <li>Majorants : tous les réels \( \geqslant 5 \)</li>
                                     <li>Minorants : tous les réels \( \leqslant 0 \)</li>
                                     <li><strong>Pas de maximum</strong> (5 ∉ B)</li>
@@ -953,14 +987,14 @@
                             </div>
                             <div class="text-emerald-700 dark:text-emerald-300">
                                 <p><strong>c) \( C = \{1, 2, 3, 4, 5\} \)</strong></p>
-                                <ul class="list-disc list-inside ml-2 space-y-0.5">
+                                <ul class="list-disc list-inside ml-4 space-y-1">
                                     <li><strong>Maximum = 5</strong></li>
                                     <li><strong>Minimum = 1</strong></li>
                                 </ul>
                             </div>
                             <div class="text-emerald-700 dark:text-emerald-300">
                                 <p><strong>d) \( D = [1 ; +\infty[ \)</strong></p>
-                                <ul class="list-disc list-inside ml-2 space-y-0.5">
+                                <ul class="list-disc list-inside ml-4 space-y-1">
                                     <li><strong>Pas de majorant</strong>, donc pas de maximum</li>
                                     <li>Minorants : tous les réels \( \leqslant 1 \)</li>
                                     <li><strong>Minimum = 1</strong> (car 1 ∈ D)</li>
@@ -969,30 +1003,31 @@
                         </div>
                     </details>
                 </div>
-
             </div>
 
-            <!-- MÉMENTO FINAL -->
+            <!-- ============================================================ -->
+            <!-- MÉMENTO FINAL                                                 -->
+            <!-- ============================================================ -->
             <div
-                class="mt-12 p-6 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
-                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">🧠 À
+                class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+                <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À
                     retenir absolument</h3>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
                     <div>
-                        <p class="font-bold text-[#1E293B] dark:text-white">Transitivité</p>
+                        <p class="font-bold text-[#1E293B] dark:text-white text-lg">Transitivité</p>
                         <p class="text-slate-500 dark:text-slate-400">\( a \leqslant b \) et \( b \leqslant c \) ⇒ \( a
                             \leqslant c \)</p>
                     </div>
                     <div>
-                        <p class="font-bold text-[#1E293B] dark:text-white">Multiplication par −1</p>
+                        <p class="font-bold text-[#1E293B] dark:text-white text-lg">Multiplication par −1</p>
                         <p class="text-slate-500 dark:text-slate-400">Change le sens de l'inégalité</p>
                     </div>
                     <div>
-                        <p class="font-bold text-[#1E293B] dark:text-white">Partie entière</p>
+                        <p class="font-bold text-[#1E293B] dark:text-white text-lg">Partie entière</p>
                         <p class="text-slate-500 dark:text-slate-400">\( E(x) \leqslant x < E(x) + 1 \)</p>
                     </div>
                     <div>
-                        <p class="font-bold text-[#1E293B] dark:text-white">Max/Min</p>
+                        <p class="font-bold text-[#1E293B] dark:text-white text-lg">Max/Min</p>
                         <p class="text-slate-500 dark:text-slate-400">Doivent appartenir à l'ensemble</p>
                     </div>
                 </div>
