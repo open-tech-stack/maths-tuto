@@ -1,0 +1,909 @@
+<!-- content/seconde/angles-orientes/complements.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Compléments sur les angles
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Du degré au radian, des angles géométriques aux angles orientés : les fondements de la trigonométrie.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Trigonométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Géométrie</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de radian et maîtriser les conversions degré ↔ radian</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Définir et manipuler les angles orientés de deux vecteurs</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la notion de mesure principale d'un angle orienté</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 1 : HISTORIQUE                                        -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Histoire : Des cordes aux angles
+    </h2>
+
+    <div class="mb-12 p-8 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+        <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+            <p>
+                L'histoire de la mesure des angles est aussi ancienne que celle de l'astronomie. Les
+                <strong>Babyloniens</strong>
+                (vers 2000 av. J.-C.) utilisaient déjà un système sexagésimal (base 60) pour diviser le cercle en 360
+                degrés.
+                Ce choix, probablement lié à leur calendrier de 360 jours, s'est imposé dans toute l'Antiquité.
+            </p>
+            <p>
+                Les <strong>Grecs</strong>, en particulier <strong>Hipparque</strong> et <strong>Ptolémée</strong>,
+                ont développé la <strong>trigonométrie</strong> pour résoudre des problèmes d'astronomie. Ils
+                utilisaient
+                des <strong>cordes</strong> pour mesurer les angles, une approche qui a précédé le concept de sinus.
+            </p>
+            <p>
+                Mais c'est au <strong>XVIIIe siècle</strong>, avec <strong>Euler</strong> et <strong>Lagrange</strong>,
+                que la notion d'<strong>angle orienté</strong> et de <strong>radian</strong> s'est formalisée.
+                Le radian, défini comme le rapport entre la longueur d'un arc et son rayon, a révolutionné l'analyse
+                mathématique en liant la géométrie et le calcul infinitésimal.
+            </p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 2 : LE RADIAN                                         -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Le radian : une mesure naturelle
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 2.1 Définition du radian -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Définition du radian
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Le <strong>radian</strong> (symbole : rad) est la mesure d'un angle au centre qui intercepte
+                    un arc de cercle de <strong>longueur égale au rayon</strong> du cercle.
+                </p>
+            </div>
+
+            <!-- Figure : Le radian -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="TrigoFigure" data-title="Figure 1 : Définition du radian" data-type="unit-circle"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":3,"y":0},{"label":"B","x":1.5,"y":2.598}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","thickness":2},{"from":"O","to":"B","color":"#3B82F6","thickness":2}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"1 rad","color":"#EF4444","showArc":true,"arcRadius":1.2}]'
+                    data-highlight-angles='{"start":0,"end":1.047,"color":"#EF4444","label":"1 rad","radius":1.2}'
+                    data-width="500" data-height="500">
+                </div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    L'angle \( \widehat{AOB} \) mesure 1 radian. L'arc \( \overset{\frown}{AB} \) a la même longueur que
+                    le rayon \( OA \).
+                </div>
+            </div>
+
+            <div
+                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Propriété fondamentale :</span>
+                <p class="mt-2">
+                    La mesure en radians d'un angle est le <strong>rapport</strong> entre la longueur \( l \) de l'arc
+                    qu'il intercepte et le rayon \( R \) du cercle :
+                </p>
+                <div class="text-center font-mono text-xl text-blue-700 dark:text-blue-300 mt-2">
+                    \( \theta = \dfrac{l}{R} \)
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2">
+                    Cette formule montre que le radian est une <strong>mesure sans dimension</strong> (un rapport de
+                    longueurs).
+                </p>
+            </div>
+        </div>
+
+        <!-- 2.2 Relation radian ↔ degré -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Relation entre radians et degrés
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Conversion</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Le tour complet du cercle correspond à \( 360^\circ \) ou \( 2\pi \) radians.
+                </p>
+                <div class="flex flex-wrap justify-center gap-8 mt-4 text-xl font-mono">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        \( 180^\circ = \pi \, \text{rad} \)
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        \( 1^\circ = \dfrac{\pi}{180} \, \text{rad} \)
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900 px-6 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        \( 1 \, \text{rad} = \dfrac{180}{\pi}^\circ \approx 57.3^\circ \)
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tableau des conversions -->
+            <div class="overflow-x-auto mb-4">
+                <table class="w-full text-base md:text-lg border-collapse">
+                    <thead>
+                        <tr class="bg-slate-100 dark:bg-slate-800">
+                            <th
+                                class="p-3 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
+                                Degrés (°)</th>
+                            <th
+                                class="p-3 border-2 border-slate-200 dark:border-slate-700 text-left text-[#1E293B] dark:text-white font-bold">
+                                Radians (rad)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-600 dark:text-slate-300 font-mono">
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">0°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">0</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">30°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">π/6</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">45°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">π/4</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">60°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">π/3</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">90°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">π/2</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">120°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">2π/3</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">135°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">3π/4</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">150°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">5π/6</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">180°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">π</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">210°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">7π/6</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">225°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">5π/4</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">240°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">4π/3</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">270°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">3π/2</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">300°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">5π/3</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">315°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">7π/4</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">330°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">11π/6</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">360°</td>
+                            <td class="p-3 border-2 border-slate-200 dark:border-slate-700">2π</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Cercle trigonométrique -->
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="TrigoFigure" data-title="Figure 2 : Cercle trigonométrique - Radians et degrés"
+                    data-type="unit-circle" data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-show-degrees="true" data-show-radians="true" data-width="550" data-height="550">
+                </div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Le cercle trigonométrique avec les angles en degrés (extérieur) et en radians (intérieur).
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Mesures en radians et en degrés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Mesures en radians et en degrés
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Convertir \( 45^\circ \) en radians :
+                    </p>
+                    <div
+                        class="font-mono text-emerald-700 dark:text-emerald-300 mt-2 p-2 bg-white dark:bg-slate-900 rounded border-2 border-emerald-200 dark:border-emerald-700">
+                        \( 45^\circ = 45 \times \dfrac{\pi}{180} = \dfrac{\pi}{4} \, \text{rad} \)
+                    </div>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Convertir \( \dfrac{5\pi}{6} \) radians en degrés :
+                    </p>
+                    <div
+                        class="font-mono text-emerald-700 dark:text-emerald-300 mt-2 p-2 bg-white dark:bg-slate-900 rounded border-2 border-emerald-200 dark:border-emerald-700">
+                        \( \dfrac{5\pi}{6} \, \text{rad} = \dfrac{5\pi}{6} \times \dfrac{180}{\pi} = 150^\circ \)
+                    </div>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Convertir \( 1 \) radian en degrés :
+                    </p>
+                    <div
+                        class="font-mono text-emerald-700 dark:text-emerald-300 mt-2 p-2 bg-white dark:bg-slate-900 rounded border-2 border-emerald-200 dark:border-emerald-700">
+                        \( 1 \, \text{rad} = \dfrac{180}{\pi}^\circ \approx 57,3^\circ \)
+                    </div>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/30 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-lg text-amber-700 dark:text-amber-300">💡 Astuce</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Pour retenir la conversion : <strong>π radians = 180 degrés</strong>.
+                        C'est la relation fondamentale à connaître !
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 3 : ANGLES ORIENTÉS DE DEUX VECTEURS                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Angles orientés de deux vecteurs
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 3.1 Présentation -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Introduction aux angles orientés
+            </h3>
+
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
+                Un <strong>angle orienté</strong> est un angle qui possède un <strong>sens</strong> :
+                on distingue le sens <strong>direct</strong> (trigonométrique, positif) et le sens
+                <strong>indirect</strong>
+                (horaire, négatif).
+            </p>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center">
+                    L'<strong>angle orienté</strong> \( (\vec{u}, \vec{v}) \) est l'angle de rotation qui permet
+                    de passer du vecteur \( \vec{u} \) au vecteur \( \vec{v} \) en tournant dans le sens
+                    <strong>trigonométrique</strong> (sens inverse des aiguilles d'une montre).
+                </p>
+            </div>
+
+            <!-- Figure : Angle orienté -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="TrigoFigure" data-title="Figure 3 : Angle orienté de deux vecteurs"
+                    data-type="angle" data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":3,"y":0},{"label":"B","x":1.5,"y":2.598},{"label":"C","x":-1.5,"y":2.598}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","thickness":2},{"from":"O","to":"B","color":"#10B981","thickness":2},{"from":"O","to":"C","color":"#F59E0B","thickness":2}]'
+                    data-angles='[
+                        {"vertex":"O","from":"A","to":"B","label":"(\\vec{u},\\vec{v})","color":"#EF4444","oriented":true,"arcRadius":1.2},
+                        {"vertex":"O","from":"B","to":"C","label":"(\\vec{v},\\vec{w})","color":"#8B5CF6","oriented":true,"arcRadius":0.9}
+                     ]' data-width="500" data-height="500">
+                </div>
+                <div class="mt-3 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-center">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( \vec{u} = \overrightarrow{OA}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (bleu)</span>
+                    </div>
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( \vec{v} = \overrightarrow{OB}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (vert)</span>
+                    </div>
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( \vec{w} = \overrightarrow{OC}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (orange)</span>
+                    </div>
+                </div>
+                <div class="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( (\vec{u},\vec{v}) = 60^\circ \) (rouge) et \( (\vec{v},\vec{w}) = 90^\circ \) (violet) en sens
+                    trigonométrique.
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.2 Sens direct et indirect -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Sens direct et indirect
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div
+                    class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 text-center mb-3">↺ Sens direct
+                    </p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center">
+                        Rotation dans le sens <strong>trigonométrique</strong> (inverse des aiguilles d'une montre).
+                    </p>
+                    <div class="flex justify-center mt-3">
+                        <svg width="120" height="120"
+                            class="border-2 border-emerald-200 dark:border-emerald-700 rounded-xl bg-white dark:bg-slate-900">
+                            <circle cx="60" cy="60" r="40" fill="none" stroke="#10B981" stroke-width="2" />
+                            <line x1="60" y1="60" x2="100" y2="60" stroke="#10B981" stroke-width="2"
+                                marker-end="url(#arrow-dir)" />
+                            <path d="M 60 60 L 60 20" stroke="#EF4444" stroke-width="2" marker-end="url(#arrow-dir2)" />
+                            <text x="40" y="50" class="text-xs fill-emerald-600">+</text>
+                            <defs>
+                                <marker id="arrow-dir" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#10B981" />
+                                </marker>
+                                <marker id="arrow-dir2" markerWidth="8" markerHeight="6" refX="8" refY="3"
+                                    orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#EF4444" />
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 text-center mt-2">
+                        Rotation positive (contre les aiguilles)
+                    </p>
+                </div>
+                <div
+                    class="p-6 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-xl text-rose-700 dark:text-rose-300 text-center mb-3">↻ Sens indirect</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center">
+                        Rotation dans le sens <strong>horaire</strong> (des aiguilles d'une montre).
+                    </p>
+                    <div class="flex justify-center mt-3">
+                        <svg width="120" height="120"
+                            class="border-2 border-rose-200 dark:border-rose-700 rounded-xl bg-white dark:bg-slate-900">
+                            <circle cx="60" cy="60" r="40" fill="none" stroke="#EF4444" stroke-width="2" />
+                            <line x1="60" y1="60" x2="100" y2="60" stroke="#EF4444" stroke-width="2"
+                                marker-end="url(#arrow-ind)" />
+                            <path d="M 60 60 L 60 100" stroke="#3B82F6" stroke-width="2"
+                                marker-end="url(#arrow-ind2)" />
+                            <text x="40" y="65" class="text-xs fill-rose-600">−</text>
+                            <defs>
+                                <marker id="arrow-ind" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#EF4444" />
+                                </marker>
+                                <marker id="arrow-ind2" markerWidth="8" markerHeight="6" refX="8" refY="3"
+                                    orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#3B82F6" />
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 text-center mt-2">
+                        Rotation négative (sens des aiguilles)
+                    </p>
+                </div>
+            </div>
+
+            <div
+                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300 mt-4">
+                <span class="font-bold text-blue-700 dark:text-blue-300">💡 Convention :</span>
+                <span class="text-slate-600 dark:text-slate-400">
+                    En mathématiques, le <strong>sens direct</strong> (trigonométrique) est le sens positif.
+                    On le note par un signe <span class="text-emerald-600 font-bold">+</span>.
+                    Le <strong>sens indirect</strong> est le sens négatif, noté <span
+                        class="text-rose-600 font-bold">−</span>.
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 4 : ORIENTATION DU PLAN                               -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Orientation du plan
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 4.1 Plan orienté -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.1 Plan orienté et repère orthonormé direct
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définitions</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-300">
+                    <p>
+                        Un <strong>plan orienté</strong> est un plan dans lequel on a choisi un <strong>sens de
+                            rotation</strong>
+                        positif (le sens trigonométrique).
+                    </p>
+                    <p>
+                        Un <strong>repère orthonormé direct</strong> \( (O, \vec{i}, \vec{j}) \) est un repère où :
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 ml-6">
+                        <li>Les vecteurs \( \vec{i} \) et \( \vec{j} \) sont <strong>orthogonaux</strong></li>
+                        <li>Ils ont la <strong>même norme</strong> (1 unité)</li>
+                        <li>L'angle orienté \( (\vec{i}, \vec{j}) \) est <strong>direct</strong> : \( (\vec{i}, \vec{j})
+                            = \dfrac{\pi}{2} \)
+                            (90° dans le sens trigonométrique)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Figure : Repère orthonormé direct -->
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="TrigoFigure" data-title="Figure 4 : Repère orthonormé direct"
+                    data-type="direct-repere" data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"I","x":3,"y":0},{"label":"J","x":0,"y":3}]' data-segments='[
+                        {"from":"O","to":"I","color":"#3B82F6","thickness":2},
+                        {"from":"O","to":"J","color":"#10B981","thickness":2}
+                     ]' data-angles='[
+                        {"vertex":"O","from":"I","to":"J","label":"\\frac{\\pi}{2}","color":"#EF4444","oriented":true,"arcRadius":0.8}
+                     ]' data-axes="true" data-grid="true" data-width="500" data-height="500">
+                </div>
+                <div class="mt-3 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-center">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( \vec{i} = \overrightarrow{OI}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (bleu)</span>
+                    </div>
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( \vec{j} = \overrightarrow{OJ}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (vert)</span>
+                    </div>
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                        <span class="font-bold text-[#1E293B] dark:text-white">\( (\vec{i}, \vec{j}) = \dfrac{\pi}{2}
+                            \)</span>
+                        <span class="text-slate-500 dark:text-slate-400"> (direct)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4.2 Cercle orienté -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.2 Cercle orienté
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center">
+                    Un <strong>cercle orienté</strong> est un cercle sur lequel on a défini un <strong>sens de
+                        parcours</strong> :
+                    le sens direct (trigonométrique) est le sens <strong>inverse des aiguilles d'une montre</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Parcours direct</p>
+                    <div class="flex justify-center mt-2">
+                        <svg width="150" height="150"
+                            class="border-2 border-emerald-200 dark:border-emerald-700 rounded-xl bg-white dark:bg-slate-900">
+                            <circle cx="75" cy="75" r="50" fill="none" stroke="#10B981" stroke-width="2" />
+                            <path d="M 75 25 A 50 50 0 1 1 124 75" stroke="#10B981" stroke-width="3" fill="none"
+                                marker-end="url(#arrow-circle-dir)" />
+                            <circle cx="75" cy="75" r="4" fill="#10B981" />
+                            <defs>
+                                <marker id="arrow-circle-dir" markerWidth="8" markerHeight="6" refX="8" refY="3"
+                                    orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#10B981" />
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 text-center mt-2">Sens trigonométrique (+) ↺
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-lg text-rose-700 dark:text-rose-300">✅ Parcours indirect</p>
+                    <div class="flex justify-center mt-2">
+                        <svg width="150" height="150"
+                            class="border-2 border-rose-200 dark:border-rose-700 rounded-xl bg-white dark:bg-slate-900">
+                            <circle cx="75" cy="75" r="50" fill="none" stroke="#EF4444" stroke-width="2" />
+                            <path d="M 75 25 A 50 50 0 1 0 26 75" stroke="#EF4444" stroke-width="3" fill="none"
+                                marker-end="url(#arrow-circle-ind)" />
+                            <circle cx="75" cy="75" r="4" fill="#EF4444" />
+                            <defs>
+                                <marker id="arrow-circle-ind" markerWidth="8" markerHeight="6" refX="8" refY="3"
+                                    orient="auto">
+                                    <polygon points="0 0, 8 3, 0 6" fill="#EF4444" />
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 text-center mt-2">Sens horaire (−) ↻</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 5 : MESURE PRINCIPALE                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
+        Mesure principale d'un angle orienté
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 5.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                5.1 Définition de la mesure principale
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    La <strong>mesure principale</strong> d'un angle orienté est sa mesure dans l'intervalle
+                    \( ]-\pi, \pi] \) (soit \( ]-180^\circ, 180^\circ] \)).
+                </p>
+                <div class="flex justify-center mt-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-3 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white font-mono">
+                            \( -\pi < \theta \leqslant \pi \) ou \( -180^\circ < \theta \leqslant 180^\circ \) </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                        \( \dfrac{7\pi}{4} \) a pour mesure principale \( -\dfrac{\pi}{4} \) car \( \dfrac{7\pi}{4} =
+                        -\dfrac{\pi}{4} + 2\pi \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                        \( \dfrac{5\pi}{3} \) a pour mesure principale \( -\dfrac{\pi}{3} \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                        \( -3\pi \) a pour mesure principale \( -\pi \) (car \( -3\pi = -\pi - 2\pi \)).
+                    </p>
+                </div>
+            </div>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-amber-600 dark:text-amber-400 text-lg">💡 Astuce :</span>
+                <p class="mt-2">
+                    Pour trouver la mesure principale, on ajoute ou on soustrait \( 2\pi \) (ou \( 360^\circ \))
+                    autant de fois que nécessaire pour tomber dans l'intervalle \( ]-\pi, \pi] \).
+                </p>
+            </div>
+
+            <!-- Figure : Mesures principales -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mt-4">
+                <div data-component="TrigoFigure"
+                    data-title="Figure 5 : Mesures principales sur le cercle trigonométrique" data-type="unit-circle"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3" data-show-degrees="true"
+                    data-show-radians="true" data-width="550" data-height="550">
+                </div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Les mesures principales sont dans l'intervalle \( ]-\pi, \pi] \) (de −180° à 180°).
+                </div>
+            </div>
+        </div>
+
+        <!-- 5.2 Propriétés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                5.2 Propriétés des angles orientés
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-lg text-[#1E293B] dark:text-white mb-3">① Propriété fondamentale</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                        Deux mesures d'un même angle orienté diffèrent d'un <strong>multiple entier</strong> de \( 2\pi
+                        \).
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center font-mono">
+                        Si \( \theta \) et \( \theta' \) sont deux mesures de \( (\vec{u}, \vec{v}) \),
+                        alors \( \theta' = \theta + 2k\pi \) avec \( k \in \mathbb{Z} \).
+                    </div>
+                </div>
+                <div
+                    class="p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-lg text-[#1E293B] dark:text-white mb-3">② Égalité des angles orientés</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                        Deux angles orientés \( (\vec{u}, \vec{v}) \) et \( (\vec{u'}, \vec{v'}) \) sont
+                        <strong>égaux</strong>
+                        si leurs mesures principales sont <strong>identiques</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        \( (\vec{u}, \vec{v}) = (\vec{u'}, \vec{v'}) \iff \theta \equiv \theta' \pmod{2\pi} \)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 6 : APPLICATIONS                                      -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">6</span>
+        Applications et exercices
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Conversion degrés ↔ radians
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Convertir les angles suivants
+                        dans l'unité demandée.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( 120^\circ \) → radians</p>
+                <p>b) \( \dfrac{7\pi}{6} \) rad → degrés</p>
+                <p>c) \( 225^\circ \) → radians</p>
+                <p>d) \( \dfrac{11\pi}{12} \) rad → degrés</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 120^\circ = 120 \times
+                        \dfrac{\pi}{180} = \dfrac{2\pi}{3} \, \text{rad} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \dfrac{7\pi}{6} \,
+                        \text{rad} = \dfrac{7\pi}{6} \times \dfrac{180}{\pi} = 210^\circ \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( 225^\circ = 225 \times
+                        \dfrac{\pi}{180} = \dfrac{5\pi}{4} \, \text{rad} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \dfrac{11\pi}{12} \,
+                        \text{rad} = \dfrac{11\pi}{12} \times \dfrac{180}{\pi} = 165^\circ \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Mesure principale</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Déterminer la mesure principale
+                        de chaque angle.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( \dfrac{17\pi}{6} \)</p>
+                <p>b) \( -\dfrac{13\pi}{4} \)</p>
+                <p>c) \( 420^\circ \)</p>
+                <p>d) \( -225^\circ \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \dfrac{17\pi}{6} =
+                        \dfrac{5\pi}{6} + 2\pi \) → mesure principale : \( \boldsymbol{\dfrac{5\pi}{6}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( -\dfrac{13\pi}{4} =
+                        -\dfrac{5\pi}{4} - 2\pi = \dfrac{3\pi}{4} - 2\pi \) → mesure principale : \(
+                        \boldsymbol{\dfrac{3\pi}{4}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( 420^\circ = 60^\circ +
+                        360^\circ \) → mesure principale : \( \boldsymbol{60^\circ} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( -225^\circ = 135^\circ -
+                        360^\circ \) → mesure principale : \( \boldsymbol{135^\circ} \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Angles orientés</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans le cercle trigonométrique,
+                        déterminer l'angle orienté.</p>
+                </div>
+            </div>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>Sur le cercle trigonométrique, on place les points A(1,0), B(0,1), C(-1,0), D(0,-1).</p>
+                <p>a) \( (\overrightarrow{OA}, \overrightarrow{OB}) \)</p>
+                <p>b) \( (\overrightarrow{OB}, \overrightarrow{OC}) \)</p>
+                <p>c) \( (\overrightarrow{OC}, \overrightarrow{OD}) \)</p>
+                <p>d) \( (\overrightarrow{OD}, \overrightarrow{OA}) \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( (\overrightarrow{OA},
+                        \overrightarrow{OB}) = \boldsymbol{\dfrac{\pi}{2}} \) (rotation de 90° dans le sens direct)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( (\overrightarrow{OB},
+                        \overrightarrow{OC}) = \boldsymbol{\dfrac{\pi}{2}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( (\overrightarrow{OC},
+                        \overrightarrow{OD}) = \boldsymbol{\dfrac{\pi}{2}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( (\overrightarrow{OD},
+                        \overrightarrow{OA}) = \boldsymbol{\dfrac{\pi}{2}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 Remarque : chaque rotation est de
+                        \( \dfrac{\pi}{2} \) dans le sens trigonométrique.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Radian</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \theta = \dfrac{l}{R} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Conversion</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( 180^\circ = \pi \, \text{rad} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Mesure principale</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( -\pi < \theta \leqslant \pi \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Angle orienté</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( (\vec{u}, \vec{v}) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Sens direct</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Trigonométrique (+) ↺</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Sens indirect</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Horaire (−) ↻</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Repère direct</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( (\vec{i}, \vec{j}) = \dfrac{\pi}{2} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Périodicité</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \theta + 2k\pi \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>
