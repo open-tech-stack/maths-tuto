@@ -7,13 +7,11 @@ import { JSX, useEffect, useRef, useState } from "react";
 import renderMathInElement from "katex/contrib/auto-render";
 import VectorFigure from "./VectorFigure";
 import CircleFigure from "./CircleFigure";
-import TrigoFigure from "./TrigoFigure";
 
 // Map des composants disponibles
 const componentMap: Record<string, React.ComponentType<any>> = {
   VectorFigure,
   CircleFigure,
-  TrigoFigure,
 };
 
 export default function MathContent({ html }: { html: string }) {
@@ -63,17 +61,22 @@ function toCamelCase(key: string): string {
 }
 
 // ✅ Fonction pour parser les props depuis les data-attributes
+// Accepte les valeurs entre guillemets DOUBLES ("...") ou SIMPLES ('...'),
+// ce qui est indispensable pour les props JSON (data-points='[{"label":...}]').
 function parsePropsFromDataAttributes(attrString: string): Record<string, any> {
   const props: Record<string, any> = {};
 
+  // data-nom-attribut="valeur"  OU  data-nom-attribut='valeur'
   const attrRegex = /data-([\w-]+)=(?:"([^"]*)"|'([^']*)')/g;
   let match;
 
   while ((match = attrRegex.exec(attrString)) !== null) {
     const key = toCamelCase(match[1]);
+    // match[2] = valeur si guillemets doubles, match[3] = valeur si guillemets simples
     let value: any = match[2] !== undefined ? match[2] : match[3];
 
     try {
+      // Essayer de parser le JSON pour les objets et tableaux
       if (value.startsWith("{") && value.endsWith("}")) {
         value = JSON.parse(value);
       } else if (value.startsWith("[") && value.endsWith("]")) {
@@ -87,7 +90,9 @@ function parsePropsFromDataAttributes(attrString: string): Record<string, any> {
       } else if (value === "null") {
         value = null;
       }
+      // Sinon, garder comme string
     } catch (error) {
+      // Si le parsing JSON échoue, garder la valeur comme string
       console.debug(`[MathContent] Parse error for ${key}:`, error);
     }
 
@@ -101,11 +106,13 @@ function parsePropsFromDataAttributes(attrString: string): Record<string, any> {
 function parseComponents(html: string): (string | JSX.Element)[] {
   const results: (string | JSX.Element)[] = [];
 
+  // Regex pour les div avec data-component
   const divRegex = /<div\s+data-component="([^"]+)"\s+([^>]*?)><\/div>/g;
   let lastIndex = 0;
   let match;
 
   while ((match = divRegex.exec(html)) !== null) {
+    // Texte avant la balise
     if (match.index > lastIndex) {
       results.push(html.substring(lastIndex, match.index));
     }
@@ -115,6 +122,7 @@ function parseComponents(html: string): (string | JSX.Element)[] {
     const Component = componentMap[componentType];
 
     if (!Component) {
+      // Si le composant n'existe pas, on garde le HTML brut
       results.push(
         `<div data-component="${componentType}" ${attrString}></div>`,
       );
@@ -138,6 +146,7 @@ function parseComponents(html: string): (string | JSX.Element)[] {
     lastIndex = match.index + match[0].length;
   }
 
+  // Texte restant
   if (lastIndex < html.length) {
     results.push(html.substring(lastIndex));
   }
