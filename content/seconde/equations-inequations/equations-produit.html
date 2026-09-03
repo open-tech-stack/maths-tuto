@@ -1,0 +1,934 @@
+<!-- content/seconde/equations-inequations/equations-produit.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Équations et Inéquations liant des Polynômes
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Produits de polynômes, équations produit, inéquations produit — Maîtriser la résolution par factorisation.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir réduire un problème polynomial en une équation ou inéquation</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la résolution d'équations et inéquations produit</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir utiliser le tableau de signes pour les inéquations produits</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : RÉDUIRE UN PROBLÈME EN ÉQUATION/INÉQUATION        -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Réduire un Problème Polynomial en Équation ou Inéquation
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 De la situation au polynôme
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Pourquoi réduire ?</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Dans de nombreux problèmes, on cherche à déterminer les valeurs d'une variable qui satisfont
+                    une condition. Cette condition peut s'écrire sous la forme d'une <strong>équation</strong>
+                    (égalité) ou d'une <strong>inéquation</strong> (inégalité) faisant intervenir des polynômes.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Principe général</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour résoudre un problème polynomial :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-xl md:text-2xl font-bold text-[#1E293B] dark:text-white">
+                            Problème concret <br> <span class="text-slate-400 text-base">↓</span> <br>
+                            Modélisation mathématique <br> <span class="text-slate-400 text-base">↓</span> <br>
+                            Équation ou Inéquation polynomiale <br> <span class="text-slate-400 text-base">↓</span> <br>
+                            Résolution → Solution(s)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    La modélisation consiste à traduire les conditions du problème en expressions mathématiques.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple concret</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Un rectangle a une longueur supérieure de 3 cm à sa largeur. Son aire est de 40 cm².
+                        Quelles sont ses dimensions ?
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Soit \( x \) la largeur. Alors la longueur
+                            est \( x+3 \).</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Aire = longueur × largeur = \( x(x+3) = 40
+                            \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] font-bold dark:text-emerald-300">
+                            \( x^2 + 3x - 40 = 0 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="text-blue-700 dark:text-blue-300 font-semibold text-xl mb-2">📐 Étapes clés</p>
+                    <ul class="list-decimal pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li><strong>Identifier</strong> l'inconnue (ce qu'on cherche)</li>
+                        <li><strong>Exprimer</strong> les conditions en fonction de l'inconnue</li>
+                        <li><strong>Écrire</strong> l'équation ou l'inéquation correspondante</li>
+                        <li><strong>Résoudre</strong> l'équation ou l'inéquation</li>
+                        <li><strong>Interpréter</strong> le résultat dans le contexte du problème</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-rose-50 dark:bg-rose-950/20 rounded-2xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">⚠️ Attention :</span>
+                Il faut toujours <strong>vérifier</strong> que les solutions trouvées ont un sens dans le contexte du
+                problème
+                (par exemple, une longueur doit être positive).
+            </div>
+        </div>
+
+        <!-- 1.2 Réduction d'une équation polynomiale -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Réduction d'une équation polynomiale
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Méthode de réduction</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pour réduire une équation polynomiale, on :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">① Ramener tout à gauche</p>
+                        <p class="text-slate-600 dark:text-slate-400">Transposer tous les termes dans le membre de
+                            gauche pour obtenir \( P(x) = 0 \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">Ex : \( 2x + 3 = x - 1 \) → \(
+                            x + 4 = 0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">② Factoriser</p>
+                        <p class="text-slate-600 dark:text-slate-400">Factoriser le polynôme \( P(x) \) pour obtenir un
+                            produit de facteurs.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">Ex : \( x^2 - 5x + 6 =
+                            (x-2)(x-3) \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">③ Appliquer la règle du produit nul</p>
+                        <p class="text-slate-600 dark:text-slate-400">Un produit est nul si et seulement si l'un des
+                            facteurs est nul.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">\( (x-2)(x-3) = 0 \) → \( x = 2
+                            \) ou \( x = 3 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">④ Vérifier</p>
+                        <p class="text-slate-600 dark:text-slate-400">Vérifier que les solutions trouvées sont valides
+                            (domaine de définition).</p>
+                        <p class="text-sm text-slate-400 mt-1">Attention aux valeurs interdites !</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé de réduction
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Problème :</strong> Trouver deux nombres dont la somme est 7 et le produit est 12.
+                        </p>
+                        <p class="mt-2"><strong>Réduction :</strong></p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">Soit \( x \) le premier nombre. Le deuxième
+                            est \( 7 - x \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">Produit : \( x(7 - x) = 12 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 7x - x^2 = 12 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( -x^2 + 7x - 12 = 0 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 7x + 12 = 0 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( (x - 3)(x - 4) = 0 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] font-bold dark:text-emerald-300">
+                            Solutions : \( x = 3 \) ou \( x = 4 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Les deux nombres sont donc 3 et 4.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Réduction d'une inéquation polynomiale -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Réduction d'une inéquation polynomiale
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📐 Méthode de réduction</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pour réduire une inéquation polynomiale, on :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">① Ramener tout à gauche</p>
+                        <p class="text-slate-600 dark:text-slate-400">Transposer tous les termes dans le membre de
+                            gauche pour obtenir \( P(x) \leqslant 0 \) ou \( P(x) \geqslant 0 \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">Ex : \( 2x + 3 \leqslant x - 1
+                            \) → \( x + 4 \leqslant 0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">② Factoriser</p>
+                        <p class="text-slate-600 dark:text-slate-400">Factoriser le polynôme \( P(x) \) pour obtenir un
+                            produit de facteurs.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">Ex : \( x^2 - 5x + 6 \leqslant
+                            0 \) → \( (x-2)(x-3) \leqslant 0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">③ Étudier le signe</p>
+                        <p class="text-slate-600 dark:text-slate-400">Construire un tableau de signes pour déterminer où
+                            le produit est négatif ou positif.</p>
+                        <p class="text-sm text-slate-400 mt-1">On lit les intervalles solutions directement.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">④ Vérifier</p>
+                        <p class="text-slate-600 dark:text-slate-400">Vérifier que les solutions trouvées sont dans le
+                            domaine de définition.</p>
+                        <p class="text-sm text-slate-400 mt-1">Ne pas oublier les valeurs interdites !</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé de réduction
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Problème :</strong> Pour quelles valeurs de \( x \) le carré de \( x \) est-il
+                            inférieur ou égal à \( 2x + 3 \) ?</p>
+                        <p class="mt-2"><strong>Réduction :</strong></p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 \leqslant 2x + 3 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 2x - 3 \leqslant 0 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( (x - 3)(x + 1) \leqslant 0 \)</p>
+                        <p class="mt-2"><strong>Tableau de signes :</strong></p>
+                        <div class="overflow-x-auto mt-2">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 3 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( (x-3)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( (x+1)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\(
+                                            (x-3)(x+1) \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">
+                                            +</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600 font-bold">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">
+                                            +</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold mt-2">
+                            \( \mathcal{S} = [-1, 3] \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : MÉTHODES DE RÉSOLUTION                             -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Méthodes de Résolution
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Équations produit nul -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Équations produit nul
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Règle du produit nul</p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( A \times B = 0 \iff A = 0 \quad \text{ou} \quad B = 0 \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Un produit de facteurs est nul si et seulement si <strong>au moins l'un des facteurs</strong> est
+                    nul.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (2x - 4)(x + 3) = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( 2x - 4 = 0 \) → \( x = 2 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x + 3 = 0 \) → \( x = -3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] font-bold dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-3, 2\} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( x(x - 5)(2x + 1) = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x - 5 = 0 \) → \( x = 5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 2x + 1 = 0 \) → \( x = -\frac{1}{2} \)</p>
+                    <p
+                        class="font-mono font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \left\{-\frac{1}{2}, 0, 5\right\} \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège fréquent :</span>
+                Ne pas confondre \( A \times B = 0 \) avec \( A \times B = k \) (où \( k \neq 0 \)).
+                Pour \( A \times B = k \), la règle du produit nul <strong>ne s'applique pas</strong>.
+            </div>
+        </div>
+
+        <!-- 2.2 Inéquations produit -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Inéquations produit — Tableau de signes
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Méthode du tableau de signes</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pour résoudre une inéquation de la forme \( P(x) \leqslant 0 \) ou \( P(x) \geqslant 0 \), où \(
+                    P(x) \) est un produit de facteurs :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">① Factoriser</p>
+                        <p class="text-slate-600 dark:text-slate-400">Factoriser complètement le polynôme.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">\( P(x) = (x-a)(x-b)(x-c) \)
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">② Trouver les racines</p>
+                        <p class="text-slate-600 dark:text-slate-400">Déterminer les valeurs qui annulent chaque
+                            facteur.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">\( x = a, x = b, x = c \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">③ Construire le tableau</p>
+                        <p class="text-slate-600 dark:text-slate-400">Placer les racines dans l'ordre croissant.
+                            Déterminer le signe de chaque facteur sur chaque intervalle.</p>
+                        <p class="text-sm text-slate-400 mt-1">Utiliser la règle : \( ax + b \) est du signe de \( a \)
+                            après la racine.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">④ Lire les solutions</p>
+                        <p class="text-slate-600 dark:text-slate-400">Utiliser la règle des signes pour un produit. Lire
+                            les intervalles où le produit a le signe désiré.</p>
+                        <p class="text-sm text-slate-400 mt-1">Ne pas oublier les valeurs interdites !</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p><strong>Résoudre :</strong> \( (x-1)(x+2)(x-3) \leqslant 0 \)</p>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 1 :</strong> Racines : \( x = -2, 1, 3 \)</p>
+                        <p><strong>Étape 2 :</strong> Tableau de signes :</p>
+                        <div class="overflow-x-auto mt-2">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -2 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 3 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( (x-1)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( (x+2)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( (x-3)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">
+                                            +</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">Produit
+                                        </td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600 font-bold">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">
+                                            +</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600 font-bold">
+                                            -</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">
+                                            +</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="mt-2"><strong>Étape 3 :</strong> On cherche où le produit est \( \leqslant 0 \)
+                            (négatif ou nul).</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold mt-2">
+                            \( \mathcal{S} = ]-\infty; -2] \cup [1; 3] \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Cas particuliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Cas particuliers
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 1 : Carré parfait</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (x-a)^2 \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Un carré est toujours positif ou nul.</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( (x-a)^2 \leqslant 0 \iff (x-a)^2 = 0 \iff x = a \)
+                    </p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold mt-1">
+                        \( \mathcal{S} = \{a\} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">Cas 2 : Somme de carrés</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (x-a)^2 + (x-b)^2 = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Une somme de carrés est nulle si et seulement si
+                        chaque carré est nul.</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x = a \) et \( x = b \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold mt-1">
+                        Si \( a \neq b \), \( \mathcal{S} = \varnothing \)</p>
+                </div>
+                <div
+                    class="p-5 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800">
+                    <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-2">Cas 3 : Produit de signes
+                        connus</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (x-a)^n (x-b)^m \geqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Si \( n \) est pair, le signe de \( (x-a)^n \)
+                        est toujours \( \geqslant 0 \).</p>
+                    <p class="text-slate-600 dark:text-slate-400">Si \( n \) est impair, le signe est celui de \( (x-a)
+                        \).</p>
+                    <p class="text-sm text-slate-400 mt-1">Adapter le tableau de signes en conséquence.</p>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-2">Cas 4 : Pas de solution</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (x-a)^2 + 1 \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( (x-a)^2 + 1 \geqslant 1 > 0 \) pour tout \( x
+                        \).</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white font-bold mt-1">
+                        \( \mathcal{S} = \varnothing \)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Équations produit -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Équations produit</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les équations suivantes
+                        dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( (2x - 3)(x + 4) = 0 \)</p>
+                    <p>b) \( x(x - 5)(2x + 1) = 0 \)</p>
+                    <p>c) \( (x^2 - 4)(x + 1) = 0 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( (3x - 6)^2(x + 2) = 0 \)</p>
+                    <p>e) \( (x^2 - 9)(2x + 3) = 0 \)</p>
+                    <p>f) \( x^3 - 5x^2 + 4x = 0 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( (2x-3)(x+4)=0 \) → \(
+                        x=\frac{3}{2} \) ou \( x=-4 \). <strong>\( \mathcal{S} = \{-4, \frac{3}{2}\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( x(x-5)(2x+1)=0 \) → \( x=0,
+                        x=5, x=-\frac{1}{2} \). <strong>\( \mathcal{S} = \{-\frac{1}{2}, 0, 5\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( (x^2-4)(x+1)=0 \) → \(
+                        (x-2)(x+2)(x+1)=0 \) → \( x=-2, -1, 2 \). <strong>\( \mathcal{S} = \{-2, -1, 2\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( (3x-6)^2(x+2)=0 \) → \(
+                        3x-6=0 \) → \( x=2 \) (racine double) ou \( x=-2 \). <strong>\( \mathcal{S} = \{-2, 2\}
+                            \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( (x^2-9)(2x+3)=0 \) → \(
+                        (x-3)(x+3)(2x+3)=0 \) → \( x=-3, -\frac{3}{2}, 3 \). <strong>\( \mathcal{S} = \{-3,
+                            -\frac{3}{2}, 3\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( x^3 - 5x^2 + 4x =
+                        x(x^2-5x+4)=x(x-1)(x-4)=0 \) → \( x=0, 1, 4 \). <strong>\( \mathcal{S} = \{0, 1, 4\} \)</strong>
+                    </p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Inéquations produit -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inéquations produit</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les inéquations
+                        suivantes dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( (x - 2)(x + 3) \leqslant 0 \)</p>
+                    <p>b) \( (x + 1)(x - 4) > 0 \)</p>
+                    <p>c) \( x(x - 3) \geqslant 0 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( (x - 1)^2(x + 2) < 0 \)</p>
+                            <p>e) \( (x^2 - 1)(x - 3) \geqslant 0 \)</p>
+                            <p>f) \( (x^2 - 5x + 6)(x + 1) \leqslant 0 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé détaillé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">a) \( (x-2)(x+3) \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Racines : \( -3, 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in [-3, 2] \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold">
+                            \( \mathcal{S} = [-3, 2] \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">b) \( (x+1)(x-4) > 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Racines : \( -1, 4 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; -1[ \cup
+                            ]4; +\infty[ \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold">
+                            \( \mathcal{S} = ]-\infty; -1[ \cup ]4; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">c) \( x(x-3) \geqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Racines : \( 0, 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; 0] \cup [3;
+                            +\infty[ \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold">
+                            \( \mathcal{S} = ]-\infty; 0] \cup [3; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">d) \( (x-1)^2(x+2) < 0 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( (x-1)^2 \geqslant 0 \) pour tout \( x
+                                    \).</p>
+                                <p class="text-slate-600 dark:text-slate-400">Le produit est du signe de \( (x+2) \)
+                                    (sauf en \( x=1 \) où il est nul).</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( x+2 < 0 \) → \( x < -2 \)</p>
+                                        <p
+                                            class="font-mono text-[#1E293B] font-bold dark:text-amber-300">
+                                            \( \mathcal{S} = ]-\infty; -2[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">e) \( (x^2-1)(x-3) \geqslant 0 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( (x-1)(x+1)(x-3) \geqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Racines : \( -1, 1, 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in [-1, 1] \cup [3;
+                            +\infty[ \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = [-1, 1] \cup [3; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">f) \( (x^2-5x+6)(x+1) \leqslant 0 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( (x-2)(x-3)(x+1) \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Racines : \( -1, 2, 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; -1] \cup
+                            [2, 3] \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = ]-\infty; -1] \cup [2, 3] \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Problèmes de mise en équation -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Problèmes de mise en
+                        équation</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Traduire les problèmes en
+                        équations ou inéquations et les résoudre.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Problème 1 :</strong> Un rectangle a une longueur égale au triple de sa largeur. Son
+                    périmètre est de 48 m. Quelles sont ses dimensions ?</p>
+                <p class="mt-2"><strong>Problème 2 :</strong> Un nombre augmenté de son carré donne 12. Quel est ce
+                    nombre ?</p>
+                <p class="mt-2"><strong>Problème 3 :</strong> Pour quelles valeurs de \( x \) le produit \( (x-2)(x+3)
+                    \) est-il négatif ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">Soit \( x \) la largeur. La longueur est \( 3x \).
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">Périmètre : \( 2(x + 3x) = 48 \) → \( 8x = 48 \) →
+                            \( x = 6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Largeur = 6 m, Longueur = 18 m.</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = \{(6, 18)\} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">Soit \( x \) le nombre.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x + x^2 = 12 \) → \( x^2 + x - 12 = 0 \) → \(
+                            (x+4)(x-3) = 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x = -4 \) ou \( x = 3 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = \{-4, 3\} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 3</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( (x-2)(x+3) < 0 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">Racines : \( -3, 2 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-3, 2[ \)
+                                </p>
+                                <p
+                                    class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                                    \( \mathcal{S} = ]-3, 2[ \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 4 : Exercices d'application -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Exercices d'application
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les équations et
+                        inéquations polynomiales.</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( x^2 = 4x - 3 \)</p>
+                    <p>b) \( x^2 \geqslant 4x - 3 \)</p>
+                    <p>c) \( x^3 - 4x^2 + 3x = 0 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( x^3 - 4x^2 + 3x \leqslant 0 \)</p>
+                    <p>e) \( (x^2 - 4x + 3)(x + 2) = 0 \)</p>
+                    <p>f) \( (x^2 - 4x + 3)(x + 2) \leqslant 0 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-4 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( x^2 = 4x - 3 \) → \( x^2 -
+                        4x + 3 = 0 \) → \( (x-1)(x-3) = 0 \) → \( x = 1 \) ou \( x = 3 \). <strong>\( \mathcal{S} = \{1,
+                            3\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( x^2 \geqslant 4x - 3 \) →
+                        \( x^2 - 4x + 3 \geqslant 0 \) → \( (x-1)(x-3) \geqslant 0 \). Tableau de signes → \( x \in
+                        ]-\infty; 1] \cup [3; +\infty[ \). <strong>\( \mathcal{S} = ]-\infty; 1] \cup [3; +\infty[
+                            \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( x^3 - 4x^2 + 3x =
+                        x(x^2-4x+3) = x(x-1)(x-3) = 0 \) → \( x = 0, 1, 3 \). <strong>\( \mathcal{S} = \{0, 1, 3\}
+                            \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( x(x-1)(x-3) \leqslant 0 \).
+                        Tableau de signes avec racines \( 0, 1, 3 \) → \( x \in ]-\infty; 0] \cup [1, 3] \). <strong>\(
+                            \mathcal{S} = ]-\infty; 0] \cup [1, 3] \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( (x-1)(x-3)(x+2) = 0 \) → \(
+                        x = -2, 1, 3 \). <strong>\( \mathcal{S} = \{-2, 1, 3\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( (x+2)(x-1)(x-3) \leqslant 0
+                        \). Tableau de signes avec racines \( -2, 1, 3 \) → \( x \in ]-\infty; -2] \cup [1, 3] \).
+                        <strong>\( \mathcal{S} = ]-\infty; -2] \cup [1, 3] \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Produit nul</p>
+                <p class="text-slate-500 dark:text-slate-400">\( A \times B = 0 \)<br>\( A=0 \) ou \( B=0 \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Tableau de signes</p>
+                <p class="text-slate-500 dark:text-slate-400">Outil clé pour<br>les inéquations produit</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Factorisation</p>
+                <p class="text-slate-500 dark:text-slate-400">Toujours factoriser<br>avant de résoudre</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Vérification</p>
+                <p class="text-slate-500 dark:text-slate-400">Toujours vérifier<br>les solutions</p>
+            </div>
+        </div>
+    </div>
+
+</div>

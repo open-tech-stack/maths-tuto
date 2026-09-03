@@ -1,0 +1,1135 @@
+<!-- content/seconde/polynomes-fractions/second-degre.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Polynômes du Second Degré
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Forme canonique, racines, signe et factorisation — L'essentiel pour maîtriser les trinômes.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la forme canonique d'un trinôme du second degré</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir déterminer les racines et le signe d'un polynôme du second degré</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la factorisation complète et l'étude du signe</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : FORME CANONIQUE                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Forme Canonique d'un Polynôme du Second Degré
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Introduction — Pourquoi la forme canonique ?
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La notion de forme canonique trouve ses origines dans la résolution des équations du second degré.
+                    Les mathématiciens arabes, notamment Al-Khwarizmi, utilisaient déjà des méthodes de "complétion du
+                    carré"
+                    (la "canonisation") pour résoudre ces équations.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    La <strong>forme canonique</strong> d'un polynôme du second degré \( P(x) = ax^2 + bx + c \) (avec
+                    \( a \neq 0 \))
+                    est une écriture qui met en évidence son <strong>sommet</strong> et son <strong>axe de
+                        symétrie</strong>.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = a(x - \alpha)^2 + \beta \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center">
+                    où \( \alpha = -\dfrac{b}{2a} \) et \( \beta = P(\alpha) = c - \dfrac{b^2}{4a} \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 - 6x + 7 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">\( a = 1, b = -6, c = 7 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \alpha = -\frac{-6}{2 \times 1} = 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \beta = P(3) = 9 - 18 + 7 = -2 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold">
+                        \( P(x) = (x - 3)^2 - 2 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="text-blue-700 dark:text-blue-300 font-semibold text-xl mb-2">📐 Interprétation graphique
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Dans la forme canonique \( P(x) = a(x - \alpha)^2 + \beta \) :
+                    </p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1 mt-2">
+                        <li>Le point \( (\alpha, \beta) \) est le <strong>sommet</strong> de la parabole.</li>
+                        <li>La droite \( x = \alpha \) est l'<strong>axe de symétrie</strong>.</li>
+                        <li>Le signe de \( a \) donne l'orientation : \( a > 0 \) → parabole tournée vers le haut, \( a
+                            < 0 \) → vers le bas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Cas général - Transformation en forme canonique -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Transformation en forme canonique — Cas général
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Théorème — Forme canonique
+                    générale</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+                    Pour tout polynôme \( P(x) = ax^2 + bx + c \) avec \( a \neq 0 \), on a :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-blue-200 dark:border-blue-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = a\left(x + \dfrac{b}{2a}\right)^2 - \dfrac{b^2 - 4ac}{4a} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Cette forme met en évidence le sommet de la parabole et sa valeur minimale (ou maximale).
+                </p>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg mb-3">📝 Démonstration étape par étape
+                </p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p><strong>Étape 1 :</strong> On factorise \( a \) dans les deux premiers termes.</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( P(x) = a\left(x^2 + \dfrac{b}{a}x\right)
+                        + c \)</p>
+
+                    <p><strong>Étape 2 :</strong> On ajoute et soustrait \( \left(\dfrac{b}{2a}\right)^2 \) pour former
+                        un carré parfait.</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( P(x) = a\left(x^2 + \dfrac{b}{a}x +
+                        \left(\dfrac{b}{2a}\right)^2 - \left(\dfrac{b}{2a}\right)^2\right) + c \)</p>
+
+                    <p><strong>Étape 3 :</strong> On reconnaît le carré parfait et on simplifie.</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( P(x) = a\left(x + \dfrac{b}{2a}\right)^2
+                        - \dfrac{b^2}{4a} + c \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( P(x) = a\left(x + \dfrac{b}{2a}\right)^2
+                        - \dfrac{b^2 - 4ac}{4a} \)</p>
+
+                    <p><strong>Étape 4 :</strong> On pose \( \alpha = -\dfrac{b}{2a} \) et \( \beta = c -
+                        \dfrac{b^2}{4a} \).</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white ml-4 font-bold">
+                        \( P(x) = a(x - \alpha)^2 + \beta \)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Cas particulier -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Cas particuliers de la forme canonique
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 1 : \( a = 1 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( P(x) = x^2 + bx + c \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( \alpha = -\dfrac{b}{2} \), \( \beta = c
+                        - \dfrac{b^2}{4} \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] font-bold dark:text-emerald-300 mt-1">
+                        \( P(x) = (x - \alpha)^2 + \beta \)</p>
+                </div>
+                <div
+                    class="p-5 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800">
+                    <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-2">Cas 2 : \( b = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( P(x) = ax^2 + c \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( \alpha = 0 \), \( \beta = c \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] font-bold dark:text-purple-300 mt-1">
+                        \( P(x) = a x^2 + c \)</p>
+                    <p class="text-sm text-slate-400 mt-1">La forme canonique est déjà la forme développée.</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">Cas 3 : \( c = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( P(x) = ax^2 + bx \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( \alpha = -\dfrac{b}{2a} \), \( \beta =
+                        -\dfrac{b^2}{4a} \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] font-bold dark:text-amber-300 mt-1">
+                        \( P(x) = a(x - \alpha)^2 - \dfrac{b^2}{4a} \)</p>
+                </div>
+            </div>
+
+            <div
+                class="mt-5 p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Astuce pratique</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Pour un polynôme de la forme \( ax^2 + bx + c \), le sommet de la parabole a pour coordonnées :
+                </p>
+                <div class="grid grid-cols-2 gap-4 mt-3 text-center">
+                    <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="text-sm text-slate-400">Abscisse du sommet</p>
+                        <p class="font-mono text-2xl text-[#1E293B] dark:text-white">\( \alpha = -\dfrac{b}{2a} \)</p>
+                    </div>
+                    <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="text-sm text-slate-400">Ordonnée du sommet</p>
+                        <p class="font-mono text-2xl text-[#1E293B] dark:text-white">\( \beta = P(\alpha) =
+                            -\dfrac{\Delta}{4a} \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : RACINES ET FACTORISATION                           -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Racines et Factorisation du Polynôme du Second Degré
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Discriminant -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Le discriminant — \( \Delta \)
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition du discriminant
+                </p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour un polynôme \( P(x) = ax^2 + bx + c \) avec \( a \neq 0 \), le <strong>discriminant</strong>
+                    est le nombre noté \( \Delta \) défini par :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white">
+                            \( \Delta = b^2 - 4ac \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Le discriminant permet de déterminer le nombre de racines réelles du polynôme.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl">\( \Delta > 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Deux racines réelles distinctes</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( x_1 = \dfrac{-b - \sqrt{\Delta}}{2a} \)
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( x_2 = \dfrac{-b + \sqrt{\Delta}}{2a} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800 text-center">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl">\( \Delta = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Une racine double (ou racine unique)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( x_0 = -\dfrac{b}{2a} \)</p>
+                    <p class="text-xs text-slate-400 mt-1">La parabole est tangente à l'axe des abscisses.</p>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800 text-center">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl">\( \Delta < 0 \)</p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">Pas de racine réelle</p>
+                            <p class="text-slate-600 dark:text-slate-400 mt-2">Deux racines complexes conjuguées</p>
+                            <p class="text-xs text-slate-400 mt-1">La parabole ne coupe pas l'axe des abscisses.</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Attention :</span>
+                Le discriminant n'existe que pour les polynômes du <strong>second degré</strong>.
+                Pour les degrés supérieurs, on utilise d'autres méthodes.
+            </div>
+        </div>
+
+        <!-- 2.2 Factorisation -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Factorisation du trinôme du second degré
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Théorème de factorisation</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Soit \( P(x) = ax^2 + bx + c \) avec \( a \neq 0 \) et \( \Delta = b^2 - 4ac \).
+                </p>
+                <div class="mt-4 space-y-4">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Si \( \Delta > 0 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = a(x - x_1)(x - x_2) \)</p>
+                        <p class="text-sm text-slate-400">avec \( x_1 = \dfrac{-b - \sqrt{\Delta}}{2a} \) et \( x_2 =
+                            \dfrac{-b + \sqrt{\Delta}}{2a} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Si \( \Delta = 0 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = a(x - x_0)^2 \)</p>
+                        <p class="text-sm text-slate-400">avec \( x_0 = -\dfrac{b}{2a} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Si \( \Delta < 0 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">Pas de factorisation dans \( \mathbb{R}
+                                    \).</p>
+                                <p class="text-sm text-slate-400">Mais factorisable dans \( \mathbb{C} \).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple \( \Delta > 0
+                        \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 - 5x + 6 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \Delta = 25 - 24 = 1 > 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x_1 = 2, x_2 = 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold">
+                        \( P(x) = (x - 2)(x - 3) \)</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="text-amber-700 dark:text-amber-300 font-semibold text-xl mb-2">✅ Exemple \( \Delta = 0 \)
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 - 4x + 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \Delta = 16 - 16 = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x_0 = 2 \)</p>
+                    <p class="font-mono text-[#1E293B] font-bold dark:text-amber-300">\(
+                        P(x) = (x - 2)^2 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="text-rose-700 dark:text-rose-300 font-semibold text-xl mb-2">❌ Exemple \( \Delta < 0
+                            \)</p>
+                            <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 + 2x + 5 \)</p>
+                            <p class="text-slate-600 dark:text-slate-400">\( \Delta = 4 - 20 = -16 < 0 \)</p>
+                                    <p class="text-slate-600 dark:text-slate-400">Pas de racine réelle</p>
+                                    <p class="text-rose-700 dark:text-rose-300 font-bold">Pas de factorisation dans \(
+                                        \mathbb{R} \)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : ÉTUDE DU SIGNE                                     -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Étude du Signe d'un Polynôme du Second Degré
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 3.1 Règle des signes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Règle des signes d'un trinôme du second degré
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Théorème fondamental</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour un polynôme \( P(x) = ax^2 + bx + c \) avec \( a \neq 0 \), le signe de \( P(x) \) suit les
+                    règles suivantes :
+                </p>
+                <div class="mt-4 space-y-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle du "du signe de \( a \) à l'extérieur
+                            des racines"</p>
+                        <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1 mt-2">
+                            <li>À l'<strong>extérieur</strong> des racines (si elles existent), \( P(x) \) est du
+                                <strong>signe de \( a \)</strong>.</li>
+                            <li>À l'<strong>intérieur</strong> des racines, \( P(x) \) est du <strong>signe
+                                    opposé</strong> à celui de \( a \).</li>
+                            <li>Aux racines, \( P(x) = 0 \).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tableau de signes - Cas 1 : Δ > 0 -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-4">Cas 1 : \( \Delta > 0 \) — Deux
+                    racines distinctes \( x_1 < x_2 \)</p>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-base md:text-lg border-collapse">
+                                <thead>
+                                    <tr class="bg-emerald-100 dark:bg-emerald-900/30">
+                                        <th class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                                            \( x \)</th>
+                                        <th class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                                            \( -\infty \)</th>
+                                        <th class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                                            \( x_1 \)</th>
+                                        <th class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                                            \( x_2 \)</th>
+                                        <th class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                                            \( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-3 border-2 border-emerald-200 dark:border-emerald-700 font-bold">
+                                            Signe de \( P(x) \)</td>
+                                        <td
+                                            class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( \text{signe}(a) \)</td>
+                                        <td
+                                            class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( 0 \)</td>
+                                        <td
+                                            class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( -\text{signe}(a) \)</td>
+                                        <td
+                                            class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( 0 \)</td>
+                                        <td
+                                            class="p-3 border-2 border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( \text{signe}(a) \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div
+                            class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                            <p class="text-sm text-slate-600 dark:text-slate-400">
+                                <strong>Interprétation :</strong> La parabole est au-dessus de l'axe des abscisses à
+                                l'extérieur des racines,
+                                et en dessous à l'intérieur (si \( a > 0 \)). Le contraire si \( a < 0 \). </p>
+                        </div>
+            </div>
+
+            <!-- Tableau de signes - Cas 2 : Δ = 0 -->
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">Cas 2 : \( \Delta = 0 \) — Une
+                    racine double \( x_0 \)</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-base md:text-lg border-collapse">
+                        <thead>
+                            <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                <th class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center">\( x \)</th>
+                                <th class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center">\( -\infty
+                                    \)</th>
+                                <th class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center">\( x_0 \)
+                                </th>
+                                <th class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center">\( +\infty
+                                    \)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-3 border-2 border-amber-200 dark:border-amber-700 font-bold">Signe de \(
+                                    P(x) \)</td>
+                                <td
+                                    class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center text-amber-700 dark:text-amber-300 font-bold">
+                                    \( \text{signe}(a) \)</td>
+                                <td
+                                    class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center text-amber-700 dark:text-amber-300 font-bold">
+                                    \( 0 \)</td>
+                                <td
+                                    class="p-3 border-2 border-amber-200 dark:border-amber-700 text-center text-amber-700 dark:text-amber-300 font-bold">
+                                    \( \text{signe}(a) \)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div
+                    class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-amber-200 dark:border-amber-700">
+                    <p class="text-sm text-slate-600 dark:text-slate-400">
+                        <strong>Interprétation :</strong> La parabole est tangente à l'axe des abscisses en \( x_0 \) et
+                        ne le traverse pas.
+                        Le signe est constant (celui de \( a \)) sauf au point \( x_0 \) où il s'annule.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tableau de signes - Cas 3 : Δ < 0 -->
+            <div class="p-6 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-4">Cas 3 : \( \Delta < 0 \) — Pas de
+                        racine réelle</p>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-base md:text-lg border-collapse">
+                                <thead>
+                                    <tr class="bg-rose-100 dark:bg-rose-900/30">
+                                        <th class="p-3 border-2 border-rose-200 dark:border-rose-700 text-center">\( x
+                                            \)</th>
+                                        <th class="p-3 border-2 border-rose-200 dark:border-rose-700 text-center">\(
+                                            -\infty \)</th>
+                                        <th class="p-3 border-2 border-rose-200 dark:border-rose-700 text-center">\(
+                                            +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-3 border-2 border-rose-200 dark:border-rose-700 font-bold">Signe de
+                                            \( P(x) \)</td>
+                                        <td
+                                            class="p-3 border-2 border-rose-200 dark:border-rose-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( \text{signe}(a) \)</td>
+                                        <td
+                                            class="p-3 border-2 border-rose-200 dark:border-rose-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( \text{signe}(a) \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div
+                            class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-rose-200 dark:border-rose-700">
+                            <p class="text-sm text-slate-600 dark:text-slate-400">
+                                <strong>Interprétation :</strong> La parabole ne coupe jamais l'axe des abscisses.
+                                Son signe est <strong>constant</strong> (celui de \( a \)) sur tout \( \mathbb{R} \).
+                            </p>
+                        </div>
+            </div>
+        </div>
+
+        <!-- 3.2 Remarques importantes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Remarques importantes sur l'étude du signe
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 1</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        La règle "signe de \( a \) à l'extérieur des racines" est valable <strong>uniquement</strong>
+                        si les racines existent dans \( \mathbb{R} \) (\( \Delta \geqslant 0 \)).
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 2</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Si \( \Delta < 0 \), le signe est <strong>constant</strong> et égal au signe de \( a \)
+                            pour tout \( x \in \mathbb{R} \).
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 3</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Pour résoudre une inéquation du type \( P(x) \geqslant 0 \) ou \( P(x) < 0 \), on utilise le
+                            tableau de signes et on lit les intervalles correspondants. </p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 4</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        La forme canonique \( P(x) = a(x - \alpha)^2 + \beta \) permet de déterminer le signe
+                        plus facilement : si \( \beta > 0 \) et \( a > 0 \), alors \( P(x) > 0 \) pour tout \( x \).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux Dirigés — Étude du Signe
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Étude de signes détaillée -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Étude de signes complète
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Déterminer le signe des polynômes
+                        suivants en utilisant la règle des signes.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice : Pour chaque polynôme, étudier son
+                    signe sur \( \mathbb{R} \).</p>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-2">
+                    <p>a) \( P(x) = 2x^2 - 8x + 6 \)</p>
+                    <p>b) \( Q(x) = -x^2 + 4x - 4 \)</p>
+                    <p>c) \( R(x) = 3x^2 + 6x + 5 \)</p>
+                </div>
+                <div class="space-y-2">
+                    <p>d) \( S(x) = -2x^2 + 5x - 2 \)</p>
+                    <p>e) \( T(x) = x^2 - 2x + 1 \)</p>
+                    <p>f) \( U(x) = -x^2 + 3x - 5 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé détaillé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-6">
+                    <!-- Corrigé a -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">a) \( P(x) = 2x^2 - 8x + 6
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = 2 > 0 \), \( b = -8 \), \( c = 6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \Delta = (-8)^2 - 4(2)(6) = 64 - 48 = 16 > 0 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x_1 = \frac{8 - 4}{4} = 1 \), \( x_2 = \frac{8
+                            + 4}{4} = 3 \)</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-emerald-100 dark:bg-emerald-900/30">
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( x \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( -\infty \)
+                                        </th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 1 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 3 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( +\infty \)
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 font-bold">\(
+                                            P(x) \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( P(x) > 0 \) sur \( ]-\infty; 1[ \cup ]3;
+                            +\infty[ \) et \( P(x) < 0 \) sur \( ]1; 3[ \).</p>
+                    </div>
+
+                    <!-- Corrigé b -->
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">b) \( Q(x) = -x^2 + 4x - 4 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = -1 < 0 \), \( b=4 \), \( c=-4 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( \Delta = 16 - 4(-1)(-4) = 16 - 16 = 0
+                                    \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( x_0 = -\frac{4}{2(-1)} = 2 \)</p>
+                                <div class="overflow-x-auto mt-3">
+                                    <table class="w-full text-base border-collapse">
+                                        <thead>
+                                            <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                                <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)
+                                                </th>
+                                                <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty
+                                                    \)</th>
+                                                <th class="p-2 border border-amber-200 dark:border-amber-700">\( 2 \)
+                                                </th>
+                                                <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty
+                                                    \)</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">
+                                                    \( Q(x) \)</td>
+                                                <td
+                                                    class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                    \( - \)</td>
+                                                <td
+                                                    class="p-2 border border-amber-200 dark:border-amber-700 text-center">
+                                                    \( 0 \)</td>
+                                                <td
+                                                    class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                    \( - \)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 mt-2">\( Q(x) \leqslant 0 \) sur \(
+                                    \mathbb{R} \), avec \( Q(2) = 0 \).</p>
+                    </div>
+
+                    <!-- Corrigé c -->
+                    <div
+                        class="p-5 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">c) \( R(x) = 3x^2 + 6x + 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = 3 > 0 \), \( b = 6 \), \( c = 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \Delta = 36 - 4(3)(5) = 36 - 60 = -24 < 0
+                                \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">Pas de racine réelle.</p>
+                                <div class="overflow-x-auto mt-3">
+                                    <table class="w-full text-base border-collapse">
+                                        <thead>
+                                            <tr class="bg-rose-100 dark:bg-rose-900/30">
+                                                <th class="p-2 border border-rose-200 dark:border-rose-700">\( x \)</th>
+                                                <th class="p-2 border border-rose-200 dark:border-rose-700">\( -\infty
+                                                    \)</th>
+                                                <th class="p-2 border border-rose-200 dark:border-rose-700">\( +\infty
+                                                    \)</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td class="p-2 border border-rose-200 dark:border-rose-700 font-bold">\(
+                                                    R(x) \)</td>
+                                                <td
+                                                    class="p-2 border border-rose-200 dark:border-rose-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                                    \( + \)</td>
+                                                <td
+                                                    class="p-2 border border-rose-200 dark:border-rose-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                                    \( + \)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 mt-2">\( R(x) > 0 \) sur \( \mathbb{R} \).
+                                </p>
+                    </div>
+
+                    <!-- Corrigé d -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">d) \( S(x) = -2x^2 + 5x - 2
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = -2 < 0 \), \( b=5 \), \( c=-2 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( \Delta = 25 - 4(-2)(-2) = 25 - 16 = 9 >
+                                    0 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( x_1 = \frac{-5 - 3}{-4} = 2 \), \( x_2
+                                    = \frac{-5 + 3}{-4} = \frac{1}{2} \)</p>
+                                <div class="overflow-x-auto mt-3">
+                                    <table class="w-full text-base border-collapse">
+                                        <thead>
+                                            <tr class="bg-emerald-100 dark:bg-emerald-900/30">
+                                                <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( x
+                                                    \)</th>
+                                                <th class="p-2 border border-emerald-200 dark:border-emerald-700">\(
+                                                    -\infty \)</th>
+                                                <th class="p-2 border border-emerald-200 dark:border-emerald-700">\(
+                                                    \frac{1}{2} \)</th>
+                                                <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 2
+                                                    \)</th>
+                                                <th class="p-2 border border-emerald-200 dark:border-emerald-700">\(
+                                                    +\infty \)</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 font-bold">
+                                                    \( S(x) \)</td>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                    \( - \)</td>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">
+                                                    \( 0 \)</td>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                                    \( + \)</td>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">
+                                                    \( 0 \)</td>
+                                                <td
+                                                    class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                    \( - \)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 mt-2">\( S(x) > 0 \) sur \( ]\frac{1}{2};
+                                    2[ \) et \( S(x) < 0 \) sur \( ]-\infty; \frac{1}{2}[ \cup ]2; +\infty[ \).</p>
+                    </div>
+
+                    <!-- Corrigé e -->
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">e) \( T(x) = x^2 - 2x + 1 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = 1 > 0 \), \( b = -2 \), \( c = 1 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \Delta = 4 - 4(1)(1) = 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x_0 = 1 \)</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( T(x)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">\( 0
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( T(x) \geqslant 0 \) sur \( \mathbb{R} \),
+                            avec \( T(1) = 0 \).</p>
+                    </div>
+
+                    <!-- Corrigé f -->
+                    <div
+                        class="p-5 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">f) \( U(x) = -x^2 + 3x - 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = -1 < 0 \), \( b=3 \), \( c=-5 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( \Delta = 9 - 4(-1)(-5) = 9 - 20 = -11 <
+                                        0 \)</p>
+                                        <p class="text-slate-600 dark:text-slate-400">Pas de racine réelle.</p>
+                                        <div class="overflow-x-auto mt-3">
+                                            <table class="w-full text-base border-collapse">
+                                                <thead>
+                                                    <tr class="bg-rose-100 dark:bg-rose-900/30">
+                                                        <th class="p-2 border border-rose-200 dark:border-rose-700">\( x
+                                                            \)</th>
+                                                        <th class="p-2 border border-rose-200 dark:border-rose-700">\(
+                                                            -\infty \)</th>
+                                                        <th class="p-2 border border-rose-200 dark:border-rose-700">\(
+                                                            +\infty \)</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td
+                                                            class="p-2 border border-rose-200 dark:border-rose-700 font-bold">
+                                                            \( U(x) \)</td>
+                                                        <td
+                                                            class="p-2 border border-rose-200 dark:border-rose-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                            \( - \)</td>
+                                                        <td
+                                                            class="p-2 border border-rose-200 dark:border-rose-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                                            \( - \)</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( U(x) < 0 \) sur \(
+                                                \mathbb{R} \).</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Règles d'or et cas fréquents -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Règles d'or et cas
+                        fréquents</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Application des règles de signes
+                        dans des cas concrets.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Règles d'or à retenir :</p>
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle 1</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Si \( a > 0 \), le polynôme est
+                            <strong>positif</strong> à l'extérieur des racines.</p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle 2</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Si \( a < 0 \), le polynôme est <strong>
+                                négatif</strong> à l'extérieur des racines.</p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle 3</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Le polynôme change de signe <strong>en
+                                passant par une racine simple</strong> (\( \Delta > 0 \)).</p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle 4</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">Le polynôme <strong>ne change pas de
+                                signe</strong> en passant par une racine double (\( \Delta = 0 \)).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4 mt-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Cas fréquents à connaître :</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Cas 1 : \( a > 0 \) et \( \Delta > 0
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) > 0 \) sur \( ]-\infty; x_1[ \cup
+                            ]x_2; +\infty[ \)</p>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) < 0 \) sur \( ]x_1; x_2[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Cas 2 : \( a < 0 \) et \( \Delta> 0
+                                \)</p>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) < 0 \) sur \( ]-\infty; x_1[ \cup
+                                ]x_2; +\infty[ \)</p>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) > 0 \) sur \( ]x_1; x_2[
+                                    \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">Cas 3 : \( a > 0 \) et \( \Delta = 0 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) \geqslant 0 \) sur \( \mathbb{R}
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) = 0 \) en \( x_0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">Cas 4 : \( a < 0 \) et \( \Delta=0
+                                \)</p>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) \leqslant 0 \) sur \(
+                                    \mathbb{R} \)</p>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) = 0 \) en \( x_0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <p class="font-bold text-rose-700 dark:text-rose-300">Cas 5 : \( a > 0 \) et \( \Delta < 0
+                                \)</p>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) > 0 \) sur \( \mathbb{R}
+                                    \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <p class="font-bold text-rose-700 dark:text-rose-300">Cas 6 : \( a < 0 \) et \( \Delta < 0
+                                \)</p>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm">\( P(x) < 0 \) sur \( \mathbb{R}
+                                        \)</p>
+                    </div>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Exercice
+                        d'application</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer l'exercice</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl text-base md:text-lg border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-3">📝 Exercice</p>
+                    <p class="text-slate-600 dark:text-slate-400">Résoudre les inéquations suivantes :</p>
+                    <div class="grid grid-cols-2 gap-3 font-mono text-[#1E293B] dark:text-white mt-3">
+                        <p>a) \( x^2 - 4x + 3 < 0 \)</p>
+                                <p>b) \( -x^2 + 2x + 3 \geqslant 0 \)</p>
+                                <p>c) \( 2x^2 + 4x + 2 > 0 \)</p>
+                                <p>d) \( -x^2 + x - 1 \leqslant 0 \)</p>
+                    </div>
+                    <div
+                        class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Corrigé :</p>
+                        <p class="text-slate-600 dark:text-slate-400">a) \( x^2 - 4x + 3 = (x-1)(x-3) \) → \( S = ]1; 3[
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">b) \( -x^2 + 2x + 3 = -(x-3)(x+1) \) → \( S = [-1;
+                            3] \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">c) \( 2x^2 + 4x + 2 = 2(x+1)^2 \) → \( S =
+                            \mathbb{R} \setminus \{-1\} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">d) \( -x^2 + x - 1 \) a \( \Delta = 1 - 4 = -3 < 0
+                                \) et \( a < 0 \) → \( S=\mathbb{R} \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Cas particuliers -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Cas particuliers et astuces
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Exercices sur les cas
+                        particuliers et les astuces de calcul.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Astuce 1 :</strong> Pour \( ax^2 + bx + c \), le sommet est en \( x = -\frac{b}{2a} \).</p>
+                <p><strong>Astuce 2 :</strong> Si \( a \) et \( c \) sont de signes contraires, alors \( \Delta > 0 \)
+                    (le polynôme a deux racines).</p>
+                <p><strong>Astuce 3 :</strong> Si \( b = 0 \), le polynôme est pair : \( P(-x) = P(x) \). Les racines
+                    sont symétriques par rapport à 0.</p>
+                <p><strong>Astuce 4 :</strong> Si \( c = 0 \), \( x = 0 \) est une racine évidente.</p>
+                <p><strong>Astuce 5 :</strong> Si \( a + b + c = 0 \), alors \( x = 1 \) est une racine.</p>
+                <p><strong>Astuce 6 :</strong> Si \( a - b + c = 0 \), alors \( x = -1 \) est une racine.</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Exercices
+                        avec astuces</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer l'exercice</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl text-base md:text-lg border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-3">📝 Exercice</p>
+                    <p class="text-slate-600 dark:text-slate-400">Factoriser les polynômes suivants en utilisant les
+                        astuces :</p>
+                    <div class="grid grid-cols-2 gap-3 font-mono text-[#1E293B] dark:text-white mt-3">
+                        <p>a) \( P(x) = x^2 - 1 \) (astuce \( b = 0 \))</p>
+                        <p>b) \( Q(x) = 2x^2 + 4x \) (astuce \( c = 0 \))</p>
+                        <p>c) \( R(x) = x^2 - 3x + 2 \) (astuce \( a+b+c = 0 \))</p>
+                        <p>d) \( S(x) = 3x^2 + 2x - 1 \) (astuce \( a-b+c = 0 \))</p>
+                    </div>
+                    <div
+                        class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Corrigé :</p>
+                        <p class="text-slate-600 dark:text-slate-400">a) \( P(x) = (x-1)(x+1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">b) \( Q(x) = 2x(x+2) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">c) \( R(x) = (x-1)(x-2) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">d) \( S(x) = (3x-1)(x+1) \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Forme canonique</p>
+                <p class="text-slate-500 dark:text-slate-400">\( P(x) = a(x-\alpha)^2 + \beta \)<br>\( \alpha =
+                    -\frac{b}{2a} \), \( \beta = P(\alpha) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Discriminant</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \Delta = b^2 - 4ac \)<br>Détermine le nombre de racines
+                </p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Racines</p>
+                <p class="text-slate-500 dark:text-slate-400">\( x = \frac{-b \pm \sqrt{\Delta}}{2a} \)<br>Si \( \Delta
+                    \geqslant 0 \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Signe</p>
+                <p class="text-slate-500 dark:text-slate-400">Signe de \( a \) à l'extérieur<br>Signe opposé à
+                    l'intérieur</p>
+            </div>
+        </div>
+    </div>
+
+</div>

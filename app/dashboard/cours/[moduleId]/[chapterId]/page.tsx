@@ -156,10 +156,10 @@ export default async function ChapterPage({
             <BookOpen size={16} className="text-[#FCD34D]" />
           </div>
           <div className="min-w-0">
-            <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
+            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
               Module
             </p>
-            <p className="text-xs font-semibold text-[#1E293B] dark:text-white truncate">
+            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white truncate">
               {foundModule.title}
             </p>
           </div>
@@ -170,10 +170,10 @@ export default async function ChapterPage({
             <Clock size={16} className="text-blue-500" />
           </div>
           <div>
-            <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
+            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
               Durée
             </p>
-            <p className="text-xs font-semibold text-[#1E293B] dark:text-white">
+            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
               45 min
             </p>
           </div>
@@ -184,10 +184,10 @@ export default async function ChapterPage({
             <User size={16} className="text-purple-500" />
           </div>
           <div>
-            <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
+            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
               Niveau
             </p>
-            <p className="text-xs font-semibold text-[#1E293B] dark:text-white">
+            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
               Intermédiaire
             </p>
           </div>
@@ -198,10 +198,10 @@ export default async function ChapterPage({
             <Calendar size={16} className="text-emerald-500" />
           </div>
           <div>
-            <p className="text-[10px] text-zinc-500 dark:text-zinc-400 font-medium">
+            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
               Mise à jour
             </p>
-            <p className="text-xs font-semibold text-[#1E293B] dark:text-white">
+            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
               Aujourd&apos;hui
             </p>
           </div>
@@ -212,15 +212,15 @@ export default async function ChapterPage({
       <div className="mb-6 bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 shadow-sm">
         <div className="flex items-center justify-between mb-2">
           <div className="flex items-center gap-2">
-            <span className="text-xs font-medium text-[#1E293B] dark:text-white">
+            <span className="text-[14px] font-medium text-[#1E293B] dark:text-white">
               Progression du module
             </span>
-            <span className="text-[10px] text-zinc-500 dark:text-zinc-400 bg-slate-100 dark:bg-slate-700/50 px-2 py-0.5 rounded-full">
+            <span className="text-[14px] text-zinc-500 dark:text-zinc-400 bg-slate-100 dark:bg-slate-700/50 px-2 py-0.5 rounded-full">
               {foundModule.chapters.indexOf(foundChapter) + 1}/
               {foundModule.chapters.length}
             </span>
           </div>
-          <span className="text-xs font-bold text-[#FCD34D]">
+          <span className="text-[14px] font-bold text-[#FCD34D]">
             {Math.round(
               ((foundModule.chapters.indexOf(foundChapter) + 1) /
                 foundModule.chapters.length) *

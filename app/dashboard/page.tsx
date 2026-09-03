@@ -62,11 +62,7 @@ export default function DashboardPage() {
             </div>
             <p className="text-slate-600 dark:text-slate-300 max-w-2xl text-sm md:text-base leading-relaxed">
               Bienvenue au cours d&apos;appui{" "}
-              <span className="font-bold text-[#FCD34D]">WEND-PANGA</span> chez
-              <span className="font-semibold text-[#1E293B] dark:text-white">
-                {" "}
-                M. LUC
-              </span>
+              <span className="font-bold text-[#FCD34D]">Open Learn</span>
               . Découvrez nos modules complets et progressez en mathématiques à
               votre rythme.
             </p>

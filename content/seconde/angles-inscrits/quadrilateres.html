@@ -1,0 +1,943 @@
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Quadrilatères
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Des polygones à quatre côtés, convexes ou croisés, et leurs propriétés.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Géométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Polygones</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Distinguer les différents types de quadrilatères : convexes, croisés, non convexes</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de quadrilatère inscriptible (croisé ou convexe)</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les théorèmes de caractérisation des quadrilatères inscriptibles</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : TYPES DE QUADRILATÈRES                             -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Types de quadrilatères
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 1.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Définition générale
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un <strong>quadrilatère</strong> est un <strong>polygone</strong> ayant <strong>quatre
+                        côtés</strong>, <strong>quatre sommets</strong> et <strong>quatre angles</strong>.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-lg font-mono text-[#1E293B] dark:text-white">
+                            \( ABCD \) : \( A, B, C, D \) sont les sommets, \( [AB], [BC], [CD], [DA] \) sont les côtés.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <span class="font-bold text-amber-600 dark:text-amber-400">⚠️ Attention :</span>
+                    Les quatre points doivent être <strong>non alignés</strong> trois par trois pour former un
+                    quadrilatère.
+                </p>
+            </div>
+        </div>
+
+        <!-- 1.2 Quadrilatères convexes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Quadrilatère convexe
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un quadrilatère est dit <strong>convexe</strong> si tous ses <strong>angles intérieurs</strong> sont
+                    <strong>inférieurs à \( 180^\circ \)</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Les diagonales sont à l'<strong>intérieur</strong> du quadrilatère.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        La somme des angles intérieurs vaut \( 360^\circ \).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 1 : Quadrilatère convexe -->
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 1 : Quadrilatère convexe ABCD"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":-2.5,"y":1.5},{"label":"B","x":2,"y":2},{"label":"C","x":2.5,"y":-1.5},{"label":"D","x":-2,"y":-2}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                    data-chords='[{"from":"A","to":"C","color":"#EF4444","dashed":true},{"from":"B","to":"D","color":"#EF4444","dashed":true}]'
+                    data-width="500" data-height="400"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Un quadrilatère convexe : toutes ses diagonales sont à l'intérieur. Les angles intérieurs sont tous
+                    < 180°. </div>
+                </div>
+            </div>
+
+            <!-- 1.3 Quadrilatères non convexes -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    1.3 Quadrilatère non convexe (concave)
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                    <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                        Un quadrilatère est dit <strong>non convexe</strong> (ou <strong>concave</strong>) si un de ses
+                        <strong>angles intérieurs</strong> est <strong>supérieur à \( 180^\circ \)</strong>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Propriété</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Une <strong>diagonale</strong> se trouve à l'<strong>extérieur</strong> du quadrilatère.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Un quadrilatère concave a un angle intérieur > 180° (angle rentrant).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Figure 2 : Quadrilatère non convexe -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 2 : Quadrilatère non convexe ABCD"
+                        data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                        data-points='[{"label":"A","x":-2.5,"y":1.5},{"label":"B","x":2,"y":2},{"label":"C","x":0.5,"y":-0.5},{"label":"D","x":-2,"y":-2}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-chords='[{"from":"A","to":"C","color":"#EF4444","dashed":true},{"from":"B","to":"D","color":"#10B981","dashed":true}]'
+                        data-width="500" data-height="400"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Un quadrilatère non convexe : une diagonale (AC) est à l'extérieur. L'angle en C est > 180°.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 1.4 Quadrilatères croisés -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    1.4 Quadrilatère croisé (complexe)
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                    <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                        Un quadrilatère est dit <strong>croisé</strong> (ou <strong>complexe</strong>) si deux de ses
+                        <strong>côtés non adjacents</strong> se <strong>coupent</strong>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Propriété</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Les côtés \( [AB] \) et \( [CD] \) ou \( [BC] \) et \( [DA] \) se coupent.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Les côtés croisés forment un "papillon" ou "nœud".
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Figure 3 : Quadrilatère croisé -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 3 : Quadrilatère croisé ABCD"
+                        data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                        data-points='[{"label":"A","x":-2.5,"y":2},{"label":"B","x":2.5,"y":-1.5},{"label":"C","x":-2.5,"y":-1.5},{"label":"D","x":2.5,"y":2}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-width="500" data-height="400"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Un quadrilatère croisé : les côtés \( [AB] \) et \( [CD] \) se coupent. C'est un "papillon".
+                    </div>
+                </div>
+            </div>
+
+            <!-- 1.5 Récapitulatif -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    1.5 Récapitulatif des types
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg text-center">✅ Convexe</p>
+                        <ul class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2 list-disc list-inside">
+                            <li>Angles < 180°</li>
+                            <li>Diagonales à l'intérieur</li>
+                            <li>Somme des angles = 360°</li>
+                        </ul>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg text-center">📐 Non convexe</p>
+                        <ul class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2 list-disc list-inside">
+                            <li>Un angle > 180°</li>
+                            <li>Une diagonale extérieure</li>
+                            <li>Angle rentrant</li>
+                        </ul>
+                    </div>
+                    <div
+                        class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                        <p class="font-bold text-rose-700 dark:text-rose-300 text-lg text-center">❌ Croisé</p>
+                        <ul class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2 list-disc list-inside">
+                            <li>Côtés non adjacents se coupent</li>
+                            <li>Forme de "papillon"</li>
+                            <li>Somme des angles variable</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- PARTIE 2 : QUADRILATÈRE CROISÉ INSCRIPTIBLE                   -->
+        <!-- ============================================================ -->
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+            <span
+                class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+            Quadrilatère croisé inscriptible
+        </h2>
+
+        <div class="space-y-8">
+
+            <!-- 2.1 Définition -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    2.1 Définition
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                    <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                        Un quadrilatère croisé \( ABCD \) est <strong>inscriptible</strong> si ses <strong>quatre
+                            sommets</strong> \( A, B, C, D \) appartiennent à un <strong>même cercle</strong>.
+                    </p>
+                </div>
+
+                <!-- Figure 4 : Quadrilatère croisé inscriptible -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 4 : Quadrilatère croisé inscriptible"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"A","x":-1.5,"y":-2.598},{"label":"B","x":2.598,"y":-1.5},{"label":"C","x":-2.598,"y":1.5},{"label":"D","x":1.5,"y":2.598}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Un quadrilatère croisé inscriptible : les quatre sommets \( A, B, C, D \) sont sur le même
+                        cercle.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2.2 Théorème -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    2.2 Théorème de caractérisation
+                </h3>
+
+                <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                    <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème</p>
+                    <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                        Un quadrilatère croisé \( ABCD \) est inscriptible <strong>si et seulement si</strong> ses
+                        <strong>angles opposés</strong> sont <strong>supplémentaires</strong>.
+                    </p>
+                    <div class="flex justify-center mt-3">
+                        <div
+                            class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                            <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                                \( \widehat{ABC} + \widehat{ADC} = 180^\circ \)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Sens direct</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Si \( ABCD \) est inscriptible, alors les angles opposés sont supplémentaires.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Réciproque</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Si les angles opposés sont supplémentaires, alors le quadrilatère est inscriptible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2.3 Cas particulier -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    2.3 Cas particulier : le papillon
+                </h3>
+
+                <div
+                    class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-xl text-amber-700 dark:text-amber-300 mb-2">📐 Le quadrilatère papillon</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                        Dans un quadrilatère croisé inscriptible, les angles opposés sont supplémentaires.
+                        C'est le cas du "papillon" où \( \widehat{ABC} + \widehat{ADC} = 180^\circ \).
+                    </p>
+                </div>
+
+                <!-- Figure 5 : Papillon -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 5 : Quadrilatère papillon inscriptible"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":1.5,"y":2.598},{"label":"C","x":2.598,"y":-1.5},{"label":"D","x":-1.5,"y":2.598}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-angles='[{"vertex":"B","from":"A","to":"C","label":"α","color":"#EF4444"},{"vertex":"D","from":"A","to":"C","label":"180-α","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Dans le papillon inscriptible, les angles \( \widehat{ABC} = \alpha \) et \( \widehat{ADC} =
+                        180^\circ - \alpha \) sont supplémentaires.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2.4 Démonstration guidée -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    2.4 Démonstration guidée
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                    <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+                        <p><strong>1. Sens direct :</strong> Supposons que \( ABCD \) est inscriptible.</p>
+                        <p class="ml-4">- Les points \( A, B, C, D \) sont sur le même cercle.</p>
+                        <p class="ml-4">- Les angles \( \widehat{ABC} \) et \( \widehat{ADC} \) interceptent des arcs
+                            opposés.</p>
+                        <p class="ml-4">- D'après le théorème de l'angle inscrit, ces deux angles sont supplémentaires.
+                        </p>
+                        <p class="mt-3"><strong>2. Réciproque :</strong> Supposons que \( \widehat{ABC} + \widehat{ADC}
+                            = 180^\circ \).</p>
+                        <p class="ml-4">- Le cercle passant par \( A, B, C \) est unique.</p>
+                        <p class="ml-4">- Le point \( D \) appartient à ce cercle car l'angle \( \widehat{ADC} \) est
+                            l'angle supplémentaire de \( \widehat{ABC} \).</p>
+                        <p class="ml-4">- Donc \( ABCD \) est inscriptible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- PARTIE 3 : QUADRILATÈRE CONVEXE INSCRIPTIBLE                  -->
+        <!-- ============================================================ -->
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+            <span
+                class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+            Quadrilatère convexe inscriptible
+        </h2>
+
+        <div class="space-y-8">
+
+            <!-- 3.1 Définition -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    3.1 Définition
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                    <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                        Un quadrilatère convexe \( ABCD \) est <strong>inscriptible</strong> (ou
+                        <strong>cyclique</strong>) si ses <strong>quatre sommets</strong> appartiennent à un
+                        <strong>même cercle</strong>.
+                    </p>
+                </div>
+
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-400">
+                        <span class="font-bold text-amber-600 dark:text-amber-400">📌 Note :</span>
+                        "Cyclique" est synonyme d'"inscriptible" pour un quadrilatère convexe.
+                    </p>
+                </div>
+
+                <!-- Figure 6 : Quadrilatère convexe inscriptible -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 6 : Quadrilatère convexe inscriptible"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":0,"y":3},{"label":"C","x":2.598,"y":-1.5},{"label":"D","x":-1.5,"y":-2.598}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Un quadrilatère convexe inscriptible : les quatre sommets sont sur le même cercle.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.2 Théorème -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    3.2 Théorème de caractérisation
+                </h3>
+
+                <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                    <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème</p>
+                    <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                        Un quadrilatère convexe \( ABCD \) est inscriptible <strong>si et seulement si</strong> ses
+                        <strong>angles opposés</strong> sont <strong>supplémentaires</strong>.
+                    </p>
+                    <div class="flex justify-center mt-3">
+                        <div
+                            class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                            <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                                \( \widehat{ABC} + \widehat{ADC} = 180^\circ \)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 1</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Les <strong>angles opposés</strong> sont supplémentaires.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 2</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Les <strong>angles</strong> formés par une diagonale avec les côtés sont
+                            <strong>égaux</strong>.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 3</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Les <strong>médiatrices</strong> des côtés sont <strong>concourantes</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.3 Cas particulier -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    3.3 Cas particuliers
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Le rectangle</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Tout rectangle est inscriptible (cercle circonscrit). Ses angles opposés sont égaux et
+                            supplémentaires.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Le carré</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Tout carré est inscriptible. C'est un cas particulier de rectangle.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Le trapèze isocèle</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Tout trapèze isocèle est inscriptible.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            Le <strong>cercle circonscrit</strong> existe toujours pour un quadrilatère inscriptible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3.4 Démonstration guidée -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    3.4 Démonstration guidée
+                </h3>
+
+                <div
+                    class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                    <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+                        <p><strong>1. Sens direct :</strong> Supposons que \( ABCD \) est inscriptible.</p>
+                        <p class="ml-4">- Les points \( A, B, C, D \) sont sur le même cercle de centre \( O \).</p>
+                        <p class="ml-4">- Les angles \( \widehat{ABC} \) et \( \widehat{ADC} \) interceptent l'arc \(
+                            \widehat{AC} \).</p>
+                        <p class="ml-4">- D'après le théorème de l'angle inscrit, ces deux angles sont supplémentaires.
+                        </p>
+                        <p class="mt-3"><strong>2. Réciproque :</strong> Supposons que \( \widehat{ABC} + \widehat{ADC}
+                            = 180^\circ \).</p>
+                        <p class="ml-4">- Construisons le cercle passant par \( A, B, C \).</p>
+                        <p class="ml-4">- Le point \( D \) appartient à ce cercle car l'angle \( \widehat{ADC} \) est
+                            l'angle supplémentaire de \( \widehat{ABC} \).</p>
+                        <p class="ml-4">- Donc \( ABCD \) est inscriptible.</p>
+                        <p class="mt-3"><strong>3. Conclusion :</strong> Le théorème est démontré.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- PARTIE 4 : HYPOTHÈSES ET CONCLUSIONS                          -->
+        <!-- ============================================================ -->
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+            <span
+                class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+            Hypotheses et conclusions
+        </h2>
+
+        <div class="space-y-8">
+
+            <!-- 4.1 Tableau récapitulatif -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    4.1 Tableau récapitulatif
+                </h3>
+
+                <div class="overflow-x-auto">
+                    <table
+                        class="w-full text-sm md:text-base border-collapse border-2 border-slate-300 dark:border-slate-600">
+                        <thead>
+                            <tr class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B]">
+                                <th class="border border-slate-300 dark:border-slate-600 p-3 text-left">Type de
+                                    quadrilatère</th>
+                                <th class="border border-slate-300 dark:border-slate-600 p-3 text-left">Condition
+                                    d'inscriptibilité</th>
+                                <th class="border border-slate-300 dark:border-slate-600 p-3 text-left">Conclusion</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white dark:bg-slate-800">
+                                <td class="border border-slate-300 dark:border-slate-600 p-3 font-bold">Convexe</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Angles opposés
+                                    supplémentaires</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Inscriptible</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-slate-700/50">
+                                <td class="border border-slate-300 dark:border-slate-600 p-3 font-bold">Croisé</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Angles opposés
+                                    supplémentaires</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Inscriptible</td>
+                            </tr>
+                            <tr class="bg-white dark:bg-slate-800">
+                                <td class="border border-slate-300 dark:border-slate-600 p-3 font-bold">Non convexe</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Angles opposés
+                                    supplémentaires</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Inscriptible</td>
+                            </tr>
+                            <tr class="bg-slate-50 dark:bg-slate-700/50">
+                                <td class="border border-slate-300 dark:border-slate-600 p-3 font-bold">Quelconque</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Somme des angles opposés =
+                                    180°</td>
+                                <td class="border border-slate-300 dark:border-slate-600 p-3">Inscriptible</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 4.2 Propriétés équivalentes -->
+            <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+                <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                    4.2 Propriétés équivalentes
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Équivalence 1</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            \( ABCD \) inscriptible \( \iff \) \( \widehat{ABC} + \widehat{ADC} = 180^\circ \)
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Équivalence 2</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            \( ABCD \) inscriptible \( \iff \) \( \widehat{BAD} + \widehat{BCD} = 180^\circ \)
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Équivalence 3</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            \( ABCD \) inscriptible \( \iff \) \( \widehat{ABD} = \widehat{ACD} \) (angles interceptant
+                            le même arc)
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Équivalence 4</p>
+                        <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                            \( ABCD \) inscriptible \( \iff \) \( \widehat{BAC} = \widehat{BDC} \) (angles interceptant
+                            le même arc)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4.3 Figure récapitulative -->
+            <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure"
+                        data-title="Figure 7 : Récapitulatif des angles dans un quadrilatère inscriptible"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":0,"y":3},{"label":"C","x":2.598,"y":-1.5},{"label":"D","x":-1.5,"y":-2.598}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-angles='[{"vertex":"B","from":"A","to":"C","label":"α","color":"#EF4444"},{"vertex":"D","from":"A","to":"C","label":"180-α","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Dans un quadrilatère inscriptible, les angles opposés sont supplémentaires : \( \widehat{ABC} +
+                        \widehat{ADC} = 180^\circ \).
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- PARTIE 5 : TRAVAUX DIRIGÉS                                   -->
+        <!-- ============================================================ -->
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+            <span
+                class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
+            Travaux dirigés : Exercices d'application
+        </h2>
+
+        <div class="space-y-6">
+
+            <!-- Exercice 1 -->
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                <div class="flex items-start gap-4 mb-5">
+                    <span
+                        class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                    <div>
+                        <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Reconnaître un
+                            quadrilatère inscriptible</h3>
+                        <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( ABCD \) un
+                            quadrilatère tel que \( \widehat{ABC} = 75^\circ \) et \( \widehat{ADC} = 105^\circ \).</p>
+                    </div>
+                </div>
+                <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                    <p>a) Que vaut la somme des angles \( \widehat{ABC} + \widehat{ADC} \) ?</p>
+                    <p>b) Le quadrilatère est-il inscriptible ? Justifier.</p>
+                    <p>c) Que peut-on dire des autres angles opposés ?</p>
+                </div>
+
+                <details class="mt-5 group">
+                    <summary
+                        class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                        <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir
+                            le
+                            corrigé</span>
+                        <span
+                            class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                            Masquer le corrigé</span>
+                    </summary>
+                    <div
+                        class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 75^\circ + 105^\circ =
+                            \boldsymbol{180^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Oui, car les angles
+                            opposés sont supplémentaires. Le quadrilatère est <strong>inscriptible</strong>.</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Les autres angles opposés
+                            \( \widehat{BAD} + \widehat{BCD} = 180^\circ \) également.</p>
+                    </div>
+                </details>
+            </div>
+
+            <!-- Exercice 2 -->
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                <div class="flex items-start gap-4 mb-5">
+                    <span
+                        class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                    <div>
+                        <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Quadrilatère croisé
+                        </h3>
+                        <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( ABCD \) un
+                            quadrilatère croisé tel que \( \widehat{ABC} = 60^\circ \) et \( \widehat{ADC} = 120^\circ
+                            \).</p>
+                    </div>
+                </div>
+                <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                    <p>a) Que vaut la somme des angles ?</p>
+                    <p>b) Le quadrilatère est-il inscriptible ?</p>
+                    <p>c) Quel est le type de ce quadrilatère ?</p>
+                </div>
+
+                <details class="mt-5 group">
+                    <summary
+                        class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                        <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir
+                            le
+                            corrigé</span>
+                        <span
+                            class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                            Masquer le corrigé</span>
+                    </summary>
+                    <div
+                        class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 60^\circ + 120^\circ =
+                            \boldsymbol{180^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Oui, le quadrilatère
+                            croisé est <strong>inscriptible</strong>.</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> C'est un
+                            <strong>papillon</strong> inscriptible.</p>
+                    </div>
+                </details>
+            </div>
+
+            <!-- Exercice 3 -->
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                <div class="flex items-start gap-4 mb-5">
+                    <span
+                        class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                    <div>
+                        <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul d'angles</h3>
+                        <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans un quadrilatère
+                            inscriptible \( ABCD \), on a \( \widehat{BAD} = 110^\circ \).</p>
+                    </div>
+                </div>
+                <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                    <p>a) Que vaut \( \widehat{BCD} \) ?</p>
+                    <p>b) Si \( \widehat{ABC} = 85^\circ \), que vaut \( \widehat{ADC} \) ?</p>
+                    <p>c) Quelle est la nature de ce quadrilatère ?</p>
+                </div>
+
+                <details class="mt-5 group">
+                    <summary
+                        class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                        <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir
+                            le
+                            corrigé</span>
+                        <span
+                            class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                            Masquer le corrigé</span>
+                    </summary>
+                    <div
+                        class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \widehat{BCD} =
+                            180^\circ - 110^\circ = \boldsymbol{70^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \widehat{ADC} =
+                            180^\circ - 85^\circ = \boldsymbol{95^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> C'est un quadrilatère
+                            <strong>convexe inscriptible</strong>.</p>
+                    </div>
+                </details>
+            </div>
+
+            <!-- Exercice 4 -->
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                <div class="flex items-start gap-4 mb-5">
+                    <span
+                        class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                    <div>
+                        <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Démonstration guidée
+                        </h3>
+                        <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Montrer que si \( ABCD \) est
+                            un rectangle, alors il est inscriptible.</p>
+                    </div>
+                </div>
+                <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                    <p>a) Que vaut un angle d'un rectangle ?</p>
+                    <p>b) Que valent les angles opposés ?</p>
+                    <p>c) Le rectangle est-il inscriptible ? Justifier.</p>
+                </div>
+
+                <details class="mt-5 group">
+                    <summary
+                        class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                        <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir
+                            le
+                            corrigé</span>
+                        <span
+                            class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                            Masquer le corrigé</span>
+                    </summary>
+                    <div
+                        class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Chaque angle d'un
+                            rectangle vaut \( \boldsymbol{90^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Les angles opposés valent
+                            \( 90^\circ + 90^\circ = \boldsymbol{180^\circ} \).</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Oui, car les angles
+                            opposés sont supplémentaires. Le rectangle est <strong>inscriptible</strong>.</p>
+                    </div>
+                </details>
+            </div>
+
+            <!-- Exercice 5 -->
+            <div
+                class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+                <div class="flex items-start gap-4 mb-5">
+                    <span
+                        class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                    <div>
+                        <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse</h3>
+                        <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( ABCD \) un
+                            quadrilatère tel que \( \widehat{ABC} = 100^\circ \) et \( \widehat{ADC} = 80^\circ \).</p>
+                    </div>
+                </div>
+                <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                    <p>a) Quelle est la nature de ce quadrilatère ?</p>
+                    <p>b) Le quadrilatère est-il inscriptible ?</p>
+                    <p>c) Si \( \widehat{BAD} = 120^\circ \), que vaut \( \widehat{BCD} \) ?</p>
+                </div>
+
+                <details class="mt-5 group">
+                    <summary
+                        class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                        <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir
+                            le
+                            corrigé</span>
+                        <span
+                            class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                            Masquer le corrigé</span>
+                    </summary>
+                    <div
+                        class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \widehat{ABC} +
+                            \widehat{ADC} = 100^\circ + 80^\circ = 180^\circ \). Les angles opposés sont
+                            supplémentaires.</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Oui, le quadrilatère est
+                            <strong>inscriptible</strong>.</p>
+                        <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \widehat{BCD} =
+                            180^\circ - 120^\circ = \boldsymbol{60^\circ} \).</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- MÉMENTO FINAL                                                 -->
+        <!-- ============================================================ -->
+        <div
+            class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+            <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+                absolument</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Convexe</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Angles < 180°, diagonales intérieures</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Non convexe</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Un angle > 180°, diagonale extérieure</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Croisé</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Côtés non adjacents se coupent</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Inscriptible</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Sommets sur un même cercle</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Théorème</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Angles opposés supplémentaires</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Rectangle</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Toujours inscriptible</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Carré</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Toujours inscriptible</p>
+                </div>
+                <div>
+                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">Trapèze isocèle</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">Toujours inscriptible</p>
+                </div>
+            </div>
+        </div>
+
+    </div>

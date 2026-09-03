@@ -1,0 +1,1106 @@
+<!-- content/seconde/polynomes-fractions/factorisation.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Factorisation par \( (x - a) \)
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Théorème fondamental, méthodes pratiques et applications — La clé pour factoriser tous les polynômes.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre et démontrer le théorème de factorisation par \( (x - a) \)</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les méthodes pratiques pour déterminer le quotient</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir appliquer la factorisation pour résoudre des équations et étudier des signes</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : THÉORÈME DE FACTORISATION                          -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Théorème de Factorisation par \( (x - a) \)
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Introduction — Pourquoi factoriser par \( (x - a) \) ?
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La factorisation par \( (x - a) \) est une technique fondamentale découverte par les mathématiciens
+                    arabes
+                    puis formalisée par François Viète au XVIᵉ siècle. Elle repose sur le principe que si un nombre
+                    annule
+                    un polynôme, alors ce polynôme est divisible par le facteur correspondant.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Idée fondamentale</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Si un polynôme \( P(x) \) s'annule pour \( x = a \) (c'est-à-dire \( P(a) = 0 \)),
+                    alors \( P(x) \) est <strong>divisible</strong> par \( (x - a) \).
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = (x - a) \times Q(x) \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Où \( Q(x) \) est un polynôme de degré \( \deg(P) - 1 \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple introductif
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^3 - 3x^2 - 10x + 24 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">On remarque que \( P(2) = 8 - 12 - 20 + 24 = 0 \)
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400">Donc \( 2 \) est une racine.</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( P(x) = (x - 2)(x^2 - x - 12) \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                        \( = (x - 2)(x - 4)(x + 3) \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="text-blue-700 dark:text-blue-300 font-semibold text-xl mb-2">📐 Utilité de la
+                        factorisation</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li>Résoudre des équations polynomiales</li>
+                        <li>Étudier le signe d'un polynôme</li>
+                        <li>Simplifier des fractions rationnelles</li>
+                        <li>Déterminer les racines d'un polynôme</li>
+                        <li>Tracer la courbe d'une fonction polynomiale</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Définition et vocabulaire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Définition et vocabulaire
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Racine d'un polynôme</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Un nombre \( a \) est une <strong>racine</strong> (ou zéro) du polynôme \( P \) si
+                        <span class="font-mono font-bold text-[#1E293B] dark:text-white">\( P(a) = 0 \)</span>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Exemple : \( 2 \) est une racine de \(
+                            P(x) = x^2 - 5x + 6 \) car \( P(2) = 0 \).</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Divisibilité</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        On dit que \( (x - a) \) <strong>divise</strong> \( P(x) \) s'il existe un polynôme \( Q(x) \)
+                        tel que
+                        <span class="font-mono font-bold text-[#1E293B] dark:text-white">\( P(x) = (x - a)Q(x)
+                            \)</span>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Exemple : \( (x - 2) \) divise \( x^2 - 5x
+                            + 6 \) car \( x^2 - 5x + 6 = (x - 2)(x - 3) \).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Vocabulaire clé</p>
+                <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5 mt-2">
+                    <li><strong>Quotient :</strong> Le polynôme \( Q(x) \) obtenu après division par \( (x - a) \).</li>
+                    <li><strong>Degré du quotient :</strong> \( \deg(Q) = \deg(P) - 1 \).</li>
+                    <li><strong>Racine simple :</strong> Une racine qui n'apparaît qu'une fois.</li>
+                    <li><strong>Racine multiple :</strong> Une racine qui apparaît plusieurs fois (multiplicité).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 1.3 Théorème fondamental -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Théorème fondamental de la factorisation
+            </h3>
+
+            <div
+                class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-[#1E293B] dark:border-white text-white dark:text-[#1E293B] mb-5">
+                <p class="font-bold text-xl text-center mb-4">📐 Théorème fondamental</p>
+                <p class="text-base md:text-lg text-center leading-relaxed">
+                    Soit \( P \) un polynôme et \( a \) un nombre réel. Les propositions suivantes sont
+                    <strong>équivalentes</strong> :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                    <div class="bg-white/10 dark:bg-[#1E293B]/10 p-4 rounded-xl text-center">
+                        <p class="font-bold">①</p>
+                        <p class="text-sm">\( P(a) = 0 \)</p>
+                        <p class="text-xs opacity-75">\( a \) est une racine</p>
+                    </div>
+                    <div class="bg-white/10 dark:bg-[#1E293B]/10 p-4 rounded-xl text-center">
+                        <p class="font-bold">②</p>
+                        <p class="text-sm">\( (x - a) \) divise \( P(x) \)</p>
+                        <p class="text-xs opacity-75">Factorisation possible</p>
+                    </div>
+                    <div class="bg-white/10 dark:bg-[#1E293B]/10 p-4 rounded-xl text-center">
+                        <p class="font-bold">③</p>
+                        <p class="text-sm">\( \exists Q \in \mathbb{R}[x] : P(x) = (x - a)Q(x) \)</p>
+                        <p class="text-xs opacity-75">Existence du quotient</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Démonstration -->
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Démonstration détaillée</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 : Division euclidienne</p>
+                        <p class="mt-2">On effectue la division euclidienne de \( P(x) \) par \( (x - a) \). Il existe
+                            un polynôme \( Q(x) \) et un reste \( R \) (constant) tels que :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2 text-center text-lg">\( P(x) = (x -
+                            a)Q(x) + R \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Le reste est constant car \( \deg(R) < \deg(x - a)=1 \),
+                                donc \( \deg(R)=0 \).</p>
+                    </div>
+
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 : Évaluation en \( a \)</p>
+                        <p class="mt-2">On évalue l'égalité en \( x = a \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2 text-center text-lg">\( P(a) = (a -
+                            a)Q(a) + R = 0 \times Q(a) + R = R \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Donc \( R = P(a) \).</p>
+                    </div>
+
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 : Hypothèse \( P(a) = 0 \)</p>
+                        <p class="mt-2">Si \( P(a) = 0 \), alors le reste \( R = 0 \). Donc :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2 text-center text-lg">\( P(x) = (x -
+                            a)Q(x) \)</p>
+                        <p class="text-sm text-slate-400 mt-1">C'est exactement la factorisation recherchée.</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Si \( a \) est une racine de \( P \), alors \( P(x) \) est divisible par \( (x - a) \).
+                            Le quotient \( Q(x) \) est unique et de degré \( \deg(P) - 1 \).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.4 Conséquences du théorème -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.4 Conséquences fondamentales
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Conséquence 1</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Un polynôme de degré \( n \) a <strong>au plus \( n \) racines</strong> distinctes.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : Un polynôme de degré 3 a au plus 3 racines
+                        distinctes.</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Conséquence 2</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Si un polynôme de degré \( n \) a \( n \) racines distinctes \( a_1, a_2, \dots, a_n \),
+                        alors il est <strong>entièrement factorisé</strong> :
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( P(x) = k(x - a_1)(x - a_2)\dots(x - a_n)
+                        \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Où \( k \) est le coefficient dominant.</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Conséquence 3</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        La <strong>multiplicité</strong> d'une racine est le nombre de fois que le facteur \( (x - a) \)
+                        apparaît dans la factorisation.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( (x - 2)^3 \) → racine 2 de multiplicité 3.</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Conséquence 4</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        La factorisation par \( (x - a) \) est la <strong>clé</strong> pour :
+                    </p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-300 space-y-1 mt-2">
+                        <li>Résoudre des équations polynomiales</li>
+                        <li>Étudier le signe d'un polynôme</li>
+                        <li>Simplifier des fractions rationnelles</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège fréquent :</span>
+                Une racine multiple ne change pas le signe du polynôme si sa multiplicité est <strong>paire</strong>.
+                Elle change le signe si sa multiplicité est <strong>impaire</strong>.
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : MÉTHODES PRATIQUES DE FACTORISATION                -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Méthodes Pratiques de Factorisation
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Méthode des coefficients indéterminés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Méthode des coefficients indéterminés
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Principe de la méthode</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La méthode des coefficients indéterminés consiste à <strong>écrire le quotient sous forme
+                        générique</strong>
+                    avec des coefficients inconnus, puis à identifier ces coefficients en développant et en comparant
+                    avec le polynôme initial.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Démarche pas à pas</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1</p>
+                        <p class="mt-1">On suppose que \( P(x) \) est divisible par \( (x - a) \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( P(x) = (x - a)Q(x) \)</p>
+                    </div>
+
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2</p>
+                        <p class="mt-1">On écrit \( Q(x) \) avec des coefficients indéterminés.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( Q(x) = b_{n-1}x^{n-1} +
+                            b_{n-2}x^{n-2} + \dots + b_1x + b_0 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Où \( n = \deg(P) \).</p>
+                    </div>
+
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3</p>
+                        <p class="mt-1">On développe \( (x - a)Q(x) \) et on identifie les coefficients avec ceux de \(
+                            P(x) \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-2">\( P(x) = (x - a)Q(x) = xQ(x) - aQ(x)
+                            \)</p>
+                        <p class="text-sm text-slate-400 mt-1">On résout le système d'équations pour trouver les
+                            coefficients de \( Q(x) \).</p>
+                    </div>
+
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple détaillé</p>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">Factoriser \( P(x) = x^3 - 3x^2 - 10x + 24 \)
+                            sachant que \( P(2) = 0 \).</p>
+                        <div class="mt-3 space-y-2 text-slate-600 dark:text-slate-400">
+                            <p><strong>Étape 1 :</strong> \( P(x) = (x - 2)Q(x) \) avec \( Q(x) = ax^2 + bx + c \).</p>
+                            <p><strong>Étape 2 :</strong> Développement :</p>
+                            <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( (x - 2)(ax^2 + bx + c) = ax^3 +
+                                bx^2 + cx - 2ax^2 - 2bx - 2c \)</p>
+                            <p class="font-mono text-[#1E293B] dark:text-white ml-4">\( = ax^3 + (b - 2a)x^2 + (c - 2b)x
+                                - 2c \)</p>
+                            <p><strong>Étape 3 :</strong> Identification avec \( x^3 - 3x^2 - 10x + 24 \) :</p>
+                            <div class="font-mono text-[#1E293B] dark:text-white ml-4">
+                                <p>\( a = 1 \)</p>
+                                <p>\( b - 2a = -3 \) → \( b - 2 = -3 \) → \( b = -1 \)</p>
+                                <p>\( c - 2b = -10 \) → \( c + 2 = -10 \) → \( c = -12 \)</p>
+                                <p>\( -2c = 24 \) → \( -2(-12) = 24 \) ✓ (vérification)</p>
+                            </div>
+                            <p><strong>Conclusion :</strong> \( Q(x) = x^2 - x - 12 \)</p>
+                            <p
+                                class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                                \( P(x) = (x - 2)(x^2 - x - 12) = (x - 2)(x - 4)(x + 3) \)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Division euclidienne -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Division euclidienne de polynômes
+            </h3>
+
+            <div
+                class="p-6 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800 mb-5">
+                <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-4">📐 Principe de la division
+                    euclidienne</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La division euclidienne d'un polynôme \( P(x) \) par \( (x - a) \) suit le même principe que la
+                    division des nombres entiers.
+                    On cherche le quotient \( Q(x) \) et le reste \( R \) (constant) tels que :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-2xl border-2 border-purple-200 dark:border-purple-700">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = (x - a)Q(x) + R \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">Avec \( \deg(R) < 1 \), donc \( R \) est une
+                        constante.</p>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Méthode de division pas à pas
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Règle : On divise le terme de plus haut
+                            degré</p>
+                        <p class="mt-1">À chaque étape, on divise le terme de plus haut degré du dividende par le terme
+                            de plus haut degré du diviseur.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( x^3 \div x = x^2 \).</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple détaillé</p>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">Diviser \( P(x) = x^3 - 3x^2 - 10x + 24 \)
+                            par \( (x - 2) \).</p>
+                        <div class="mt-3 space-y-3 font-mono text-[#1E293B] dark:text-white">
+                            <div
+                                class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                                <p><span class="text-emerald-700 dark:text-emerald-300">1.</span> \( x^3 \div x = x^2 \)
+                                </p>
+                                <p>\( x^2 \times (x - 2) = x^3 - 2x^2 \)</p>
+                                <p>\( (x^3 - 3x^2) - (x^3 - 2x^2) = -x^2 \)</p>
+                                <p>On abaisse : \( -x^2 - 10x \)</p>
+                            </div>
+                            <div
+                                class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                                <p><span class="text-emerald-700 dark:text-emerald-300">2.</span> \( -x^2 \div x = -x \)
+                                </p>
+                                <p>\( -x \times (x - 2) = -x^2 + 2x \)</p>
+                                <p>\( (-x^2 - 10x) - (-x^2 + 2x) = -12x \)</p>
+                                <p>On abaisse : \( -12x + 24 \)</p>
+                            </div>
+                            <div
+                                class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                                <p><span class="text-emerald-700 dark:text-emerald-300">3.</span> \( -12x \div x = -12
+                                    \)</p>
+                                <p>\( -12 \times (x - 2) = -12x + 24 \)</p>
+                                <p>\( (-12x + 24) - (-12x + 24) = 0 \)</p>
+                            </div>
+                            <div
+                                class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-300 dark:border-emerald-700">
+                                <p class="font-bold text-emerald-700 dark:text-emerald-300">Conclusion :</p>
+                                <p>\( Q(x) = x^2 - x - 12 \) et \( R = 0 \)</p>
+                                <p class="font-bold text-emerald-700 dark:text-emerald-300">\( P(x) = (x - 2)(x^2 - x -
+                                    12) \)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Comparaison des méthodes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Comparaison des méthodes — Quand utiliser laquelle ?
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📘 Coefficients indéterminés</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li><strong>Avantage :</strong> Rapide pour les degrés ≤ 3</li>
+                        <li><strong>Avantage :</strong> Systématique</li>
+                        <li><strong>Inconvénient :</strong> Peut devenir lourd pour les grands degrés</li>
+                        <li><strong>Utilisation :</strong> Idéal pour les polynômes de degré 2 ou 3</li>
+                    </ul>
+                </div>
+                <div
+                    class="p-5 bg-purple-50 dark:bg-purple-950/20 rounded-2xl border-2 border-purple-200 dark:border-purple-800">
+                    <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-2">📗 Division euclidienne</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li><strong>Avantage :</strong> Fonctionne pour tous les degrés</li>
+                        <li><strong>Avantage :</strong> Donne directement le quotient</li>
+                        <li><strong>Inconvénient :</strong> Plus long pour les grands degrés</li>
+                        <li><strong>Utilisation :</strong> Idéal pour les polynômes de degré ≥ 3</li>
+                    </ul>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">📙 Schéma de Horner</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li><strong>Avantage :</strong> Très rapide et efficace</li>
+                        <li><strong>Avantage :</strong> Calcul du quotient et du reste en une seule opération</li>
+                        <li><strong>Inconvénient :</strong> Nécessite une bonne maîtrise</li>
+                        <li><strong>Utilisation :</strong> Idéal pour les calculs numériques</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mt-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Astuce :</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pour un polynôme de degré 3, la méthode des coefficients indéterminés est souvent la plus rapide.
+                    Pour un degré ≥ 4, préférez la division euclidienne ou le schéma de Horner.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Détermination du quotient -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Détermination du quotient
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Utiliser les différentes méthodes
+                        pour factoriser les polynômes.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 1 — Méthode des coefficients
+                    indéterminés</p>
+                <p class="text-slate-600 dark:text-slate-400">Factoriser les polynômes suivants sachant que \( P(2) = 0
+                    \), \( Q(-1) = 0 \), \( R(3) = 0 \).</p>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12 mt-4">
+                <div class="space-y-2">
+                    <p>a) \( P(x) = x^3 - 2x^2 - 5x + 6 \)</p>
+                    <p class="text-sm text-slate-400">(avec \( P(2) = 0 \))</p>
+                </div>
+                <div class="space-y-2">
+                    <p>b) \( Q(x) = 2x^3 + 5x^2 + x - 2 \)</p>
+                    <p class="text-sm text-slate-400">(avec \( Q(-1) = 0 \))</p>
+                </div>
+                <div class="space-y-2">
+                    <p>c) \( R(x) = x^3 - 3x^2 - 9x + 27 \)</p>
+                    <p class="text-sm text-slate-400">(avec \( R(3) = 0 \))</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-6">
+                    <!-- Corrigé a -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">a) \( P(x) = x^3 - 2x^2 - 5x
+                            + 6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( P(2) = 8 - 8 - 10 + 6 = -4 \) ❌ (attendu 0,
+                            vérifions)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Vérifions : \( P(2) = 8 - 8 - 10 + 6 = -4 \neq 0
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Donc \( P(2) \neq 0 \). Utilisons une autre
+                            racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">On teste \( P(1) = 1 - 2 - 5 + 6 = 0 \) → \( 1 \)
+                            est une racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( P(x) = (x - 1)(x^2 - x - 6) = \mathbf{(x - 1)(x
+                            - 3)(x + 2)} \)</p>
+                    </div>
+
+                    <!-- Corrigé b -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">b) \( Q(x) = 2x^3 + 5x^2 + x
+                            - 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( Q(-1) = -2 + 5 - 1 - 2 = 0 \) ✓</p>
+                        <p class="text-slate-600 dark:text-slate-400">Par division euclidienne :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x^3 + 5x^2 + x - 2 = (x + 1)(2x^2 + 3x -
+                            2) \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = (x + 1)(2x - 1)(x + 2) \)</p>
+                    </div>
+
+                    <!-- Corrigé c -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">c) \( R(x) = x^3 - 3x^2 - 9x
+                            + 27 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( R(3) = 27 - 27 - 27 + 27 = 0 \) ✓</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( R(x) = (x - 3)(x^2 - 9) \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = (x - 3)(x - 3)(x + 3) = (x - 3)^2(x + 3) \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Division euclidienne détaillée -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Division euclidienne pas à
+                        pas</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Effectuer les divisions
+                        euclidiennes en détaillant chaque étape.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 2 — Division euclidienne</p>
+                <p class="text-slate-600 dark:text-slate-400">Diviser les polynômes suivants par \( (x - a) \) et donner
+                    le quotient et le reste.</p>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12 mt-4">
+                <div class="space-y-2">
+                    <p>a) \( P(x) = x^4 - 5x^3 + 2x^2 + 8x - 4 \) par \( (x - 2) \)</p>
+                    <p>b) \( Q(x) = 2x^4 - 3x^3 - 8x^2 + 12x \) par \( (x - 2) \)</p>
+                </div>
+                <div class="space-y-2">
+                    <p>c) \( R(x) = x^3 - 6x^2 + 11x - 6 \) par \( (x - 1) \)</p>
+                    <p>d) \( S(x) = 3x^3 - 10x^2 + 9x - 2 \) par \( (x - 1) \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé détaillé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-6">
+                    <!-- Corrigé a -->
+                    <div
+                        class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">a) \( P(x) = x^4 - 5x^3 + 2x^2 +
+                            8x - 4 \) par \( (x - 2) \)</p>
+                        <div class="font-mono text-[#1E293B] dark:text-white space-y-1">
+                            <p>1. \( x^4 \div x = x^3 \) → \( x^3(x - 2) = x^4 - 2x^3 \)</p>
+                            <p class="ml-4">\( (x^4 - 5x^3) - (x^4 - 2x^3) = -3x^3 \)</p>
+                            <p>2. \( -3x^3 \div x = -3x^2 \) → \( -3x^2(x - 2) = -3x^3 + 6x^2 \)</p>
+                            <p class="ml-4">\( (-3x^3 + 2x^2) - (-3x^3 + 6x^2) = -4x^2 \)</p>
+                            <p>3. \( -4x^2 \div x = -4x \) → \( -4x(x - 2) = -4x^2 + 8x \)</p>
+                            <p class="ml-4">\( (-4x^2 + 8x) - (-4x^2 + 8x) = 0 \)</p>
+                            <p>4. \( 0 \div x = 0 \) → \( 0(x - 2) = 0 \)</p>
+                            <p class="ml-4">\( (0) - (0) = 0 \)</p>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-3"><strong>Quotient :</strong> \( Q(x) = x^3 -
+                            3x^2 - 4x \)</p>
+                        <p class="text-slate-600 dark:text-slate-400"><strong>Reste :</strong> \( R = -4 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">
+                            \( P(x) = (x - 2)(x^3 - 3x^2 - 4x) - 4 \)</p>
+                    </div>
+
+                    <!-- Corrigé b -->
+                    <div
+                        class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">b) \( Q(x) = 2x^4 - 3x^3 - 8x^2 +
+                            12x \) par \( (x - 2) \)</p>
+                        <div class="font-mono text-[#1E293B] dark:text-white space-y-1">
+                            <p>1. \( 2x^4 \div x = 2x^3 \) → \( 2x^3(x - 2) = 2x^4 - 4x^3 \)</p>
+                            <p class="ml-4">\( (2x^4 - 3x^3) - (2x^4 - 4x^3) = x^3 \)</p>
+                            <p>2. \( x^3 \div x = x^2 \) → \( x^2(x - 2) = x^3 - 2x^2 \)</p>
+                            <p class="ml-4">\( (x^3 - 8x^2) - (x^3 - 2x^2) = -6x^2 \)</p>
+                            <p>3. \( -6x^2 \div x = -6x \) → \( -6x(x - 2) = -6x^2 + 12x \)</p>
+                            <p class="ml-4">\( (-6x^2 + 12x) - (-6x^2 + 12x) = 0 \)</p>
+                            <p>4. \( 0 \div x = 0 \) → \( 0(x - 2) = 0 \)</p>
+                            <p class="ml-4">\( 0 - 0 = 0 \)</p>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-3"><strong>Quotient :</strong> \( Q(x) = 2x^3 +
+                            x^2 - 6x \)</p>
+                        <p class="text-slate-600 dark:text-slate-400"><strong>Reste :</strong> \( R = 0 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">
+                            \( Q(x) = (x - 2)(2x^3 + x^2 - 6x) \)</p>
+                    </div>
+
+                    <!-- Corrigé c -->
+                    <div
+                        class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">c) \( R(x) = x^3 - 6x^2 + 11x - 6
+                            \) par \( (x - 1) \)</p>
+                        <div class="font-mono text-[#1E293B] dark:text-white space-y-1">
+                            <p>1. \( x^3 \div x = x^2 \) → \( x^2(x - 1) = x^3 - x^2 \)</p>
+                            <p class="ml-4">\( (x^3 - 6x^2) - (x^3 - x^2) = -5x^2 \)</p>
+                            <p>2. \( -5x^2 \div x = -5x \) → \( -5x(x - 1) = -5x^2 + 5x \)</p>
+                            <p class="ml-4">\( (-5x^2 + 11x) - (-5x^2 + 5x) = 6x \)</p>
+                            <p>3. \( 6x \div x = 6 \) → \( 6(x - 1) = 6x - 6 \)</p>
+                            <p class="ml-4">\( (6x - 6) - (6x - 6) = 0 \)</p>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-3"><strong>Quotient :</strong> \( Q(x) = x^2 -
+                            5x + 6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400"><strong>Reste :</strong> \( R = 0 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">
+                            \( R(x) = (x - 1)(x^2 - 5x + 6) = (x - 1)(x - 2)(x - 3) \)</p>
+                    </div>
+
+                    <!-- Corrigé d -->
+                    <div
+                        class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                        <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">d) \( S(x) = 3x^3 - 10x^2 + 9x - 2
+                            \) par \( (x - 1) \)</p>
+                        <div class="font-mono text-[#1E293B] dark:text-white space-y-1">
+                            <p>1. \( 3x^3 \div x = 3x^2 \) → \( 3x^2(x - 1) = 3x^3 - 3x^2 \)</p>
+                            <p class="ml-4">\( (3x^3 - 10x^2) - (3x^3 - 3x^2) = -7x^2 \)</p>
+                            <p>2. \( -7x^2 \div x = -7x \) → \( -7x(x - 1) = -7x^2 + 7x \)</p>
+                            <p class="ml-4">\( (-7x^2 + 9x) - (-7x^2 + 7x) = 2x \)</p>
+                            <p>3. \( 2x \div x = 2 \) → \( 2(x - 1) = 2x - 2 \)</p>
+                            <p class="ml-4">\( (2x - 2) - (2x - 2) = 0 \)</p>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-3"><strong>Quotient :</strong> \( Q(x) = 3x^2 -
+                            7x + 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400"><strong>Reste :</strong> \( R = 0 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">
+                            \( S(x) = (x - 1)(3x^2 - 7x + 2) = (x - 1)(3x - 1)(x - 2) \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Étude de signe et tableaux de signes -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Étude de signe et tableaux
+                        de signes</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Factoriser puis étudier le signe
+                        des polynômes suivants.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 3 — Signe d'un polynôme</p>
+                <p class="text-slate-600 dark:text-slate-400">Pour chaque polynôme, déterminer ses racines, factoriser,
+                    puis étudier son signe sur \( \mathbb{R} \).</p>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12 mt-4">
+                <div class="space-y-2">
+                    <p>a) \( P(x) = x^3 - 3x^2 - 4x + 12 \)</p>
+                    <p>b) \( Q(x) = 2x^3 - 5x^2 - 4x + 3 \)</p>
+                </div>
+                <div class="space-y-2">
+                    <p>c) \( R(x) = x^3 - 2x^2 - 5x + 6 \)</p>
+                    <p>d) \( S(x) = 3x^3 + 5x^2 - 2x - 6 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-6">
+                    <!-- Corrigé a -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">a) \( P(x) = x^3 - 3x^2 - 4x
+                            + 12 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( P(2) = 8 - 12 - 8 + 12 = 0 \) → \( 2 \) est une
+                            racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( P(x) = (x - 2)(x^2 - x - 6) = (x - 2)(x - 3)(x
+                            + 2) \)</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-emerald-100 dark:bg-emerald-900/30">
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( x \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( -\infty \)
+                                        </th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( -2 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 2 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 3 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( +\infty \)
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 font-bold">\(
+                                            P(x) \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( P(x) > 0 \) sur \( ]-2; 2[ \cup ]3;
+                            +\infty[ \) et \( P(x) < 0 \) sur \( ]-\infty; -2[ \cup ]2; 3[ \).</p>
+                    </div>
+
+                    <!-- Corrigé b -->
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">b) \( Q(x) = 2x^3 - 5x^2 - 4x +
+                            3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( Q(1) = 2 - 5 - 4 + 3 = -4 \neq 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( Q(-1) = -2 - 5 + 4 + 3 = 0 \) → \( -1 \) est
+                            une racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( Q(x) = (x + 1)(2x^2 - 7x + 3) = (x + 1)(2x -
+                            1)(x - 3) \)</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( \frac{1}{2} \)
+                                        </th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 3 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( Q(x)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">\( 0
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">\( 0
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">\( 0
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( Q(x) > 0 \) sur \( ]-1; \frac{1}{2}[ \cup
+                            ]3; +\infty[ \) et \( Q(x) < 0 \) sur \( ]-\infty; -1[ \cup ]\frac{1}{2}; 3[ \).</p>
+                    </div>
+
+                    <!-- Corrigé c -->
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">c) \( R(x) = x^3 - 2x^2 - 5x
+                            + 6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( R(1) = 1 - 2 - 5 + 6 = 0 \) → \( 1 \) est une
+                            racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( R(x) = (x - 1)(x^2 - x - 6) = (x - 1)(x - 3)(x
+                            + 2) \)</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-emerald-100 dark:bg-emerald-900/30">
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( x \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( -\infty \)
+                                        </th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( -2 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 1 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( 3 \)</th>
+                                        <th class="p-2 border border-emerald-200 dark:border-emerald-700">\( +\infty \)
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 font-bold">\(
+                                            R(x) \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-emerald-200 dark:border-emerald-700 text-center">\(
+                                            0 \)</td>
+                                        <td
+                                            class="p-2 border border-emerald-200 dark:border-emerald-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( R(x) > 0 \) sur \( ]-2; 1[ \cup ]3;
+                            +\infty[ \) et \( R(x) < 0 \) sur \( ]-\infty; -2[ \cup ]1; 3[ \).</p>
+                    </div>
+
+                    <!-- Corrigé d -->
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">d) \( S(x) = 3x^3 + 5x^2 - 2x -
+                            6 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( S(1) = 3 + 5 - 2 - 6 = 0 \) → \( 1 \) est une
+                            racine.</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( S(x) = (x - 1)(3x^2 + 8x + 6) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \Delta = 64 - 72 = -8 < 0 \) → \( 3x^2 + 8x +
+                                6> 0 \) (car \( a = 3 > 0 \))</p>
+                        <div class="overflow-x-auto mt-3">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( S(x)
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-700 dark:text-rose-300 font-bold">
+                                            \( - \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">\( 0
+                                            \)</td>
+                                        <td
+                                            class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-700 dark:text-emerald-300 font-bold">
+                                            \( + \)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mt-2">\( S(x) < 0 \) sur \( ]-\infty; 1[ \) et \(
+                                S(x)> 0 \) sur \( ]1; +\infty[ \).</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 4 : Exercices d'application -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Exercices d'application
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Factorisation complète et
+                        résolution d'équations.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 4 — Applications</p>
+                <p class="text-slate-600 dark:text-slate-400">Factoriser complètement chaque polynôme, puis résoudre
+                    l'équation \( P(x) = 0 \).</p>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12 mt-4">
+                <div class="space-y-2">
+                    <p>a) \( P(x) = x^3 - 6x^2 + 11x - 6 \)</p>
+                    <p>b) \( Q(x) = x^4 - 5x^2 + 4 \)</p>
+                </div>
+                <div class="space-y-2">
+                    <p>c) \( R(x) = x^3 + 2x^2 - 5x - 6 \)</p>
+                    <p>d) \( S(x) = 2x^4 - 11x^3 + 18x^2 - 9x \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( P(x) = x^3 - 6x^2 + 11x - 6
+                        = \mathbf{(x - 1)(x - 2)(x - 3)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( P(x) = 0 \) ⇔ \( x = 1 \), \( x = 2 \), \( x =
+                        3 \). <strong>\( \mathcal{S} = \{1, 2, 3\} \)</strong></p>
+
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-3"><strong>b)</strong> \( Q(x) = x^4 - 5x^2 + 4
+                        = (x^2 - 1)(x^2 - 4) = \mathbf{(x - 1)(x + 1)(x - 2)(x + 2)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( Q(x) = 0 \) ⇔ \( x = -2, -1, 1, 2 \).
+                        <strong>\( \mathcal{S} = \{-2, -1, 1, 2\} \)</strong></p>
+
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-3"><strong>c)</strong> \( R(x) = x^3 + 2x^2 - 5x
+                        - 6 = \mathbf{(x - 2)(x + 1)(x + 3)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( R(x) = 0 \) ⇔ \( x = -3, -1, 2 \). <strong>\(
+                            \mathcal{S} = \{-3, -1, 2\} \)</strong></p>
+
+                    <p class="text-emerald-700 dark:text-emerald-300 mt-3"><strong>d)</strong> \( S(x) = 2x^4 - 11x^3 +
+                        18x^2 - 9x = x(2x^3 - 11x^2 + 18x - 9) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( 2x^3 - 11x^2 + 18x - 9 = (x - 1)(2x^2 - 9x + 9)
+                        = (x - 1)(2x - 3)(x - 3) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( S(x) = \mathbf{x(x - 1)(2x - 3)(x - 3)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( S(x) = 0 \) ⇔ \( x = 0, 1, \frac{3}{2}, 3 \).
+                        <strong>\( \mathcal{S} = \{0, 1, \frac{3}{2}, 3\} \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Théorème</p>
+                <p class="text-slate-500 dark:text-slate-400">\( P(a) = 0 \iff \)<br>\( (x - a) \) divise \( P(x) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Quotient</p>
+                <p class="text-slate-500 dark:text-slate-400">\( P(x) = (x - a)Q(x) \)<br>\( \deg(Q) = \deg(P) - 1 \)
+                </p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Méthodes</p>
+                <p class="text-slate-500 dark:text-slate-400">Coefficients indéterminés<br>Division euclidienne</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Astuces</p>
+                <p class="text-slate-500 dark:text-slate-400">Racines évidentes<br>\( x = 0, 1, -1, 2, -2 \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

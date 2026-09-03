@@ -1,14 +1,14 @@
 <!-- content/seconde/vecteurs/td-vecteurs.html -->
-<div class="font-serif text-[#1E293B] dark:text-slate-200 max-w-4xl mx-auto text-[17px] leading-relaxed">
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
 
     <!-- ================================================================================== -->
     <!-- EN-TÊTE DE CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 pb-8 border-b border-slate-200 dark:border-slate-700">
-        <h1 class="text-5xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight">
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
             TD : Vecteurs, Bases et Repères
         </h1>
-        <p class="text-xl text-slate-500 dark:text-slate-400 font-light">
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
             Exercices dirigés (1 à 43) extraits des supports de cours
         </p>
         <div class="mt-4 flex flex-wrap gap-3">
@@ -25,45 +25,46 @@
     <!-- ================================================================================== -->
     <!-- OBJECTIFS DU CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 p-6 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-700">
-        <h2 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
             🎯 Objectifs du chapitre
         </h2>
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-base text-slate-700 dark:text-slate-300">
-            <li class="flex items-start gap-2"><span
-                    class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span><span>Maîtriser les opérations
-                    vectorielles (somme, produit scalaire).</span></li>
-            <li class="flex items-start gap-2"><span
-                    class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span><span>Savoir utiliser la colinéarité
-                    et le déterminant.</span></li>
-            <li class="flex items-start gap-2"><span
-                    class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span><span>Utiliser les bases et repères
-                    pour calculer des coordonnées.</span></li>
-            <li class="flex items-start gap-2"><span
-                    class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span><span>Appliquer les vecteurs en
-                    géométrie (centre de gravité, alignement).</span></li>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les opérations vectorielles (somme, produit scalaire).</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir utiliser la colinéarité et le déterminant.</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Utiliser les bases et repères pour calculer des coordonnées.</span>
+            </li>
         </ul>
     </div>
 
     <!-- ================================================================================== -->
     <!-- PARTIE 1 : OPÉRATIONS VECTORIELLES (Exercices 1 à 10) -->
     <!-- ================================================================================== -->
-    <h2
-        class="text-3xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3 border-l-4 border-[#1E293B] dark:border-white pl-4">
-        Partie 1 : Opérations vectorielles (1 à 10)
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Opérations vectorielles (1 à 10)
     </h2>
 
     <!-- Exercice 1 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">1</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Définition fondamentale</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Caractéristiques d'un vecteur.</p>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Définition fondamentale</h3>
+                <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Caractéristiques d'un vecteur.</p>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Un vecteur est défini par <strong>trois</strong> caractéristiques :</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>Sa <strong>direction</strong> (la droite qui le porte).</li>
@@ -72,12 +73,16 @@
             </ul>
             <p>Donnez la notation du vecteur d'origine \(A\) et d'extrémité \(B\), et celle de sa norme.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\overrightarrow{AB}\) pour le vecteur, \(||\overrightarrow{AB}||\) ou
                     \(AB\) pour la norme.</p>
             </div>
@@ -85,42 +90,46 @@
     </div>
 
     <!-- Exercice 2 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">2</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Notation des vecteurs</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Notation des vecteurs</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{u}\) un vecteur. Complétez :</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>Le vecteur opposé à \(\vec{u}\) se note ...</li>
                 <li>Le vecteur nul se note ...</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(-\vec{u}\) pour l'opposé, \(\vec{0}\) pour le vecteur nul.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 3 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">3</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Vecteurs égaux</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Vecteurs égaux</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Deux vecteurs sont égaux si et seulement si ils ont :</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>La même direction.</li>
@@ -129,39 +138,47 @@
             </ul>
             <p>Que signifie \(\overrightarrow{AB} = \overrightarrow{CD}\) géométriquement ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Le quadrilatère \(ABDC\) est un parallélogramme.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 4 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">4</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Vecteurs opposés</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Vecteurs opposés</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{u} = \overrightarrow{AB}\).</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>Quel est le vecteur opposé à \(\vec{u}\) ?</li>
                 <li>Que vaut \(\vec{u} + (-\vec{u})\) ?</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> L'opposé est \(\overrightarrow{BA}\). La somme vaut le vecteur nul
                     \(\vec{0}\).</p>
             </div>
@@ -169,15 +186,15 @@
     </div>
 
     <!-- Exercice 5 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">5</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Relation de Chasles</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Relation de Chasles</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Simplifiez les expressions suivantes en utilisant la relation de Chasles :</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono text-[#1E293B] dark:text-white">
                 <li>\(\overrightarrow{AB} + \overrightarrow{BC}\)</li>
@@ -185,54 +202,63 @@
                 <li>\(\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA}\)</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponses :</strong> \(\overrightarrow{AC}\) ; \(\overrightarrow{AB}\) ; \(\vec{0}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 6 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">6</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">6</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Règle du parallélogramme</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Règle du parallélogramme</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un parallélogramme \(ABCD\), quelle relation vectorielle lie les diagonales et les côtés ?</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono">
                 <li>Exprimer \(\overrightarrow{AC}\) en fonction de \(\vec{u} = \overrightarrow{AB}\) et \(\vec{v} =
                     \overrightarrow{AD}\).</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\overrightarrow{AC} = \vec{u} + \vec{v}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 7 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">7</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">7</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Multiplication par un scalaire</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Multiplication par un scalaire
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{u}\) un vecteur de norme \(||\vec{u}|| = 5\).</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>Quelle est la norme du vecteur \(2\vec{u}\) ?</li>
@@ -240,27 +266,31 @@
                 <li>Quel est le sens de \(-3\vec{u}\) par rapport à \(\vec{u}\) ?</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Norme = 10 ; Norme = 15 ; sens opposé.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 8 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">8</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">8</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Propriétés de l'addition</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Propriétés de l'addition</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Complétez les propriétés fondamentales de l'addition vectorielle :</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono text-[#1E293B] dark:text-white">
                 <li>Associativité : \((\vec{u} + \vec{v}) + \vec{w} = \dots\)</li>
@@ -269,12 +299,16 @@
                 <li>Opposé : \(\vec{u} + (-\vec{u}) = \dots\)</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponses :</strong> \(\vec{u} + (\vec{v} + \vec{w})\) ; \(\vec{v} + \vec{u}\) ; \(\vec{u}\) ;
                     \(\vec{0}\).</p>
             </div>
@@ -282,55 +316,63 @@
     </div>
 
     <!-- Exercice 9 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">9</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">9</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Inégalité triangulaire</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inégalité triangulaire</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soient \(\vec{u}\) et \(\vec{v}\) deux vecteurs. L'inégalité triangulaire s'écrit :</p>
             <div
-                class="font-mono text-[#1E293B] dark:text-white bg-slate-50 dark:bg-slate-900/50 p-3 rounded-lg text-center">
+                class="font-mono text-[#1E293B] dark:text-white bg-slate-50 dark:bg-slate-900/50 p-3 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-center text-lg">
                 \(||\vec{u} + \vec{v}|| \leqslant ||\vec{u}|| + ||\vec{v}||\)
             </div>
             <p>Quand a-t-on l'égalité \(||\vec{u} + \vec{v}|| = ||\vec{u}|| + ||\vec{v}||\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Quand \(\vec{u}\) et \(\vec{v}\) ont le même sens.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 10 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">10</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">10</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Distributivité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Distributivité</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Simplifiez les expressions suivantes :</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono text-[#1E293B] dark:text-white">
                 <li>\(3(\vec{u} + \vec{v}) =\)</li>
                 <li>\(2\vec{u} - 3\vec{v} + \vec{u} + \vec{v} =\)</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponses :</strong> \(3\vec{u} + 3\vec{v}\) ; \(3\vec{u} - 2\vec{v}\).</p>
             </div>
         </details>
@@ -339,78 +381,93 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 2 : COLINÉARITÉ ET DÉTERMINANT (Exercices 11 à 20) -->
     <!-- ================================================================================== -->
-    <h2
-        class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3 border-l-4 border-[#1E293B] dark:border-white pl-4">
-        Partie 2 : Colinéarité et Déterminant (11 à 20)
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Colinéarité et Déterminant (11 à 20)
     </h2>
 
     <!-- Exercice 11 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">11</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">11</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Définition de la colinéarité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Définition de la colinéarité
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Deux vecteurs \(\vec{u}\) et \(\vec{v}\) sont colinéaires s'il existe un réel \(k\) tel que \(\vec{u} =
                 k\vec{v}\).</p>
             <p>Que signifie cela géométriquement ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Ils ont la même direction (leurs droites supports sont parallèles).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 12 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">12</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">12</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Colinéarité de vecteurs</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Colinéarité de vecteurs</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Les vecteurs \(\vec{u}(2, 4)\) et \(\vec{v}(3, 6)\) sont-ils colinéaires ? Justifiez.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Oui, car \(\vec{u} = \frac{2}{3}\vec{v}\) (ou \(\det = 0\)).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 13 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">13</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">13</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Déterminant de deux vecteurs</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Déterminant de deux vecteurs
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Calculez le déterminant de \(\vec{u}(-1, 3)\) et \(\vec{v}(2, -6)\).</p>
             <p>Que pouvez-vous en déduire ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\det = (-1)(-6) - (3)(2) = 6 - 6 = 0\). Ils sont colinéaires (\(\vec{u}
                     = -\frac{1}{2}\vec{v}\)).</p>
             </div>
@@ -418,97 +475,113 @@
     </div>
 
     <!-- Exercice 14 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">14</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">14</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Vecteurs non colinéaires</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Vecteurs non colinéaires</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Les vecteurs \(\vec{u}(5, 2)\) et \(\vec{v}(10, 4)\) sont-ils colinéaires ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Oui (\(\vec{u} = \frac{1}{2}\vec{v}\)).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 15 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">15</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">15</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Test de colinéarité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Test de colinéarité</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{u}(2, 3)\) et \(\vec{v}(4, 7)\). Calculez \(\det(\vec{u}, \vec{v})\) et concluez.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\det = 14 - 12 = 2 \neq 0\). Non colinéaires.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 16 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">16</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">16</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Propriété du déterminant</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Propriété du déterminant</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Le déterminant de deux vecteurs est <strong>antisymétrique</strong>. Que vaut \(\det(\vec{v}, \vec{u})\)
                 si \(\det(\vec{u}, \vec{v}) = 5\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\det(\vec{v}, \vec{u}) = -5\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 17 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">17</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">17</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Alignement de points</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Alignement de points</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un repère, on donne \(A(1, 1)\), \(B(4, 5)\), \(C(10, 13)\).</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono">
                 <li>Calculez \(\overrightarrow{AB}\) et \(\overrightarrow{AC}\).</li>
                 <li>Montrez que \(A, B, C\) sont alignés.</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\overrightarrow{AB} = (3,4)\), \(\overrightarrow{AC} = (9,12)\).
                     \(\overrightarrow{AC} = 3\overrightarrow{AB}\), donc alignés.</p>
             </div>
@@ -516,72 +589,86 @@
     </div>
 
     <!-- Exercice 18 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">18</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">18</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Théorème de Thalès vectoriel</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Théorème de Thalès vectoriel
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soient \(M\) et \(N\) deux points de \((AB)\) tels que \(\vec{AM} = 2\vec{AB}\) et \(\vec{AN} =
                 -\frac{1}{2}\vec{AB}\). Que peut-on dire de \(M\) et \(N\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Ils sont tous les deux sur la droite \((AB)\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 19 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">19</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">19</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Colinéarité et parallélisme</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Colinéarité et parallélisme
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Si \(\overrightarrow{AB}\) et \(\overrightarrow{CD}\) sont colinéaires, que peut-on dire des droites
                 \((AB)\) et \((CD)\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Les droites sont parallèles (ou confondues).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 20 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">20</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">20</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Milieu et colinéarité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Milieu et colinéarité</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(I\) le milieu de \([AB]\). Exprimer \(\vec{AI}\) en fonction de \(\vec{AB}\).</p>
             <p>Les vecteurs \(\vec{AI}\) et \(\vec{AB}\) sont-ils colinéaires ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\vec{AI} = \frac{1}{2}\vec{AB}\). Ils sont colinéaires (coefficient
                     \(\frac{1}{2}\)).</p>
             </div>
@@ -591,30 +678,35 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 3 : BASES ET REPÈRES (Exercices 21 à 30) -->
     <!-- ================================================================================== -->
-    <h2
-        class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3 border-l-4 border-[#1E293B] dark:border-white pl-4">
-        Partie 3 : Bases et Repères (21 à 30)
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Bases et Repères (21 à 30)
     </h2>
 
     <!-- Exercice 21 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">21</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">21</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Définition d'une base</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Définition d'une base</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Une base du plan est un couple de vecteurs \((\vec{i}, \vec{j})\) <strong>non colinéaires</strong>.</p>
             <p>Pourquoi doivent-ils être non colinéaires ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Pour pouvoir exprimer de manière unique tout vecteur du plan sous la forme
                     \(x\vec{i} + y\vec{j}\).</p>
             </div>
@@ -622,39 +714,43 @@
     </div>
 
     <!-- Exercice 22 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">22</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">22</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Coordonnées d'un vecteur</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Coordonnées d'un vecteur</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans une base \((\vec{i}, \vec{j})\), le vecteur \(\vec{u}\) s'écrit \(\vec{u} = 2\vec{i} - 3\vec{j}\).
                 Quelles sont ses coordonnées ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Les coordonnées sont \((2, -3)\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 23 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">23</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">23</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Base orthonormée</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Base orthonormée</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Une base orthonormée \((\vec{i}, \vec{j})\) vérifie deux conditions :</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>\(\vec{i} \perp \vec{j}\) (orthogonaux).</li>
@@ -662,64 +758,77 @@
             </ul>
             <p>Quelle est la norme du vecteur \(\vec{u}(3, 4)\) dans cette base ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(||\vec{u}|| = \sqrt{3^2 + 4^2} = 5\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 24 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">24</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">24</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Coordonnées d'un point</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Coordonnées d'un point</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un repère \((O, \vec{i}, \vec{j})\), les coordonnées du point \(M\) sont celles du vecteur
                 \(\overrightarrow{OM}\).</p>
             <p>Si \(M(2, 5)\), quelle est l'écriture de \(\overrightarrow{OM}\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\overrightarrow{OM} = 2\vec{i} + 5\vec{j}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 25 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">25</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">25</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Opérations sur les coordonnées</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Opérations sur les coordonnées
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{u}(2, -3)\) et \(\vec{v}(-1, 4)\). Calculez les coordonnées de :</p>
-            <ul class="list-disc list-inside pl-4 space-y-1 font-mono">
+            <ul class="list-disc list-inside pl-4 space-y-1 font-mono text-[#1E293B] dark:text-white">
                 <li>\(\vec{u} + \vec{v}\)</li>
                 <li>\(2\vec{u} - 3\vec{v}\)</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponses :</strong> \(\vec{u} + \vec{v} = (1, 1)\) ; \(2\vec{u} - 3\vec{v} = (4+3, -6-12) =
                     (7, -18)\).</p>
             </div>
@@ -727,117 +836,139 @@
     </div>
 
     <!-- Exercice 26 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">26</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">26</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Représentation d'un point</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Représentation d'un point</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans le plan muni du repère \((O, \vec{i}, \vec{j})\), placez les points \(A(1, 2)\), \(B(4, 6)\), \(C(7,
                 2)\).</p>
             <p>Tracez le triangle \(ABC\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Vous pouvez utiliser une grille pour placer les points précisément.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 27 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">27</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">27</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Coordonnées et vecteur directeur</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Coordonnées et vecteur
+                    directeur</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Pour la droite d'équation \(2x - 3y + 5 = 0\), donnez un vecteur directeur \(\vec{u}\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(a=2, b=-3\), donc \(\vec{u}(-b, a) = \vec{u}(3, 2)\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 28 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">28</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">28</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Pente d'une droite</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Pente d'une droite</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Si \(\vec{u}(3, 2)\) est un vecteur directeur d'une droite, quelle est sa pente \(m\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(m = \frac{y}{x} = \frac{2}{3}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 29 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">29</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">29</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Norme dans une base orthonormée</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Norme dans une base orthonormée
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Calculez la norme du vecteur \(\vec{v}(-2, 5)\) dans une base orthonormée.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(||\vec{v}|| = \sqrt{(-2)^2 + 5^2} = \sqrt{29}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 30 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">30</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">30</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Vecteur unitaire</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Vecteur unitaire</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(\vec{v}(3, 4)\). Donnez le vecteur unitaire associé.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Norme de \(\vec{v}\) est 5. Vecteur unitaire : \((\frac{3}{5},
                     \frac{4}{5})\).</p>
             </div>
@@ -847,248 +978,292 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 4 : APPLICATIONS GÉOMÉTRIQUES (Exercices 31 à 43) -->
     <!-- ================================================================================== -->
-    <h2
-        class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3 border-l-4 border-[#1E293B] dark:border-white pl-4">
-        Partie 4 : Applications Géométriques (31 à 43)
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Applications Géométriques (31 à 43)
     </h2>
 
     <!-- Exercice 31 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">31</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">31</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Centre de gravité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Centre de gravité</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(ABC\) un triangle de centre de gravité \(G\).</p>
             <p>Démontrez que \(\vec{GA} + \vec{GB} + \vec{GC} = \vec{0}\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Utilisez le fait que \(G\) est situé aux \(\frac{2}{3}\) des médianes.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 32 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">32</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">32</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Coordonnées du centre de gravité</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Coordonnées du centre de
+                    gravité</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(A(1, 2)\), \(B(4, 6)\), \(C(7, 2)\). Calculez les coordonnées de \(G\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(G(4, \frac{10}{3})\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 33 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">33</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">33</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Milieu et alignement</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Milieu et alignement</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(ABC\) un triangle, \(I\) le milieu de \([AB]\), \(J\) le milieu de \([AC]\).</p>
             <p>Montrez que \((IJ)\) est parallèle à \((BC)\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Montrez que \(\vec{IJ} = \frac{1}{2}\vec{BC}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 34 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">34</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">34</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Théorème des milieux (1)</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Théorème des milieux (1)</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un triangle \(ABC\), \(M\) est le milieu de \([AB]\), \(N\) est le milieu de \([AC]\).</p>
             <p>Montrez que \(\vec{MN} = \frac{1}{2}\vec{BC}\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Utilisez Chasles : \(\vec{MN} = \vec{MA} + \vec{AC} + \vec{CN}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 35 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">35</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">35</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Parallélogramme</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Parallélogramme</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(ABCD\) un parallélogramme.</p>
             <p>Montrez que \(\vec{AB} = \vec{DC}\) et \(\vec{AD} = \vec{BC}\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> C'est la définition d'un parallélogramme.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 36 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">36</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">36</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Parallélogramme et diagonales</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Parallélogramme et diagonales
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un parallélogramme \(ABCD\), les diagonales se coupent en \(O\).</p>
             <p>Montrez que \(O\) est le milieu de \([AC]\) et de \([BD]\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Utilisez \(\vec{AO} = \vec{OC}\) et \(\vec{BO} = \vec{OD}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 37 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">37</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">37</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Combinaison linéaire</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Combinaison linéaire</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soient \(\vec{u}\) et \(\vec{v}\) deux vecteurs. Simplifiez :</p>
             <ul class="list-disc list-inside pl-4 space-y-1 font-mono text-[#1E293B] dark:text-white">
                 <li>\(3\vec{u} - 2\vec{v} + \vec{u} + 5\vec{v}\)</li>
                 <li>\(2(\vec{u} + 3\vec{v}) - 4\vec{v}\)</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponses :</strong> \(4\vec{u} + 3\vec{v}\) ; \(2\vec{u} + 2\vec{v}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 38 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">38</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">38</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Coordonnées et parallélisme</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Coordonnées et parallélisme
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un repère, \(A(1,2)\), \(B(3,4)\), \(C(5,6)\). Montrez que les droites \((AB)\) et \((AC)\) sont
                 parallèles.</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Indice :</strong> Montrez que \(\vec{AB}\) et \(\vec{AC}\) sont colinéaires.</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 39 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">39</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">39</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Droites parallèles</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Droites parallèles</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(ABC\) un triangle. Par \(A\), on trace la parallèle à \((BC)\).</p>
             <p>Que peut-on dire du vecteur directeur de cette droite ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> Il est colinéaire à \(\vec{BC}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 40 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">40</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">40</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Équation paramétrique</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Équation paramétrique</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Donnez une équation paramétrique de la droite passant par \(A(1, 3)\) et de vecteur directeur
                 \(\vec{u}(2, 5)\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\begin{cases} x = 1 + 2t \\ y = 3 + 5t \end{cases}, t \in \mathbb{R}\).
                 </p>
             </div>
@@ -1096,46 +1271,55 @@
     </div>
 
     <!-- Exercice 41 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">41</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">41</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Somme vectorielle dans un triangle</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Somme vectorielle dans un
+                    triangle</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Dans un triangle \(ABC\), exprimez \(\vec{AB} + \vec{BC}\).</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\vec{AB} + \vec{BC} = \vec{AC}\).</p>
             </div>
         </details>
     </div>
 
     <!-- Exercice 42 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">42</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">42</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Déterminant et aire</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Déterminant et aire</h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Que représente géométriquement la valeur absolue du déterminant \(|\det(\vec{u}, \vec{v})|\) ?</p>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> L'aire du parallélogramme construit sur les vecteurs \(\vec{u}\) et
                     \(\vec{v}\).</p>
             </div>
@@ -1143,27 +1327,32 @@
     </div>
 
     <!-- Exercice 43 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6 mb-8 shadow-sm">
-        <div class="flex items-start gap-3 mb-4">
+    <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-8">
+        <div class="flex items-start gap-4 mb-5">
             <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0">43</span>
+                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">43</span>
             <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Synthèse : Point et coordonnées</h3>
+                <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse : Point et coordonnées
+                </h3>
             </div>
         </div>
-        <div class="space-y-3 text-base text-slate-700 dark:text-slate-300 ml-11">
+        <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
             <p>Soit \(A(3, -1)\) et \(B(5, 2)\).</p>
             <ul class="list-disc list-inside pl-4 space-y-1">
                 <li>Calculez les coordonnées de \(\vec{AB}\).</li>
                 <li>Calculez la norme de \(\vec{AB}\).</li>
             </ul>
         </div>
-        <details class="mt-4 group border-t border-slate-200 dark:border-slate-700 pt-4">
+        <details class="mt-5 group">
             <summary
-                class="text-sm font-bold cursor-pointer list-none flex items-center gap-3 text-blue-600 dark:text-blue-400 hover:underline">
-                <span class="icon-closed">▶</span><span class="icon-open">▼</span> Voir l'indice de correction</summary>
+                class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir l'indice
+                    de correction</span>
+                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                    Masquer</span>
+            </summary>
             <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg border border-emerald-200 dark:border-emerald-800 text-sm text-slate-600 dark:text-slate-400 space-y-2">
+                class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg border-2 border-emerald-200 dark:border-emerald-800">
                 <p><strong>Réponse :</strong> \(\vec{AB} = (5-3, 2-(-1)) = (2, 3)\). Norme = \(\sqrt{2^2 + 3^2} =
                     \sqrt{13}\).</p>
             </div>
@@ -1174,24 +1363,24 @@
     <!-- MÉMENTO FINAL -->
     <!-- ================================================================================== -->
     <div
-        class="mt-14 p-6 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
-        <h3 class="text-base font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">🧠 À retenir
-            pour ce TD</h3>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-base">
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir pour
+            ce TD</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Colinéarité</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Colinéarité</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\(\vec{u} = k\vec{v}\) ou \(\det=0\)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Norme</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Norme</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\(||\vec{u}|| = \sqrt{x^2 + y^2}\)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Milieu</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Milieu</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\(M(\frac{x_A+x_B}{2}, \frac{y_A+y_B}{2})\)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Somme</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Somme</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">Règle du parallélogramme</p>
             </div>
         </div>

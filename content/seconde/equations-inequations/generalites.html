@@ -1,0 +1,966 @@
+<!-- content/seconde/equations-inequations/generalites.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Généralités sur les Équations et Inéquations
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Définitions, propriétés, méthodes de résolution — Les fondamentaux de la résolution dans \( \mathbb{R} \).
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la différence entre équation et inéquation</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les propriétés fondamentales de résolution</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir résoudre des équations et inéquations simples</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : ÉQUATIONS ET INÉQUATIONS                           -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Équations et Inéquations — Définitions et Concepts
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Introduction — Qu'est-ce qu'une équation ? Une inéquation ?
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La résolution d'équations est l'un des plus anciens problèmes mathématiques. Les Égyptiens et les
+                    Babyloniens
+                    résolvaient déjà des équations linéaires et quadratiques. Le mot "équation" vient du latin
+                    <em>aequatio</em>
+                    qui signifie "action de rendre égal". Les inéquations, quant à elles, ont été étudiées plus tard,
+                    notamment par Descartes et Fermat au XVIIᵉ siècle.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-base md:text-lg">
+                <div
+                    class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-3">📘 Équation</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Une <strong>équation</strong> est une égalité entre deux expressions mathématiques
+                        qui contient une ou plusieurs <strong>inconnues</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center text-lg">\( 2x + 3 = 7 \)</p>
+                        <p class="text-sm text-slate-400 text-center">x est l'inconnue</p>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2">Résoudre une équation, c'est trouver <strong>toutes</strong>
+                        les valeurs de l'inconnue qui vérifient l'égalité.</p>
+                </div>
+                <div
+                    class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-3">📕 Inéquation</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Une <strong>inéquation</strong> est une inégalité entre deux expressions mathématiques
+                        qui contient une ou plusieurs <strong>inconnues</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-amber-200 dark:border-amber-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center text-lg">\( 2x + 3 \leqslant 7 \)
+                        </p>
+                        <p class="text-sm text-slate-400 text-center">x est l'inconnue</p>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2">Résoudre une inéquation, c'est trouver <strong>tous</strong>
+                        les intervalles de valeurs de l'inconnue qui vérifient l'inégalité.</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Remarque fondamentale :</span>
+                <span class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                    La principale différence entre une équation et une inéquation est que la solution d'une équation
+                    est un <strong>ensemble de valeurs ponctuelles</strong> (ou l'ensemble vide), tandis que la solution
+                    d'une inéquation est un <strong>intervalle</strong> ou une <strong>réunion d'intervalles</strong>.
+                </span>
+            </div>
+        </div>
+
+        <!-- 1.2 Vocabulaire essentiel -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Vocabulaire essentiel
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Inconnue</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        L'<strong>inconnue</strong> est la lettre (souvent \( x, y, t, \dots \)) qui représente
+                        la valeur ou les valeurs que l'on cherche.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 3x + 1 = 10 \) → inconnue : \( x \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Solution</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Une <strong>solution</strong> est une valeur de l'inconnue qui rend l'équation (ou l'inéquation)
+                        vraie.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 3x + 1 = 10 \) → solution : \( x = 3 \)
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Ensemble solution</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        L'<strong>ensemble solution</strong> (noté \( \mathcal{S} \)) est l'ensemble de toutes les
+                        solutions.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 = 4 \) → \( \mathcal{S} = \{-2, 2\}
+                            \)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Attention :</span>
+                Une équation peut avoir <strong>aucune solution</strong> (\( \mathcal{S} = \varnothing \)),
+                une <strong>solution unique</strong>, ou une <strong>infinité de solutions</strong>.
+                Une inéquation a généralement une infinité de solutions.
+            </div>
+        </div>
+
+        <!-- 1.3 Théorèmes fondamentaux -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Théorèmes fondamentaux de résolution
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 1 —
+                        Addition/Soustraction</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        On peut <strong>ajouter</strong> ou <strong>soustraire</strong> un même nombre aux deux membres
+                        d'une équation ou d'une inéquation <strong>sans changer</strong> l'ensemble solution.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x + 3 = 7 \iff x = 4 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( x - 2 \leqslant 5 \iff x \leqslant 7
+                            \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 2 —
+                        Multiplication/Division</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        On peut <strong>multiplier</strong> ou <strong>diviser</strong> les deux membres par un même
+                        nombre <strong>non nul</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x = 6 \iff x = 3 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">⚠️ Si on multiplie par un nombre
+                            <strong>négatif</strong>, le sens de l'inégalité <strong>change</strong> !</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 3 — Élévation au
+                        carré</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Si les deux membres sont <strong>positifs</strong>, on peut élever au carré.
+                        L'équivalence n'est valable que si les deux membres ont le même signe.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( \sqrt{x} = 3 \iff x = 9 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">⚠️ \( x^2 = 9 \iff x = 3 \) ou \( x = -3 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 4 — Équivalence des
+                        opérations</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Deux équations (ou inéquations) sont <strong>équivalentes</strong> si elles ont le même ensemble
+                        solution.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x + 4 = 10 \iff 2x = 6 \iff x = 3 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Chaque transformation conserve l'ensemble solution.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mt-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Règle d'or</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Toute transformation d'une équation ou inéquation doit être <strong>réversible</strong>
+                    pour conserver l'équivalence. Si la transformation n'est pas réversible, on peut
+                    <strong>perdre</strong> ou <strong>ajouter</strong> des solutions.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : RÉSOLUTION D'ÉQUATIONS                             -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Résolution d'Équations
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Définition et principes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Définition et principes de résolution
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    <strong>Résoudre</strong> une équation, c'est déterminer <strong>toutes</strong> les valeurs
+                    de l'inconnue (ou des inconnues) qui vérifient l'égalité.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \text{Équation} \rightarrow \text{Ensemble solution} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    L'ensemble solution est souvent noté \( \mathcal{S} \).
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Propriétés fondamentales</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = b \iff a + c = b + c \) (pour tout \( c \in
+                            \mathbb{R} \))</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = b \iff a \times c = b \times c \) (pour \(
+                            c \neq 0 \))</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 3</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a = b \iff \dfrac{a}{c} = \dfrac{b}{c} \) (pour
+                            \( c \neq 0 \))</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 4</p>
+                        <p class="text-slate-600 dark:text-slate-400">Si \( a = b \) et \( b = c \), alors \( a = c \)
+                            (transitivité)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Raisonnement et méthode -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Raisonnement et méthode générale
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Méthode générale de résolution
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 — Déterminer le domaine de
+                            définition</p>
+                        <p class="mt-1">Identifier les valeurs pour lesquelles l'équation est définie (dénominateurs non
+                            nuls, radicandes positifs, etc.).</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( \dfrac{1}{x-2} = 3 \) → \( x \neq 2 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 — Isoler l'inconnue</p>
+                        <p class="mt-1">Utiliser les propriétés des égalités pour regrouper les termes contenant
+                            l'inconnue d'un côté.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( 3x + 5 = 2x - 1 \) → \( 3x - 2x = -1 - 5 \)
+                            → \( x = -6 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 — Résoudre l'équation simplifiée</p>
+                        <p class="mt-1">Résoudre l'équation obtenue après simplification.</p>
+                        <p class="text-sm text-slate-400 mt-1">On obtient une ou plusieurs valeurs candidates.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4 — Vérifier les solutions</p>
+                        <p class="mt-1">Vérifier que les valeurs trouvées appartiennent bien au domaine de définition.
+                        </p>
+                        <p class="text-sm text-slate-400 mt-1">Si une valeur n'est pas dans le domaine, on la rejette
+                            (solution étrangère).</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">L'ensemble solution \( \mathcal{S} \) contient
+                            toutes les valeurs validées.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Cas pratiques -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Cas pratiques de résolution d'équations
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 1 : Équation du premier
+                        degré</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( ax + b = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( a \neq 0 \) → solution unique : \( x =
+                        -\dfrac{b}{a} \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( 2x - 5 = 0 \) → \( x = \frac{5}{2} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 2 : Équation du second
+                        degré</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( ax^2 + bx + c = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( \Delta = b^2 - 4ac \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( x^2 - 5x + 6 = 0 \) → \( x = 2 \) ou \( x = 3 \)
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 3 : Équation produit
+                        nul</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( A(x) \times B(x) = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( A(x) = 0 \) ou \( B(x) = 0 \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( (x-1)(x+3) = 0 \) → \( x = 1 \) ou \( x = -3 \)
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 4 : Équation avec
+                        valeur absolue</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |X| = a \) (avec \( a \geqslant 0 \))</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( X = a \) ou \( X = -a \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( |x-2| = 3 \) → \( x = 5 \) ou \( x = -1 \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Pièges fréquents :</span>
+                <ul class="list-disc pl-5 mt-2 space-y-1">
+                    <li>Ne pas diviser par une expression qui peut être nulle</li>
+                    <li>Ne pas élever au carré sans vérifier les signes</li>
+                    <li>Ne pas oublier les solutions étrangères (domaine de définition)</li>
+                    <li>Vérifier que l'équation est bien définie pour les solutions trouvées</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 2.4 Remarques importantes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.4 Remarques importantes sur les équations
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 1 — Solutions
+                        étrangères</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Lorsqu'on élève au carré ou qu'on multiplie par une expression contenant l'inconnue,
+                        on peut introduire des <strong>solutions étrangères</strong>.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Toujours vérifier les solutions dans l'équation d'origine !
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 2 — Équivalences</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Deux équations sont équivalentes si elles ont le même ensemble solution.
+                        On note \( E_1 \iff E_2 \).
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( 2x + 4 = 10 \iff x = 3 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 3 — Équations
+                        paramétriques</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Certaines équations contiennent des paramètres. La solution dépend alors de la valeur du
+                        paramètre.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( mx + 2 = 0 \) → si \( m \neq 0 \), \( x =
+                        -\frac{2}{m} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 4 — Systèmes
+                        d'équations</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Un système d'équations est un ensemble d'équations à plusieurs inconnues.
+                        La solution est un <strong>couple</strong> (ou un \( n \)-uplet) qui vérifie toutes les
+                        équations.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( \begin{cases} x + y = 5 \\ x - y = 1 \end{cases}
+                        \) → \( (3, 2) \)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : RÉSOLUTION D'INÉQUATIONS                          -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Résolution d'Inéquations
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 3.1 Définition et principes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Définition et principes de résolution
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    <strong>Résoudre</strong> une inéquation, c'est déterminer <strong>tous</strong> les intervalles
+                    de valeurs de l'inconnue qui vérifient l'inégalité.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \text{Inéquation} \rightarrow \text{Intervalle(s) solution} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    L'ensemble solution est souvent un intervalle ou une réunion d'intervalles.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📐 Propriétés fondamentales</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( a \leqslant b \iff a + c \leqslant b + c \)
+                            (pour tout \( c \))</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">Si \( c > 0 \) : \( a \leqslant b \iff ac
+                            \leqslant bc \)</p>
+                        <p class="text-rose-600 dark:text-rose-400 text-sm mt-1">⚠️ Si \( c < 0 \) : \( a \leqslant b
+                                \iff ac \geqslant bc \) (le sens change !)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 3</p>
+                        <p class="text-slate-600 dark:text-slate-400">Si \( c > 0 \) : \( a \leqslant b \iff
+                            \dfrac{a}{c} \leqslant \dfrac{b}{c} \)</p>
+                        <p class="text-rose-600 dark:text-rose-400 text-sm mt-1">⚠️ Si \( c < 0 \) : \( a \leqslant b
+                                \iff \dfrac{a}{c} \geqslant \dfrac{b}{c} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Propriété 4</p>
+                        <p class="text-slate-600 dark:text-slate-400">Si \( a \leqslant b \) et \( b \leqslant c \),
+                            alors \( a \leqslant c \) (transitivité)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">🚨 Règle cruciale :</span>
+                Lorsqu'on multiplie ou divise une inéquation par un nombre <strong>négatif</strong>,
+                on <strong>change le sens</strong> de l'inégalité.
+                <br>
+                <span class="font-mono text-[#1E293B] dark:text-white">\( 2 < 5 \) mais \( -2 \times 2> -2 \times 5
+                        \)</span>
+            </div>
+        </div>
+
+        <!-- 3.2 Raisonnement et méthode -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Raisonnement et méthode générale
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Méthode générale de résolution
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 — Déterminer le domaine de
+                            définition</p>
+                        <p class="mt-1">Comme pour les équations, identifier les valeurs interdites.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( \dfrac{1}{x-2} \leqslant 3 \) → \( x \neq 2
+                            \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 — Ramener tout à gauche</p>
+                        <p class="mt-1">Pour résoudre \( f(x) \leqslant 0 \) ou \( f(x) \geqslant 0 \), on met tous les
+                            termes du même côté.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( 2x + 3 \leqslant 7 \) → \( 2x - 4 \leqslant
+                            0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 — Factoriser (si possible)</p>
+                        <p class="mt-1">Factoriser l'expression pour pouvoir étudier son signe.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exemple : \( x^2 - 5x + 6 \leqslant 0 \) → \( (x-2)(x-3)
+                            \leqslant 0 \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4 — Étudier le signe</p>
+                        <p class="mt-1">Utiliser un <strong>tableau de signes</strong> pour déterminer les intervalles
+                            où l'expression a le signe désiré.</p>
+                        <p class="text-sm text-slate-400 mt-1">On lit directement les solutions dans le tableau.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">L'ensemble solution est la réunion des intervalles
+                            où l'inégalité est vraie.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.3 Cas pratiques -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Cas pratiques de résolution d'inéquations
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 1 : Inéquation du
+                        premier degré</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( ax + b \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Si \( a > 0 \) : \( x \leqslant -\dfrac{b}{a} \)
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400">Si \( a < 0 \) : \( x \geqslant -\dfrac{b}{a} \)</p>
+                            <p class="text-sm text-slate-400 mt-1">Exemple : \( 2x - 4 \leqslant 0 \) → \( x \leqslant 2
+                                \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 2 : Inéquation produit
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (x-a)(x-b) \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Tableau de signes → \( x \in [a, b] \) (si \( a <
+                            b \))</p>
+                            <p class="text-sm text-slate-400 mt-1">Exemple : \( (x-1)(x-3) \leqslant 0 \) → \( x \in [1,
+                                3] \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 3 : Inéquation quotient
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x-a}{x-b} \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Tableau de signes avec valeurs interdites</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( \dfrac{x-1}{x-3} \leqslant 0 \) → \( x \in [1,
+                        3[ \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 4 : Inéquation avec
+                        valeur absolue</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |X| \leqslant a \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( -a \leqslant X \leqslant a \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Exemple : \( |x-2| \leqslant 3 \) → \( x \in [-1, 5] \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mt-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Astuce : Tableau de signes</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Le tableau de signes est un outil <strong>indispensable</strong> pour résoudre les inéquations
+                    produits et quotients. Il permet de visualiser clairement les intervalles où l'expression est
+                    positive, négative ou nulle.
+                </p>
+                <div
+                    class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-amber-200 dark:border-amber-700">
+                    <p class="text-sm text-slate-600 dark:text-slate-400">Exemple de tableau :</p>
+                    <div class="flex justify-center font-mono text-[#1E293B] dark:text-white">
+                        <div class="grid grid-cols-4 gap-2 text-center">
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">\( x \)</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">\( -\infty \)</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">\( a \)</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">\( +\infty \)</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">\( (x-a) \)</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2 text-rose-600">-</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2">0</div>
+                            <div class="border border-slate-300 dark:border-slate-600 p-2 text-emerald-600">+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.4 Remarques importantes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.4 Remarques importantes sur les inéquations
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 1 — Changement de
+                        sens</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Le sens de l'inégalité <strong>change</strong> lorsqu'on multiplie ou divise par un nombre
+                        <strong>négatif</strong>.
+                    </p>
+                    <div
+                        class="mt-2 p-2 bg-white dark:bg-slate-900 rounded-lg border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm">\( -2x \leqslant 4 \) → \( x
+                            \geqslant -2 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 2 — Inéquations
+                        strictes</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Les inégalités strictes \( < \) et \(> \) donnent des intervalles <strong>ouverts</strong>.
+                            Les inégalités larges \( \leqslant \) et \( \geqslant \) donnent des intervalles
+                            <strong>fermés</strong>.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( x < 3 \) → \( ]-\infty; 3[ \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 3 — Équivalences</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Deux inéquations sont équivalentes si elles ont le même ensemble solution.
+                        On note \( I_1 \iff I_2 \).
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( 2x + 4 \leqslant 10 \iff x \leqslant 3 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📌 Remarque 4 — Systèmes
+                        d'inéquations</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Un système d'inéquations est un ensemble d'inéquations à résoudre simultanément.
+                        La solution est l'<strong>intersection</strong> des solutions de chaque inéquation.
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">Exemple : \( \begin{cases} x \geqslant 2 \\ x \leqslant 5
+                        \end{cases} \) → \( x \in [2, 5] \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mt-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Astuce pratique</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Pour les inéquations, il est souvent plus simple de <strong>tout ramener à gauche</strong>
+                    puis d'étudier le signe de l'expression factorisée.
+                    <br>
+                    <span class="font-mono text-[#1E293B] dark:text-white">\( f(x) \leqslant 0 \) ou \( f(x) \geqslant 0
+                        \)</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Résolution d'équations -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Résolution d'équations</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les équations suivantes
+                        dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( 3x + 7 = 2x - 5 \)</p>
+                    <p>b) \( 2(x - 3) = 5x + 1 \)</p>
+                    <p>c) \( (x - 2)(x + 3) = 0 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( x^2 - 5x + 6 = 0 \)</p>
+                    <p>e) \( |x - 3| = 4 \)</p>
+                    <p>f) \( \sqrt{2x + 1} = 3 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 3x + 7 = 2x - 5 \) → \( 3x
+                        - 2x = -5 - 7 \) → \( x = -12 \). <strong>\( \mathcal{S} = \{-12\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( 2x - 6 = 5x + 1 \) → \( -3x
+                        = 7 \) → \( x = -\dfrac{7}{3} \). <strong>\( \mathcal{S} = \left\{-\dfrac{7}{3}\right\}
+                            \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( (x-2)(x+3) = 0 \) → \( x =
+                        2 \) ou \( x = -3 \). <strong>\( \mathcal{S} = \{-3, 2\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( x^2 - 5x + 6 = 0 \) → \(
+                        \Delta = 25 - 24 = 1 \) → \( x = \dfrac{5 \pm 1}{2} \) → \( x = 2 \) ou \( x = 3 \). <strong>\(
+                            \mathcal{S} = \{2, 3\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( |x-3| = 4 \) → \( x-3 = 4
+                        \) ou \( x-3 = -4 \) → \( x = 7 \) ou \( x = -1 \). <strong>\( \mathcal{S} = \{-1, 7\}
+                            \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( \sqrt{2x+1} = 3 \) → \(
+                        2x+1 = 9 \) → \( 2x = 8 \) → \( x = 4 \). <strong>\( \mathcal{S} = \{4\} \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Résolution d'inéquations -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Résolution d'inéquations
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les inéquations
+                        suivantes dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( 3x - 7 \leqslant 2x + 3 \)</p>
+                    <p>b) \( -2x + 5 > 3x - 10 \)</p>
+                    <p>c) \( (x-1)(x-4) \leqslant 0 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( \dfrac{x-2}{x+1} \geqslant 0 \)</p>
+                    <p>e) \( |x-2| < 5 \)</p>
+                            <p>f) \( |x+3| \geqslant 2 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 3x - 7 \leqslant 2x + 3 \)
+                        → \( x \leqslant 10 \). <strong>\( \mathcal{S} = ]-\infty; 10] \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( -2x + 5 > 3x - 10 \) → \(
+                        -5x > -15 \) → \( x < 3 \). <strong>\( \mathcal{S} = ]-\infty; 3[ \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( (x-1)(x-4) \leqslant 0 \) →
+                        Tableau de signes → \( x \in [1, 4] \). <strong>\( \mathcal{S} = [1, 4] \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \dfrac{x-2}{x+1} \geqslant
+                        0 \) → Tableau de signes (avec \( x \neq -1 \)) → \( x \in ]-\infty; -1[ \cup [2; +\infty[ \).
+                        <strong>\( \mathcal{S} = ]-\infty; -1[ \cup [2; +\infty[ \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( |x-2| < 5 \) → \( -5 < x-2
+                            < 5 \) → \( -3 < x < 7 \). <strong>\( \mathcal{S} = ]-3; 7[ \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( |x+3| \geqslant 2 \) → \(
+                        x+3 \leqslant -2 \) ou \( x+3 \geqslant 2 \) → \( x \leqslant -5 \) ou \( x \geqslant -1 \).
+                        <strong>\( \mathcal{S} = ]-\infty; -5] \cup [-1; +\infty[ \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Systèmes et applications -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Systèmes et applications
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les systèmes et
+                        problèmes suivants.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Exercice 1 :</strong> Résoudre le système d'inéquations :</p>
+                <p class="font-mono text-[#1E293B] dark:text-white">\( \begin{cases} 2x - 1 \leqslant 5 \\ -x + 3 < 7
+                        \end{cases} \)</p>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12 mt-4">
+                <p><strong>Exercice 2 :</strong> Résoudre le système d'équations :</p>
+                <p class="font-mono text-[#1E293B] dark:text-white">\( \begin{cases} x + y = 7 \\ x - y = 3 \end{cases}
+                    \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-4 border-2 border-emerald-200 dark:border-emerald-800">
+                    <div>
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2x - 1 \leqslant 5 \) → \( 2x \leqslant 6 \) →
+                            \( x \leqslant 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( -x + 3 < 7 \) → \( -x < 4 \) → \( x> -4 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Intersection : \( -4 < x \leqslant 3 \). <strong>
+                                \( \mathcal{S} = ]-4; 3] \)</strong></p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \begin{cases} x + y = 7 \\ x - y = 3
+                            \end{cases} \) → En additionnant : \( 2x = 10 \) → \( x = 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 5 + y = 7 \) → \( y = 2 \). <strong>\(
+                                \mathcal{S} = \{(5, 2)\} \)</strong></p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Équation</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \text{Égalité} = \)<br>Solutions ponctuelles</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Inéquation</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \text{Inégalité} \leqslant, \geqslant \)<br>Intervalles
+                </p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Règle d'or</p>
+                <p class="text-slate-500 dark:text-slate-400">Multiplication par \( c < 0 \)<br>inverse le sens</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Outils</p>
+                <p class="text-slate-500 dark:text-slate-400">Tableau de signes<br>Factorisation</p>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -20,7 +20,7 @@ const stixTwo = STIX_Two_Text({
 });
 
 export const metadata: Metadata = {
-  title: "ZP Maths | Plateforme d'apprentissage",
+  title: "OL Maths | Plateforme d'apprentissage",
   description: "Cours, Exercices, Travaux Dirigés et Devoirs pour les mathématiques (Seconde, Première, Terminale).",
   icons: { icon: "/favicon.ico" },
 };

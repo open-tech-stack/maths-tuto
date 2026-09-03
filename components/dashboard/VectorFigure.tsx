@@ -27,7 +27,6 @@ interface VectorFigureProps {
 // Palette pour différencier visuellement plusieurs vecteurs
 const DEFAULT_COLORS = ["#F59E0B", "#3B82F6", "#10B981", "#EF4444", "#8B5CF6"];
 
-// Convertit \vec{u} -> u⃗ (lettre + flèche combinante) pour un affichage lisible
 // sans dépendre de KaTeX à l'intérieur du SVG.
 function formatLabel(label: string): string {
   return label.replace(/\\vec\{([^}]*)\}/g, (_, inner: string) =>

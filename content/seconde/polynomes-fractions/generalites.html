@@ -1,0 +1,944 @@
+<!-- content/seconde/polynomes-fractions/generalites.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Généralités sur les Polynômes
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Définitions, opérations, factorisation et racines — Les fondamentaux de l'algèbre polynomiale.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de polynôme et ses composantes (degré, coefficients, termes)</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les opérations sur les polynômes : addition, soustraction, multiplication,
+                    division</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir factoriser un polynôme et déterminer ses racines</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : NOTION DE POLYNÔME                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Notion de Polynôme
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Introduction — Qu'est-ce qu'un polynôme ?
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Le mot <strong>polynôme</strong> vient du grec <em>polys</em> (plusieurs) et <em>nomos</em>
+                    (partie).
+                    Les polynômes sont étudiés depuis l'Antiquité. Les mathématiciens arabes, notamment Al-Khwarizmi
+                    (IXᵉ siècle),
+                    ont posé les bases de l'algèbre polynomiale. Le terme "polynôme" a été introduit par François Viète
+                    au XVIᵉ siècle.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition d'un polynôme
+                </p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un <strong>polynôme</strong> à une variable \( x \) est une expression de la forme :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0 \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center">
+                    où \( n \) est un <strong>entier naturel</strong> et les coefficients \( a_n, a_{n-1}, \dots, a_0 \)
+                    sont des
+                    <strong>nombres réels</strong> (ou complexes), avec \( a_n \neq 0 \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemples de polynômes
+                    </p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li>\( P(x) = 3x^2 - 5x + 2 \) (degré 2)</li>
+                        <li>\( Q(x) = x^4 - 3x^2 + 1 \) (degré 4)</li>
+                        <li>\( R(x) = 7x - 4 \) (degré 1)</li>
+                        <li>\( S(x) = 5 \) (degré 0, polynôme constant)</li>
+                    </ul>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="text-rose-700 dark:text-rose-300 font-semibold text-xl mb-2">✗ Expressions non
+                        polynomiales</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li>\( \sqrt{x} \) (exposant non entier)</li>
+                        <li>\( \frac{1}{x} \) (exposant négatif)</li>
+                        <li>\( |x| \) (valeur absolue)</li>
+                        <li>\( \sin(x) \) (fonction trigonométrique)</li>
+                        <li>\( 2^x \) (exposant variable)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300 mt-5">
+                <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Remarque importante :</span>
+                Un polynôme est une <strong>combinaison linéaire finie</strong> de puissances entières de \( x \).
+                Les coefficients peuvent être des nombres réels, rationnels ou complexes.
+            </div>
+        </div>
+
+        <!-- 1.2 Vocabulaire et définitions -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Vocabulaire et définitions fondamentales
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Degré d'un polynôme</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Le <strong>degré</strong> d'un polynôme \( P \), noté \( \deg(P) \), est le <strong>plus grand
+                            exposant</strong>
+                        de \( x \) dont le coefficient est non nul.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( \deg(3x^2 - 5x + 2) = 2 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( \deg(7x - 4) = 1 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( \deg(5) = 0 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Coefficient et terme</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Chaque \( a_k x^k \) est un <strong>terme</strong> du polynôme. Le nombre \( a_k \) est le
+                        <strong>coefficient</strong> du terme en \( x^k \).
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="text-slate-600 dark:text-slate-400">Dans \( P(x) = 3x^2 - 5x + 2 \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( a_2 = 3 \), \( a_1 = -5 \), \( a_0 = 2 \)
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Coefficient dominant</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Le coefficient \( a_n \) (celui du terme de plus haut degré) est appelé le
+                        <strong>coefficient dominant</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="text-slate-600 dark:text-slate-400">Dans \( P(x) = 3x^2 - 5x + 2 \), le coefficient
+                            dominant est \( 3 \).</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Polynôme constant</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Un polynôme de degré 0 est un <strong>polynôme constant</strong> : \( P(x) = a_0 \).
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = 5 \), \( Q(x) = -3 \), \( R(x) =
+                            \frac{2}{3} \)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège :</span>
+                Le polynôme nul \( P(x) = 0 \) est un cas particulier. On ne lui attribue pas de degré (ou parfois \(
+                \deg(0) = -\infty \)).
+            </div>
+        </div>
+
+        <!-- 1.3 Formes d'écriture -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Formes d'écriture d'un polynôme
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-base md:text-lg">
+                <!-- Forme développée -->
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-3">📘 Forme développée</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        C'est l'écriture \( P(x) = a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0 \), où tous les
+                        termes sont développés.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^3 - 4x^2 + 2x - 7 \)</p>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2">Chaque terme est séparé par un signe \( + \) ou \( - \).</p>
+                </div>
+
+                <!-- Forme factorisée -->
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-3">📗 Forme factorisée</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Le polynôme est écrit comme un <strong>produit de facteurs</strong> de degré 1 ou plus.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-emerald-200 dark:border-emerald-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = (x - 2)(x + 3)(x^2 + 1) \)</p>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-2">Utile pour trouver les racines du polynôme.</p>
+                </div>
+            </div>
+
+            <!-- Forme ordonnée -->
+            <div
+                class="mt-5 p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-3">📕 Forme ordonnée</p>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-base md:text-lg">
+                    Un polynôme est <strong>ordonné</strong> lorsque ses termes sont rangés par ordre de degré.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-1">✅ Puissances décroissantes</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = 4x^3 - 2x^2 + 5x - 1 \)</p>
+                        <p class="text-xs text-slate-400 mt-1">Du plus haut degré au plus bas.</p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white text-sm mb-1">✅ Puissances croissantes</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = -1 + 5x - 2x^2 + 4x^3 \)</p>
+                        <p class="text-xs text-slate-400 mt-1">Du plus bas degré au plus haut.</p>
+                    </div>
+                </div>
+                <div
+                    class="p-3 bg-red-50 dark:bg-red-950/20 rounded-xl border border-red-200 dark:border-red-800 text-sm text-slate-600 dark:text-slate-400 mt-3">
+                    <span class="font-bold text-red-600 dark:text-red-400">⚠️ Attention :</span>
+                    Pour qu'un polynôme soit correctement ordonné, il ne doit pas manquer de termes intermédiaires.
+                    On écrit alors \( 0x^k \) pour les termes manquants, mais on peut les omettre dans l'écriture.
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-green-50 dark:bg-green-950/20 rounded-2xl border-2 border-green-200 dark:border-green-800 mt-5">
+                <p class="font-bold text-green-700 dark:text-green-300 text-xl mb-2">💡 Astuce pratique</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Pour réduire un polynôme, on <strong>regroupe les termes de même degré</strong>.
+                    On dit qu'un polynôme est <strong>réduit</strong> lorsqu'il ne contient plus de termes semblables.
+                </p>
+            </div>
+        </div>
+
+        <!-- 1.4 Opérations sur les polynômes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.4 Opérations sur les polynômes
+            </h3>
+
+            <!-- Addition et soustraction -->
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">➕ Addition et Soustraction de
+                    polynômes</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+                    Pour additionner ou soustraire deux polynômes, on <strong>additionne ou soustrait les coefficients
+                        des termes de même degré</strong>.
+                </p>
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-3">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = 3x^2 - 2x + 5 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( Q(x) = x^2 + 4x - 3 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg mt-2">\( P(x) + Q(x) = (3x^2 + x^2) +
+                        (-2x + 4x) + (5 - 3) \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = 4x^2 + 2x + 2 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg mt-2">\( P(x) - Q(x) = (3x^2 - x^2) +
+                        (-2x - 4x) + (5 - (-3)) \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = 2x^2 - 6x + 8 \)</p>
+                </div>
+            </div>
+
+            <!-- Multiplication -->
+            <div
+                class="p-6 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800 mb-5">
+                <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-4">✖️ Multiplication de polynômes
+                </p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+                    Pour multiplier deux polynômes, on <strong>multiplie chaque terme du premier par chaque terme du
+                        second</strong>,
+                    puis on réduit les termes semblables.
+                </p>
+                <div
+                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-purple-200 dark:border-purple-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-3">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = 2x + 3 \) et \( Q(x) = x - 1
+                        \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg mt-2">\( P(x) \times Q(x) = (2x + 3)(x -
+                        1) \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = 2x \times x + 2x \times (-1) + 3
+                        \times x + 3 \times (-1) \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = 2x^2 - 2x + 3x - 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = 2x^2 + x - 3 \)</p>
+                </div>
+                <div
+                    class="mt-4 p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-sm">📐 Théorème : degré du produit</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-400">
+                        Si \( P \) et \( Q \) sont deux polynômes non nuls, alors :
+                        <span class="font-mono font-bold text-[#1E293B] dark:text-white">\( \deg(P \times Q) = \deg(P) +
+                            \deg(Q) \)</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Division -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-4">➗ Division de polynômes</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4 leading-relaxed">
+                    La division d'un polynôme par un autre se fait comme la division des nombres entiers.
+                    On cherche le <strong>quotient</strong> et le <strong>reste</strong>.
+                </p>
+                <div
+                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-3">📝 Exemple : Division de \( P(x) = x^2 - 4x
+                        + 3 \) par \( Q(x) = x - 1 \)</p>
+                    <div class="font-mono text-[#1E293B] dark:text-white text-lg">
+                        <p>\( x^2 - 4x + 3 = (x - 1)(x - 3) \)</p>
+                        <p class="mt-2">Donc \( x^2 - 4x + 3 = (x - 1)(x - 3) + 0 \)</p>
+                        <p class="mt-2 font-bold text-emerald-700 dark:text-emerald-300">Quotient : \( x - 3 \), Reste :
+                            \( 0 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="mt-4 p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-sm">📐 Théorème de la division
+                        euclidienne</p>
+                    <p class="text-base md:text-lg text-slate-600 dark:text-slate-400">
+                        Pour tout polynômes \( P \) et \( Q \) (\( Q \neq 0 \)), il existe un unique couple \((
+                        \text{quotient}, \text{reste} )\)
+                        tel que \( P = Q \times \text{quotient} + \text{reste} \) avec \( \deg(\text{reste}) < \deg(Q)
+                            \). </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.5 Racines d'un polynôme -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.5 Racines d'un polynôme
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition d'une racine</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un nombre \( \alpha \) est une <strong>racine</strong> (ou zéro) du polynôme \( P \) si <strong>\(
+                        P(\alpha) = 0 \)</strong>.
+                </p>
+                <p class="text-sm text-slate-400 text-center mt-2">C'est la valeur de \( x \) qui annule le polynôme.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple 1</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( P(x) = x^2 - 4x + 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">\( P(1) = 1 - 4 + 3 = 0 \) donc \( 1 \) est une
+                        racine.</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( P(3) = 9 - 12 + 3 = 0 \) donc \( 3 \) est une
+                        racine.</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemple 2</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( Q(x) = 2x + 6 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">\( 2x + 6 = 0 \iff x = -3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">La racine est \( -3 \).</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Théorème fondamental de l'algèbre</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Tout polynôme de degré \( n \) à coefficients complexes admet <strong>exactement \( n \)
+                        racines</strong>
+                    (en comptant les multiplicités) dans \( \mathbb{C} \).
+                </p>
+                <p class="text-sm text-slate-400 mt-2">Ce théorème a été démontré par Gauss en 1799. Il garantit
+                    l'existence de toutes les racines d'un polynôme.</p>
+            </div>
+
+            <div
+                class="mt-5 p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège :</span>
+                Un polynôme de degré \( n \) peut avoir <strong>moins de \( n \) racines réelles</strong>.
+                Par exemple, \( P(x) = x^2 + 1 \) n'a pas de racine réelle (mais en a deux complexes : \( i \) et \( -i
+                \)).
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : FACTORISATION                                      -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Factorisation des Polynômes
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Introduction à la factorisation
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    <strong>Factoriser</strong> un polynôme, c'est l'écrire comme un <strong>produit de
+                        polynômes</strong>
+                    de degrés plus petits (en général des facteurs de degré 1 ou 2).
+                </p>
+            </div>
+
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
+                La factorisation est l'opération <strong>inverse</strong> du développement. Elle est utile pour :
+            </p>
+            <ul class="list-disc pl-8 text-base md:text-lg text-slate-600 dark:text-slate-300 space-y-1.5 mb-5">
+                <li>Trouver les racines d'un polynôme</li>
+                <li>Simplifier des expressions algébriques</li>
+                <li>Résoudre des équations et inéquations</li>
+                <li>Étudier le signe d'un polynôme</li>
+            </ul>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Forme développée</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 - 5x + 6 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Forme factorisée</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = (x - 2)(x - 3) \)</p>
+                    <p class="text-sm text-slate-400 mt-1">Les racines sont \( 2 \) et \( 3 \).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Théorème de factorisation -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Théorème fondamental de la factorisation
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-3">📐 Théorème de factorisation par \(
+                    x - a \)</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Si \( a \) est une racine d'un polynôme \( P \) (c'est-à-dire \( P(a) = 0 \)),
+                    alors \( P(x) \) est <strong>divisible</strong> par \( (x - a) \).
+                </p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+                    Autrement dit, il existe un polynôme \( Q \) tel que :
+                </p>
+                <div class="flex justify-center my-3">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-2xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = (x - a) \times Q(x) \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">Avec \( \deg(Q) = \deg(P) - 1 \).</p>
+            </div>
+
+            <div class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-3">📐 Théorème de la factorisation
+                    complète</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Si \( P \) est un polynôme de degré \( n \) et possède \( n \) racines \( a_1, a_2, \dots, a_n \)
+                    (comptées avec multiplicité),
+                    alors \( P \) peut s'écrire sous la forme :
+                </p>
+                <div class="flex justify-center my-3">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-2xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( P(x) = a_n (x - a_1)(x - a_2) \dots (x - a_n) \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">Où \( a_n \) est le coefficient dominant du polynôme.</p>
+            </div>
+        </div>
+
+        <!-- 2.3 Méthodes de factorisation -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Méthodes de factorisation
+            </h3>
+
+            <!-- Facteur commun -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-3">① Factorisation par facteur
+                    commun</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-3 leading-relaxed">
+                    On repère un facteur présent dans tous les termes du polynôme.
+                </p>
+                <div
+                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = 3x^3 - 6x^2 + 9x \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = 3x(x^2 - 2x + 3) \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = 3x(x^2 - 2x + 3) \)</p>
+                </div>
+            </div>
+
+            <!-- Identités remarquables -->
+            <div
+                class="p-6 bg-purple-50 dark:bg-purple-950/30 rounded-2xl border-2 border-purple-200 dark:border-purple-800 mb-5">
+                <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-3">② Factorisation par identités
+                    remarquables</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-3 leading-relaxed">
+                    On utilise les trois identités remarquables fondamentales.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-purple-200 dark:border-purple-700 text-center">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( a^2 + 2ab + b^2 = (a + b)^2 \)
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1">Carré d'une somme</p>
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-purple-200 dark:border-purple-700 text-center">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( a^2 - 2ab + b^2 = (a - b)^2 \)
+                        </p>
+                        <p class="text-xs text-slate-400 mt-1">Carré d'une différence</p>
+                    </div>
+                    <div
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-purple-200 dark:border-purple-700 text-center">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( a^2 - b^2 = (a - b)(a + b) \)</p>
+                        <p class="text-xs text-slate-400 mt-1">Différence de deux carrés</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-purple-200 dark:border-purple-700 mt-4">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = x^2 - 9 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = x^2 - 3^2 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = (x - 3)(x + 3) \)</p>
+                </div>
+            </div>
+
+            <!-- Trinôme du second degré -->
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-3">③ Factorisation du trinôme \( ax^2 +
+                    bx + c \)</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-3 leading-relaxed">
+                    On cherche deux nombres \( r_1 \) et \( r_2 \) tels que :
+                </p>
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg text-center">\( r_1 + r_2 = -\frac{b}{a}
+                        \) et \( r_1 \times r_2 = \frac{c}{a} \)</p>
+                    <p class="text-center text-sm text-slate-400 mt-2">Alors \( ax^2 + bx + c = a(x - r_1)(x - r_2) \)
+                    </p>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-blue-200 dark:border-blue-700 mt-4">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = x^2 - 5x + 6 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( r_1 + r_2 = 5 \) et \( r_1 \times r_2
+                        = 6 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( r_1 = 2 \), \( r_2 = 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] text-lg font-bold dark:text-blue-300">
+                        \( P(x) = (x - 2)(x - 3) \)</p>
+                </div>
+            </div>
+
+            <!-- Factorisation par division -->
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-3">④ Factorisation par division
+                    euclidienne</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-3 leading-relaxed">
+                    Si on connaît une racine \( a \) d'un polynôme \( P \), on peut diviser \( P \) par \( (x - a) \)
+                    pour obtenir le polynôme quotient.
+                </p>
+                <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">📝 Exemple :</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = x^3 - 3x^2 - 10x + 24 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg mt-2">On remarque que \( 2 \) est une
+                        racine : \( P(2) = 8 - 12 - 20 + 24 = 0 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = (x - 2)(x^2 - x - 12) \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = (x - 2)(x - 4)(x + 3) \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                        \( = (x - 2)(x - 4)(x + 3) \)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.4 Factorisation avec les identités remarquables avancées -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.4 Identités remarquables avancées
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white text-xl mb-2">Cube d'une somme</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white text-xl mb-2">Cube d'une différence</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( (a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white text-xl mb-2">Somme de deux cubes</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( a^3 + b^3 = (a + b)(a^2 - ab + b^2) \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white text-xl mb-2">Différence de deux cubes</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( a^3 - b^3 = (a - b)(a^2 + ab + b^2) \)</p>
+                </div>
+            </div>
+
+            <div
+                class="mt-5 p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple d'application</p>
+                <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( P(x) = x^3 - 8 \)</p>
+                <p class="font-mono text-[#1E293B] dark:text-white text-lg">\( = x^3 - 2^3 \)</p>
+                <p
+                    class="font-mono text-[#1E293B] dark:text-white text-lg font-bold">
+                    \( = (x - 2)(x^2 + 2x + 4) \)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Polynômes du second degré non factorisables -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Polynômes du second degré
+                        non factorisables</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Identifier et traiter les
+                        polynômes qui ne se factorisent pas dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Rappel :</strong> Un polynôme \( ax^2 + bx + c \) est factorisable dans \( \mathbb{R} \) si
+                    son discriminant \( \Delta = b^2 - 4ac \geqslant 0 \).</p>
+                <p>Si \( \Delta < 0 \), le polynôme n'est pas factorisable dans \( \mathbb{R} \) (mais il l'est dans \(
+                        \mathbb{C} \)).</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 text-base md:text-lg">
+                <div
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">✅ Exemple factorisable</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) = x^2 - 3x + 2 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \Delta = 9 - 8 = 1 > 0 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( P(x) =
+                        (x - 1)(x - 2) \)</p>
+                </div>
+                <div
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white mb-2">❌ Exemple non factorisable</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( Q(x) = x^2 + 2x + 5 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \Delta = 4 - 20 = -16 < 0 \)</p>
+                            <p class="font-mono text-rose-700 dark:text-rose-300">Pas de
+                                factorisation dans \( \mathbb{R} \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        l'exercice</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer l'exercice</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl text-base md:text-lg border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 mb-3">📝 Exercice</p>
+                    <p class="text-slate-600 dark:text-slate-400">Pour chacun des polynômes suivants, déterminer le
+                        discriminant et dire s'ils sont factorisables dans \( \mathbb{R} \) :</p>
+                    <div class="grid grid-cols-2 gap-3 font-mono text-[#1E293B] dark:text-white mt-3">
+                        <p>a) \( P(x) = 2x^2 + 5x + 3 \)</p>
+                        <p>b) \( Q(x) = -x^2 + 4x - 5 \)</p>
+                        <p>c) \( R(x) = x^2 - 2x + 1 \)</p>
+                        <p>d) \( S(x) = 3x^2 + x + 2 \)</p>
+                    </div>
+                    <div
+                        class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Corrigé :</p>
+                        <p class="text-slate-600 dark:text-slate-400">a) \( \Delta = 25 - 24 = 1 > 0 \) → factorisable :
+                            \( (2x+3)(x+1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">b) \( \Delta = 16 - 20 = -4 < 0 \) → non
+                                factorisable dans \( \mathbb{R} \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">c) \( \Delta = 4 - 4 = 0 \) → factorisable
+                                    : \( (x-1)^2 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">d) \( \Delta = 1 - 24 = -23 < 0 \) → non
+                                        factorisable dans \( \mathbb{R} \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Réduction et ordonnancement -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Réduction et ordonnancement
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Réduire et ordonner les polynômes
+                        suivants.</p>
+                </div>
+            </div>
+
+            <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( P(x) = 3x^2 - 5x + 2 - x^2 + 4x - 7 \)</p>
+                <p>b) \( Q(x) = 2x^3 - x + 3 - 4x^3 + 2x^2 - 1 \)</p>
+                <p>c) \( R(x) = x^4 - 3x^2 + 2x - x^4 + 5x^2 - x + 1 \)</p>
+                <p>d) \( S(x) = (2x^2 + 3x - 1) + (x^2 - 5x + 2) \)</p>
+                <p>e) \( T(x) = (3x - 1)(x + 2) - (x^2 - 4x + 1) \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( P(x) = (3x^2 - x^2) + (-5x
+                        + 4x) + (2 - 7) = 2x^2 - x - 5 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( Q(x) = (2x^3 - 4x^3) + 2x^2
+                        - x + (3 - 1) = -2x^3 + 2x^2 - x + 2 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( R(x) = (x^4 - x^4) + (-3x^2
+                        + 5x^2) + (2x - x) + 1 = 2x^2 + x + 1 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( S(x) = 2x^2 + 3x - 1 + x^2
+                        - 5x + 2 = 3x^2 - 2x + 1 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( T(x) = (3x^2 + 6x - x - 2)
+                        - x^2 + 4x - 1 = 3x^2 + 5x - 2 - x^2 + 4x - 1 = 2x^2 + 9x - 3 \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Cas particuliers -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Cas particuliers de
+                        factorisation</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Factoriser les polynômes suivants
+                        en utilisant les techniques appropriées.</p>
+                </div>
+            </div>
+
+            <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( P(x) = 25x^2 - 9 \)</p>
+                <p>b) \( Q(x) = 4x^2 + 12x + 9 \)</p>
+                <p>c) \( R(x) = x^2 - 10x + 25 \)</p>
+                <p>d) \( S(x) = 2x^2 - 8 \)</p>
+                <p>e) \( T(x) = x^3 - 27 \)</p>
+                <p>f) \( U(x) = 8x^3 + 1 \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 25x^2 - 9 = (5x)^2 - 3^2 =
+                        \mathbf{(5x - 3)(5x + 3)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( 4x^2 + 12x + 9 = (2x)^2 +
+                        2(2x)(3) + 3^2 = \mathbf{(2x + 3)^2} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( x^2 - 10x + 25 = x^2 -
+                        2(5)x + 5^2 = \mathbf{(x - 5)^2} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( 2x^2 - 8 = 2(x^2 - 4) = 2(x
+                        - 2)(x + 2) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( x^3 - 27 = x^3 - 3^3 =
+                        \mathbf{(x - 3)(x^2 + 3x + 9)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( 8x^3 + 1 = (2x)^3 + 1^3 =
+                        \mathbf{(2x + 1)(4x^2 - 2x + 1)} \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 4 : Exercices d'application -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Exercices d'application
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Factoriser les polynômes suivants
+                        en utilisant les méthodes appropriées.</p>
+                </div>
+            </div>
+
+            <div class="space-y-3 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( P(x) = 3x^2 - 5x + 2 \)</p>
+                <p>b) \( Q(x) = 2x^3 - 3x^2 - 8x + 12 \)</p>
+                <p>c) \( R(x) = x^3 - 4x^2 + x + 6 \)</p>
+                <p>d) \( S(x) = x^4 - 5x^2 + 4 \)</p>
+                <p>e) \( T(x) = x^3 + 2x^2 - 5x - 6 \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 3x^2 - 5x + 2 = \mathbf{(3x
+                        - 2)(x - 1)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( 2x^3 - 3x^2 - 8x + 12 = (x
+                        - 2)(2x^2 + x - 6) = \mathbf{(x - 2)(2x - 3)(x + 2)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( x^3 - 4x^2 + x + 6 =
+                        \mathbf{(x - 2)(x^2 - 2x - 3)} = \mathbf{(x - 2)(x - 3)(x + 1)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( x^4 - 5x^2 + 4 = (x^2 -
+                        1)(x^2 - 4) = \mathbf{(x - 1)(x + 1)(x - 2)(x + 2)} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( x^3 + 2x^2 - 5x - 6 =
+                        \mathbf{(x - 2)(x^2 + 4x + 3)} = \mathbf{(x - 2)(x + 1)(x + 3)} \)</p>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Polynôme</p>
+                <p class="text-slate-500 dark:text-slate-400">\( P(x) = a_n x^n + \dots + a_0 \)<br>\( a_n \neq 0 \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Degré</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \deg(P) = n \)<br>Plus grand exposant</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Racine</p>
+                <p class="text-slate-500 dark:text-slate-400">\( P(a) = 0 \)<br>\( P(x) = (x-a)Q(x) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Factorisation</p>
+                <p class="text-slate-500 dark:text-slate-400">Identités remarquables<br>\( a^2 - b^2 = (a-b)(a+b) \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

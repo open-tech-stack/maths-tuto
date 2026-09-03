@@ -1,0 +1,966 @@
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Angles Inscrits
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Des relations fondamentales entre angles, arcs et cercles.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Géométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Cercle</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion d'angle inscrit et d'angle au centre associé</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les théorèmes fondamentaux liant angles inscrits et arcs interceptés</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir utiliser les propriétés des angles inscrits dans des configurations géométriques</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- INTRODUCTION HISTORIQUE                                      -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+        <h2 class="text-xl font-bold text-amber-700 dark:text-amber-300 mb-3">📖 Histoire : Les angles et le cercle</h2>
+        <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+            <p>
+                La géométrie du cercle fascine les mathématiciens depuis l'Antiquité. Les <strong>Égyptiens</strong> et
+                les <strong>Babyloniens</strong> utilisaient déjà des relations entre angles et arcs pour l'astronomie
+                et l'arpentage.
+            </p>
+            <p>
+                Mais c'est <strong>Thalès de Milet</strong> (vers 600 av. J.-C.) qui est crédité du premier théorème sur
+                les angles dans un cercle : <em>"Tout angle inscrit dans un demi-cercle est droit"</em>. Cette
+                propriété, aujourd'hui appelée <strong>théorème de Thalès</strong> (dans le cercle), fut l'une des
+                premières démonstrations mathématiques connues.
+            </p>
+            <p>
+                Les <strong>Grecs</strong>, en particulier <strong>Euclide</strong> et <strong>Archimède</strong>, ont
+                approfondi l'étude des angles inscrits, établissant les relations fondamentales entre :
+            </p>
+            <ul class="list-disc list-inside ml-4 space-y-1">
+                <li>L'<strong>angle au centre</strong> et l'<strong>arc intercepté</strong></li>
+                <li>L'<strong>angle inscrit</strong> et l'<strong>arc intercepté</strong></li>
+                <li>Les <strong>angles inscrits</strong> interceptant le même arc</li>
+            </ul>
+            <p>
+                Ces découvertes ont jeté les bases de la <strong>trigonométrie</strong> et de la <strong>géométrie
+                    analytique</strong>, et restent aujourd'hui des outils fondamentaux en mathématiques et en physique.
+            </p>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : ANGLE INSCRIT DÉFINI PAR UNE CORDE ET UN POINT    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Angle inscrit défini par une corde et un point
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 1.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Définition de l'angle inscrit
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Soient \( A \), \( B \) et \( M \) trois points distincts sur un cercle de centre \( O \).
+                    L'<strong>angle inscrit</strong> \( \widehat{AMB} \) est l'angle dont le <strong>sommet</strong> est
+                    \( M \)
+                    et dont les côtés sont les cordes \( [MA] \) et \( [MB] \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">📌 Vocabulaire</p>
+                    <ul class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2 space-y-1">
+                        <li><strong>Sommet</strong> : le point \( M \) sur le cercle</li>
+                        <li><strong>Côtés</strong> : les cordes \( [MA] \) et \( [MB] \)</li>
+                        <li><strong>Arc intercepté</strong> : l'arc \( \overset{\frown}{AB} \) qui ne contient pas \( M
+                            \)</li>
+                        <li><strong>Corde sous-tendue</strong> : le segment \( [AB] \)</li>
+                    </ul>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Observation</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Pour une corde \( [AB] \) donnée, tous les points \( M \) situés sur le <strong>même
+                            arc</strong> du cercle
+                        voient la corde \( [AB] \) sous le <strong>même angle</strong>.
+                    </p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                        C'est le <strong>théorème de l'arc capable</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 1 : Angle inscrit -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="CircleFigure" data-title="Figure 1 : Angle inscrit AMB"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"M","x":0,"y":3},{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5}]'
+                    data-chords='[{"from":"M","to":"A","color":"#3B82F6"},{"from":"M","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \alpha = \widehat{AMB} \) est un angle inscrit. L'arc \( \overset{\frown}{AB} \) (en vert) est
+                    l'<strong>arc intercepté</strong>.
+                </div>
+            </div>
+
+            <!-- Remarque -->
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-amber-600 dark:text-amber-400 text-lg">⚠️ Attention :</span>
+                <p class="mt-1">
+                    Pour un angle inscrit \( \widehat{AMB} \), l'arc intercepté est celui qui <strong>ne contient
+                        pas</strong> le sommet \( M \).
+                    Il y a donc deux arcs entre \( A \) et \( B \) : l'arc qui contient \( M \) et l'arc qui ne contient
+                    pas \( M \).
+                    C'est ce dernier qui est <strong>intercepté</strong> par l'angle inscrit.
+                </p>
+            </div>
+        </div>
+
+        <!-- 1.2 Angle au centre et arc intercepté -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Angle au centre et arc intercepté
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    L'<strong>angle au centre</strong> \( \widehat{AOB} \) est l'angle dont le <strong>sommet</strong>
+                    est le centre \( O \) du cercle
+                    et dont les côtés sont les rayons \( [OA] \) et \( [OB] \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété fondamentale</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        La <strong>mesure</strong> d'un angle au centre \( \widehat{AOB} \) est égale à la
+                        <strong>mesure</strong>
+                        de l'arc \( \overset{\frown}{AB} \) qu'il intercepte.
+                    </p>
+                    <p class="text-sm font-mono text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( \widehat{AOB} = \overset{\frown}{AB} \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Convention</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        On mesure les arcs en <strong>degrés</strong> ou en <strong>radians</strong>.
+                        Un arc de cercle a la même mesure que l'angle au centre qui le sous-tend.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 2 : Angle au centre -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="CircleFigure" data-title="Figure 2 : Angle au centre AOB"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","vector":true},{"from":"O","to":"B","color":"#3B82F6","vector":true}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"θ","color":"#EF4444"}]' data-width="500"
+                    data-height="400"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \theta = \widehat{AOB} \) est l'angle au centre, formé par les rayons \( \vec{OA} \) et \(
+                    \vec{OB} \). L'arc \( \overset{\frown}{AB} \) (en vert) a la
+                    <strong>même mesure</strong> que \( \theta \).
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Relation angle inscrit - angle au centre -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Relation entre angle inscrit et angle au centre associé
+            </h3>
+
+            <div
+                class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème fondamental</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    Dans un cercle, la mesure d'un <strong>angle inscrit</strong> est égale à la <strong>moitié</strong>
+                    de la mesure de l'<strong>angle au centre</strong> qui intercepte le même arc.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                        <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                            \( \widehat{AMB} = \dfrac{1}{2} \widehat{AOB} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-white/70 dark:text-[#1E293B]/70 text-center mt-2">
+                    où \( \widehat{AMB} \) est un angle inscrit et \( \widehat{AOB} \) l'angle au centre associé.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( \widehat{AOB} = 80^\circ \), alors \( \widehat{AMB} = 40^\circ \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( \widehat{AMB} = 35^\circ \), alors \( \widehat{AOB} = 70^\circ \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Cas particulier</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( [AB] \) est un diamètre, alors \( \widehat{AOB} = 180^\circ \) et \( \widehat{AMB} =
+                        90^\circ \).
+                        C'est le <strong>théorème de Thalès</strong> dans le cercle.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 3 : Relation angle inscrit - angle au centre -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="CircleFigure" data-title="Figure 3 : Relation AMB = 1/2 AOB"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"M","x":0.5,"y":2.958},{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","vector":true},{"from":"O","to":"B","color":"#3B82F6","vector":true}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"O","from":"A","to":"B","label":"2α","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \alpha = \widehat{AMB} \) (en rouge) est la <strong>moitié</strong> de \( 2\alpha = \widehat{AOB}
+                    \) (en bleu).
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.4 Théorèmes des angles inscrits -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.4 Théorèmes des angles inscrits
+            </h3>
+
+            <!-- Théorème 1 -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">📐 Théorème 1 : Angles inscrits
+                    interceptant le même arc</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p>
+                        Deux angles inscrits qui interceptent le <strong>même arc</strong> sont <strong>égaux</strong>.
+                    </p>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                        <p class="text-xl font-bold text-emerald-700 dark:text-emerald-300 font-mono">
+                            Si \( \widehat{AMB} \) et \( \widehat{ANB} \) interceptent le même arc \(
+                            \overset{\frown}{AB} \), alors \( \widehat{AMB} = \widehat{ANB} \).
+                        </p>
+                    </div>
+                </div>
+                <!-- Figure 4 : Angles inscrits égaux -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 4 : Angles inscrits égaux (même arc)"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"M","x":0.5,"y":2.958},{"label":"N","x":-2.5,"y":-1.658},{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5}]'
+                        data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                        data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                        data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"α","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Les angles \( \widehat{AMB} \) (rouge) et \( \widehat{ANB} \) (bleu) interceptent le même arc \(
+                        \overset{\frown}{AB} \) (vert) : ils sont <strong>égaux</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Théorème 2 -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">📐 Théorème 2 : Angles inscrits
+                    interceptant des arcs de même mesure</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p>
+                        Si deux arcs sont <strong>égaux</strong>, alors les angles inscrits qui les interceptent sont
+                        <strong>égaux</strong>.
+                    </p>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                        <p class="text-xl font-bold text-emerald-700 dark:text-emerald-300 font-mono">
+                            Si \( \overset{\frown}{AB} = \overset{\frown}{CD} \), alors \( \widehat{AMB} = \widehat{CMD}
+                            \).
+                        </p>
+                    </div>
+                </div>
+                <!-- Figure 5 : Arcs égaux -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 5 : Arcs égaux -> angles égaux"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"M","x":1.5,"y":2.598},{"label":"N","x":-1.5,"y":2.598},{"label":"A","x":-2.121,"y":-2.121},{"label":"B","x":2.121,"y":-2.121},{"label":"C","x":-1.5,"y":-2.598},{"label":"D","x":1.5,"y":-2.598}]'
+                        data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"C","color":"#3B82F6"},{"from":"N","to":"D","color":"#3B82F6"}]'
+                        data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"},{"from":"C","to":"D","color":"#F59E0B"}]'
+                        data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"C","to":"D","label":"α","color":"#3B82F6"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        Les arcs \( \overset{\frown}{AB} \) (vert) et \( \overset{\frown}{CD} \) (orange) sont égaux,
+                        donc les angles inscrits correspondants \( \widehat{AMB} \) (rouge) et \( \widehat{CND} \)
+                        (bleu) sont <strong>égaux</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Théorème 3 -->
+            <div
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">📐 Théorème 3 : Angle inscrit
+                    dans un demi-cercle</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p>
+                        Un angle inscrit dans un <strong>demi-cercle</strong> est un <strong>angle droit</strong>.
+                    </p>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                        <p class="text-xl font-bold text-emerald-700 dark:text-emerald-300 font-mono">
+                            Si \( [AB] \) est un diamètre, alors \( \widehat{AMB} = 90^\circ \).
+                        </p>
+                    </div>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                        C'est le <strong>théorème de Thalès</strong> (version cercle).
+                    </p>
+                </div>
+                <!-- Figure 6 : Demi-cercle -->
+                <div
+                    class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Figure 6 : Angle inscrit dans un demi-cercle"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                        data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"M","x":0,"y":3}]'
+                        data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                        data-segments='[{"from":"A","to":"B","color":"#1E293B","dashed":true}]'
+                        data-angles='[{"vertex":"M","from":"A","to":"B","label":"90°","color":"#EF4444"}]'
+                        data-width="500" data-height="450"></div>
+                    <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                        \( [AB] \) est un diamètre, donc \( \widehat{AMB} = 90^\circ \). C'est le <strong>théorème de
+                            Thalès</strong> dans le cercle.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : ANGLE INSCRIT DÉFINI PAR UNE CORDE ET UNE DEMI-TANGENTE -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Angle inscrit défini par une corde et une demi-tangente
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 2.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Extension de la notion d'angle inscrit
+            </h3>
+
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
+                Un angle peut également être formé par une <strong>corde</strong> et une <strong>demi-tangente</strong>
+                au cercle. Cette configuration généralise la notion d'angle inscrit.
+            </p>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Soient \( A \) et \( B \) deux points sur un cercle, et \( t \) la <strong>tangente</strong> au
+                    cercle
+                    en \( A \). L'angle formé par la <strong>corde</strong> \( [AB] \) et la
+                    <strong>demi-tangente</strong>
+                    \( t \) en \( A \) est un <strong>angle inscrit</strong> généralisé.
+                </p>
+            </div>
+        </div>
+
+        <!-- 2.2 Définition et théorème -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Définition et théorème de l'angle corde-tangente
+            </h3>
+
+            <div
+                class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème de l'angle
+                    corde-tangente</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    L'angle formé par une <strong>corde</strong> et une <strong>demi-tangente</strong> au cercle
+                    est égal à l'<strong>angle inscrit</strong> qui intercepte le même arc.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                        <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                            \( \widehat{BAt} = \widehat{AMB} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-white/70 dark:text-[#1E293B]/70 text-center mt-2">
+                    où \( t \) est la tangente au cercle en \( A \) et \( M \) un point sur le cercle.
+                </p>
+            </div>
+
+            <!-- Figure 7 : Angle corde-tangente -->
+            <div
+                class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 mb-4">
+                <div data-component="CircleFigure" data-title="Figure 7 : Angle corde-tangente BAt"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0.5,"y":2.958},{"label":"_T","x":-1.02,"y":-3.04}]'
+                    data-chords='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"M","to":"A","color":"#10B981","dashed":true},{"from":"M","to":"B","color":"#10B981","dashed":true}]'
+                    data-tangents='[{"point":"A","label":"t","color":"#8B5CF6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"_T","label":"α","color":"#EF4444"},{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \alpha = \widehat{BAt} \) (rouge) est l'angle entre la corde \( [AB] \) et la tangente \( t
+                    \) en \( A \) (violet). Il est égal à l'angle inscrit \( \widehat{AMB} \) (rouge, pointillés verts).
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Propriétés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Propriétés de l'angle corde-tangente
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        L'angle corde-tangente est égal à l'<strong>angle inscrit</strong> interceptant le même arc.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        L'angle corde-tangente est égal à la <strong>moitié</strong> de l'angle au centre associé.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Deux angles corde-tangente formés par la même corde et les deux tangentes sont
+                        <strong>supplémentaires</strong>.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Application</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Cette propriété est utilisée pour <strong>construire</strong> une tangente à un cercle
+                        passant par un point donné.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 8 : Deux tangentes -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 8 : Deux tangentes et angles supplémentaires"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"_T1","x":-1.02,"y":-3.04},{"label":"_T2","x":-3.76,"y":1.25}]'
+                    data-chords='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                    data-tangents='[{"point":"A","label":"t1","color":"#8B5CF6"},{"point":"A","label":"t2","color":"#EC4899"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"_T1","label":"α","color":"#EF4444"},{"vertex":"A","from":"B","to":"_T2","label":"180-α","color":"#F59E0B"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Les deux tangentes \( t_1 \) (violet) et \( t_2 \) (rose) forment des angles
+                    <strong>supplémentaires</strong> avec la corde \( [AB] \).
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : CONSÉQUENCES ET PROPRIÉTÉS                         -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Conséquences et propriétés fondamentales
+    </h2>
+
+    <!-- Figure 9 : Angles supplémentaires -->
+    <div class="mb-8 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <div data-component="CircleFigure" data-title="Figure 9 : Angles inscrits supplémentaires (arcs opposés)"
+            data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+            data-points='[{"label":"M","x":0.5,"y":2.958},{"label":"N","x":-0.5,"y":-2.958},{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5}]'
+            data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+            data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+            data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"180-α","color":"#3B82F6"}]'
+            data-width="500" data-height="450"></div>
+        <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+            Les angles \( \widehat{AMB} \) (rouge) et \( \widehat{ANB} \) (bleu) interceptent des arcs opposés : ils
+            sont <strong>supplémentaires</strong>.
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Propriété 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#F59E0B] text-2xl">①</span> Égalité des angles inscrits
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                Deux angles inscrits qui interceptent le <strong>même arc</strong> sont <strong>égaux</strong>.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( \widehat{AMB} = \widehat{ANB} \) si M et N sont sur le même arc AB
+            </div>
+            <!-- Figure 10 : Égalité -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"M","x":0.3,"y":1.98},{"label":"N","x":-1.5,"y":1.32},{"label":"A","x":-1.73,"y":-1},{"label":"B","x":1.73,"y":-1}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"α","color":"#3B82F6"}]'
+                    data-width="300" data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#3B82F6] text-2xl">②</span> Angles inscrits supplémentaires
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                Deux angles inscrits qui interceptent des arcs <strong>complémentaires</strong> sont
+                <strong>supplémentaires</strong>.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( \widehat{AMB} + \widehat{ANB} = 180^\circ \) si M et N sont sur des arcs opposés
+            </div>
+            <!-- Figure 11 : Supplémentaires -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"M","x":0.3,"y":1.98},{"label":"N","x":-0.3,"y":-1.98},{"label":"A","x":-1.73,"y":-1},{"label":"B","x":1.73,"y":-1}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"180-α","color":"#3B82F6"}]'
+                    data-width="300" data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#10B981] text-2xl">③</span> Angle au centre et angle inscrit
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                Un angle au centre est le <strong>double</strong> de l'angle inscrit qui intercepte le même arc.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( \widehat{AOB} = 2\widehat{AMB} \)
+            </div>
+            <!-- Figure 12 : Double -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"M","x":0.3,"y":1.98},{"label":"A","x":-1.73,"y":-1},{"label":"B","x":1.73,"y":-1}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","vector":true},{"from":"O","to":"B","color":"#3B82F6","vector":true}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"O","from":"A","to":"B","label":"2α","color":"#3B82F6"}]'
+                    data-width="300" data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#EF4444] text-2xl">④</span> Angle droit dans un demi-cercle
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                Tout angle inscrit dans un <strong>demi-cercle</strong> est un <strong>angle droit</strong>.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                Si \( [AB] \) est un diamètre, alors \( \widehat{AMB} = 90^\circ \)
+            </div>
+            <!-- Figure 13 : Droit -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":-2,"y":0},{"label":"B","x":2,"y":0},{"label":"M","x":0,"y":2}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#1E293B","dashed":true}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"90°","color":"#EF4444"}]' data-width="300"
+                    data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#8B5CF6] text-2xl">⑤</span> Angles corde-tangente
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                L'angle entre une <strong>corde</strong> et une <strong>tangente</strong> est égal à l'angle inscrit
+                interceptant le même arc.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( \widehat{BAt} = \widehat{AMB} \)
+            </div>
+            <!-- Figure 14 : Corde-tangente -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":-1.73,"y":-1},{"label":"B","x":1.73,"y":-1},{"label":"M","x":0.3,"y":1.98},{"label":"_T","x":-0.68,"y":-2.03}]'
+                    data-chords='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"M","to":"A","color":"#10B981","dashed":true},{"from":"M","to":"B","color":"#10B981","dashed":true}]'
+                    data-tangents='[{"point":"A","label":"t","color":"#8B5CF6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"_T","label":"α","color":"#EF4444"},{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"}]'
+                    data-width="300" data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 6 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#EC4899] text-2xl">⑥</span> Arc capable
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                L'ensemble des points \( M \) tels que \( \widehat{AMB} = \alpha \) est un <strong>arc de
+                    cercle</strong>.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( \{ M \mid \widehat{AMB} = \alpha \} \) est un arc de cercle passant par A et B
+            </div>
+            <!-- Figure 15 : Arc capable -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":-1.73,"y":-1},{"label":"B","x":1.73,"y":-1},{"label":"M","x":0.3,"y":1.98},{"label":"N","x":-1.2,"y":1.6}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"α","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"α","color":"#3B82F6"}]'
+                    data-width="300" data-height="280"></div>
+            </div>
+        </div>
+
+        <!-- Propriété 7 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <h3 class="font-bold text-xl text-[#1E293B] dark:text-white flex items-center gap-2 mb-3">
+                <span class="text-[#F97316] text-2xl">⑦</span> Quadrilatère inscriptible
+            </h3>
+            <p class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                Un quadrilatère est <strong>inscriptible</strong> dans un cercle si et seulement si ses <strong>angles
+                    opposés</strong> sont <strong>supplémentaires</strong>.
+            </p>
+            <div class="mt-3 p-3 bg-slate-50 dark:bg-slate-700/30 rounded-xl text-center font-mono text-sm">
+                \( ABCD \) est inscriptible \( \iff \widehat{ABC} + \widehat{ADC} = 180^\circ \)
+            </div>
+            <!-- Figure 16 : Quadrilatère inscriptible -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl">
+                <div data-component="CircleFigure" data-title="" data-center='{"x":0,"y":0,"label":"O"}'
+                    data-radius="2.5"
+                    data-points='[{"label":"A","x":-2.165,"y":-1.25},{"label":"B","x":0,"y":2.5},{"label":"C","x":2.165,"y":-1.25},{"label":"D","x":-0.5,"y":-1.5}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"B","from":"A","to":"C","label":"α","color":"#EF4444"},{"vertex":"D","from":"A","to":"C","label":"180-α","color":"#3B82F6"}]'
+                    data-width="350" data-height="330"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : EXERCICES DIRIGÉS                                  -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux dirigés : Exercices d'application
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul d'angle inscrit</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans un cercle de centre O, A, B,
+                        M sont trois points. On donne \( \widehat{AOB} = 72^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer la mesure de l'arc \( \overset{\frown}{AB} \).</p>
+                <p>b) Calculer la mesure de l'angle inscrit \( \widehat{AMB} \).</p>
+                <p>c) Si \( M' \) est un autre point sur le même arc \( \overset{\frown}{AB} \), que vaut \(
+                    \widehat{AM'B} \) ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> L'arc \( \overset{\frown}{AB}
+                        \) a la même mesure que l'angle au centre : \( \boldsymbol{72^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> L'angle inscrit \(
+                        \widehat{AMB} \) vaut la moitié de l'angle au centre : \( \boldsymbol{36^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \widehat{AM'B} =
+                        \boldsymbol{36^\circ} \) (même arc intercepté).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Demi-cercle et angle droit
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans un cercle de diamètre
+                        \([AB]\), \( M \) est un point du cercle distinct de A et B.</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Que vaut l'angle \( \widehat{AMB} \) ? Justifier.</p>
+                <p>b) Si \( \widehat{MAB} = 25^\circ \), calculer \( \widehat{ABM} \).</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \widehat{AMB} =
+                        \boldsymbol{90^\circ} \) (théorème de Thalès dans le cercle).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Dans le triangle AMB rectangle
+                        en M, \( \widehat{ABM} = 90^\circ - 25^\circ = \boldsymbol{65^\circ} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Angles inscrits égaux</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans un cercle, \( A, B, C, D \)
+                        sont quatre points tels que \( \widehat{ACB} = 40^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Que peut-on dire de l'arc \( \overset{\frown}{AB} \) ?</p>
+                <p>b) Si \( \widehat{ADB} = 40^\circ \), que peut-on dire des points C et D ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> L'arc \( \overset{\frown}{AB}
+                        \) mesure \( 2 \times 40^\circ = \boldsymbol{80^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Si \( \widehat{ADB} =
+                        \widehat{ACB} = 40^\circ \), alors C et D sont sur le <strong>même arc</strong> de cercle \(
+                        \overset{\frown}{AB} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Angle corde-tangente</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( \mathcal{C} \) un cercle,
+                        \( A \) et \( B \) deux points. La tangente en \( A \) fait un angle de \( 35^\circ \) avec la
+                        corde \( [AB] \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Que vaut l'angle inscrit \( \widehat{AMB} \) où M est sur l'arc opposé ?</p>
+                <p>b) Que vaut l'angle au centre \( \widehat{AOB} \) ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \widehat{AMB} =
+                        \boldsymbol{35^\circ} \) (théorème de l'angle corde-tangente).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \widehat{AOB} = 2 \times
+                        35^\circ = \boldsymbol{70^\circ} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse : Quadrilatère
+                        inscriptible</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( ABCD \) un quadrilatère
+                        tel que \( \widehat{ABC} = 75^\circ \) et \( \widehat{ADC} = 105^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Les points A, B, C, D sont-ils cocycliques ? Justifier.</p>
+                <p>b) Si \( \widehat{BAD} = 80^\circ \), calculer \( \widehat{BCD} \).</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Oui, car \( \widehat{ABC} +
+                        \widehat{ADC} = 75^\circ + 105^\circ = 180^\circ \). Les angles opposés sont supplémentaires,
+                        donc le quadrilatère est <strong>inscriptible</strong>.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \widehat{BCD} = 180^\circ -
+                        \widehat{BAD} = 180^\circ - 80^\circ = \boldsymbol{100^\circ} \) (angles opposés
+                        supplémentaires).</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Angle inscrit</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \widehat{AMB} = \frac{1}{2}\widehat{AOB} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Même arc</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Angles inscrits égaux</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Demi-cercle</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Angle droit</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Corde-tangente</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Angle = angle inscrit</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Quadrilatère inscriptible</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Angles opposés supplémentaires</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Arc intercepté</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Même mesure que l'angle au centre</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Arc capable</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Lieu des points d'angle constant</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Tangente</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Perpendiculaire au rayon</p>
+            </div>
+        </div>
+    </div>
+
+</div>

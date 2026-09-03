@@ -1,0 +1,883 @@
+<!-- content/seconde/equations-inequations/valeurs-absolues.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Équations et Inéquations avec Valeurs Absolues
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Résoudre, interpréter, maîtriser — La valeur absolue dans toutes ses dimensions.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la définition et les propriétés de la valeur absolue</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir résoudre équations et inéquations avec valeurs absolues</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les techniques de résolution par intervalles et interprétation géométrique</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : RAPPELS SUR LA VALEUR ABSOLUE                      -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Rappels sur la Valeur Absolue
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Définition de la valeur absolue
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour tout réel \( x \), la <strong>valeur absolue</strong> de \( x \), notée \( |x| \), est définie
+                    par :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( |x| = \begin{cases} x & \text{si } x \geqslant 0 \\ -x & \text{si } x < 0 \end{cases} \)
+                                </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    La valeur absolue est la <strong>distance</strong> de \( x \) à 0 sur la droite réelle.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( |5| = 5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">5 est positif, on le garde.</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( |-3| = 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">−3 est négatif, on prend l'opposé.</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( |0| = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Zéro n'a pas de signe.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Propriétés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Propriétés fondamentales
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">① Positivité</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |x| \geqslant 0 \) pour tout \( x \in \mathbb{R}
+                        \).</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( |x| = 0 \iff x = 0 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">② Symétrie</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |-x| = |x| \) pour tout \( x \in \mathbb{R} \).</p>
+                    <p class="text-sm text-slate-400 mt-1">Un nombre et son opposé ont la même valeur absolue.</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">③ Produit</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |a \times b| = |a| \times |b| \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( |3 \times (-4)| = |3| \times |-4| = 12
+                        \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">④ Quotient</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \left|\dfrac{a}{b}\right| = \dfrac{|a|}{|b|} \)
+                        (pour \( b \neq 0 \))</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( \left|\dfrac{-6}{2}\right| =
+                        \dfrac{|-6|}{|2|} = 3 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">⑤ Racine carrée</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \sqrt{x^2} = |x| \) pour tout \( x \in \mathbb{R}
+                        \).</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( \sqrt{(-5)^2} = \sqrt{25} = 5 = |-5| \)
+                    </p>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">⑥ Inégalité triangulaire</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |a + b| \leqslant |a| + |b| \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( |3 + (-5)| = 2 \leqslant 8 = |3| + |-5|
+                        \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège majeur :</span>
+                \( |a + b| \neq |a| + |b| \) en général !<br>
+                Exemple : \( |3 + (-2)| = |1| = 1 \), mais \( |3| + |-2| = 3 + 2 = 5 \).
+            </div>
+        </div>
+
+        <!-- 1.3 Interprétation géométrique -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Interprétation géométrique — Distance
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Distance entre deux réels</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    La <strong>distance</strong> entre deux réels \( a \) et \( b \) est :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-blue-200 dark:border-blue-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( d(a, b) = |a - b| = |b - a| \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    La distance est toujours positive. \( |x - a| \) est la distance entre \( x \) et \( a \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( d(3, 8) = 5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |3 - 8| = |-5| = 5 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( d(-2, 4) = 6 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |-2 - 4| = |-6| = 6 \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl">\( d(-5, -1) = 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( |-5 - (-1)| = |-4| = 4 \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mt-5">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">💡 Interprétation</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    L'équation \( |x - a| = r \) signifie que la distance entre \( x \) et \( a \) est égale à \( r \).
+                    Les solutions sont \( x = a - r \) et \( x = a + r \).
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : ÉQUATIONS AVEC VALEUR ABSOLUE                      -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Équations avec Valeur Absolue
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Équation de la forme |X| = a -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Équation de la forme \( |X| = a \)
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Règle fondamentale</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour \( a \geqslant 0 \), l'équation \( |X| = a \) équivaut à :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( |X| = a \iff X = a \quad \text{OU} \quad X = -a \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Si \( a < 0 \), l'équation n'a <strong>aucune solution</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x| = 5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x = 5 \) ou \( x = -5 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-5, 5\} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x - 2| = 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x - 2 = 3 \) → \( x = 5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x - 2 = -3 \) → \( x = -1 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-1, 5\} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-2">❌ Exemple 3</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x| = -2 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Aucune solution car une valeur absolue est
+                        toujours positive ou nulle.</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white font-bold text-rose-700 dark:text-rose-300 mt-1">
+                        \( \mathcal{S} = \varnothing \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 4</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |2x + 1| = 7 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( 2x + 1 = 7 \) → \( x = 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 2x + 1 = -7 \) → \( x = -4 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-4, 3\} \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Attention :</span>
+                L'équation \( |X| = a \) avec \( a < 0 \) n'a <strong>jamais</strong> de solution.
+                    Toujours vérifier que \( a \geqslant 0 \) avant de résoudre.
+            </div>
+        </div>
+
+        <!-- 2.2 Équation de la forme |X| = |Y| -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Équation de la forme \( |X| = |Y| \)
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Règle</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Deux nombres ont la même valeur absolue si et seulement si ils sont <strong>égaux</strong> ou
+                    <strong>opposés</strong>.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-blue-200 dark:border-blue-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( |X| = |Y| \iff X = Y \quad \text{OU} \quad X = -Y \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x - 1| = |x + 3| \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x - 1 = x + 3 \) → \( -1 = 3 \) (impossible)
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x - 1 = -(x + 3) \) → \( x - 1 = -x - 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 2x = -2 \) → \( x = -1 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-1\} \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |2x + 1| = |x - 4| \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( 2x + 1 = x - 4 \) → \( x = -5 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 2x + 1 = -(x - 4) \) → \( 2x + 1 = -x + 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 3x = 3 \) → \( x = 1 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = \{-5, 1\} \)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Équation avec deux valeurs absolues -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Méthode des intervalles — Cas général
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Méthode pas à pas</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1</p>
+                        <p class="mt-1">Déterminer les valeurs où chaque expression s'annule (points critiques).</p>
+                        <p class="text-sm text-slate-400">On place ces valeurs sur une droite graduée.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2</p>
+                        <p class="mt-1">Décomposer l'intervalle \( \mathbb{R} \) en sous-intervalles délimités par les
+                            points critiques.</p>
+                        <p class="text-sm text-slate-400">Sur chaque intervalle, les expressions ont un signe constant.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3</p>
+                        <p class="mt-1">Résoudre l'équation sur chaque intervalle en supprimant les valeurs absolues
+                            selon le signe.</p>
+                        <p class="text-sm text-slate-400">On remplace \( |f(x)| \) par \( f(x) \) ou \( -f(x) \) selon
+                            le cas.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4</p>
+                        <p class="mt-1">Vérifier que les solutions trouvées appartiennent bien à l'intervalle considéré.
+                        </p>
+                        <p class="text-sm text-slate-400">Rejeter les solutions qui ne satisfont pas cette condition.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">L'ensemble solution est l'union des solutions
+                            trouvées sur chaque intervalle.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📝 Exemple détaillé</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4">
+                    Résoudre \( |x - 1| = |2x + 3| \)
+                </p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p><strong>Étape 1 :</strong> Points critiques</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x - 1 = 0 \) → \( x = 1 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x + 3 = 0 \) → \( x = -\frac{3}{2} \)
+                        </p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p><strong>Étape 2 :</strong> Intervalles</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( I_1 = ]-\infty; -\frac{3}{2}] \), \( I_2
+                            = [-\frac{3}{2}; 1] \), \( I_3 = [1; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p><strong>Étape 3 :</strong> Résolution sur chaque intervalle</p>
+                        <p><span class="font-bold">Sur \( I_1 \) :</span> \( x \leqslant -\frac{3}{2} \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( |x-1| = -(x-1) = -x+1 \), \( |2x+3| =
+                            -(2x+3) = -2x-3 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( -x+1 = -2x-3 \) → \( x = -4 \) (valide
+                            car \( -4 \leqslant -\frac{3}{2} \))</p>
+                        <p><span class="font-bold">Sur \( I_2 \) :</span> \( -\frac{3}{2} \leqslant x \leqslant 1 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( |x-1| = -(x-1) = -x+1 \), \( |2x+3| =
+                            2x+3 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( -x+1 = 2x+3 \) → \( -3x = 2 \) → \( x =
+                            -\frac{2}{3} \) (valide)</p>
+                        <p><span class="font-bold">Sur \( I_3 \) :</span> \( x \geqslant 1 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( |x-1| = x-1 \), \( |2x+3| = 2x+3 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x-1 = 2x+3 \) → \( -x = 4 \) → \( x = -4
+                            \) (non valide car \( -4 < 1 \))</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Conclusion</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = \{-4, -\frac{2}{3}\} \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : INÉQUATIONS AVEC VALEUR ABSOLUE                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Inéquations avec Valeur Absolue
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 3.1 Inéquation de la forme |X| ≤ a -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Inéquation de la forme \( |X| \leqslant a \)
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Règle</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour \( a \geqslant 0 \), l'inéquation \( |X| \leqslant a \) équivaut à :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( |X| \leqslant a \iff -a \leqslant X \leqslant a \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Les solutions forment un <strong>intervalle fermé centré</strong> en 0.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x| \leqslant 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( -3 \leqslant x \leqslant 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = [-3, 3] \)</p>
+                </div>
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x - 2| \leqslant 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( -4 \leqslant x - 2 \leqslant 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( -2 \leqslant x \leqslant 6 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-1">
+                        \( \mathcal{S} = [-2, 6] \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Interprétation géométrique</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    \( |x - a| \leqslant r \) signifie que la distance entre \( x \) et \( a \) est inférieure ou égale
+                    à \( r \).
+                    Les solutions sont l'intervalle \( [a - r, a + r] \).
+                </p>
+            </div>
+        </div>
+
+        <!-- 3.2 Inéquation de la forme |X| ≥ a -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Inéquation de la forme \( |X| \geqslant a \)
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Règle</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour \( a \geqslant 0 \), l'inéquation \( |X| \geqslant a \) équivaut à :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( |X| \geqslant a \iff X \leqslant -a \quad \text{OU} \quad X \geqslant a \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Les solutions forment <strong>deux demi-droites</strong> (l'extérieur d'un intervalle).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x| \geqslant 3 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x \leqslant -3 \) ou \( x \geqslant 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300 mt-1">
+                        \( \mathcal{S} = ]-\infty; -3] \cup [3; +\infty[ \)</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x + 1| \geqslant 4 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">\( x + 1 \leqslant -4 \) ou \( x + 1 \geqslant 4
+                        \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x \leqslant -5 \) ou \( x \geqslant 3 \)</p>
+                    <p
+                        class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300 mt-1">
+                        \( \mathcal{S} = ]-\infty; -5] \cup [3; +\infty[ \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège majeur :</span>
+                Ne <strong>jamais</strong> écrire \( |X| \geqslant a \iff X \geqslant a \) en oubliant le cas \( X
+                \leqslant -a \).
+                C'est l'erreur la plus fréquente ! Il faut <strong>toujours</strong> les deux branches.
+            </div>
+        </div>
+
+        <!-- 3.3 Cas avec deux valeurs absolues -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Inéquations avec deux valeurs absolues
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Méthode des intervalles</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4">
+                    On utilise la même méthode que pour les équations : on décompose \( \mathbb{R} \) en intervalles
+                    selon les points critiques.
+                </p>
+                <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white">📝 Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( |x - 1| \leqslant |2x + 3| \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Points critiques : \( x = 1 \) et \( x =
+                        -\frac{3}{2} \)</p>
+                    <div class="mt-3 space-y-2 text-sm">
+                        <p><span class="font-bold">Sur \( ]-\infty; -\frac{3}{2}] \) :</span> \( -x+1 \leqslant -2x-3 \)
+                            → \( x \leqslant -4 \)</p>
+                        <p class="text-rose-600">Solution : \( ]-\infty; -4] \)</p>
+                        <p><span class="font-bold">Sur \( [-\frac{3}{2}; 1] \) :</span> \( -x+1 \leqslant 2x+3 \) → \(
+                            -3x \leqslant 2 \) → \( x \geqslant -\frac{2}{3} \)</p>
+                        <p class="text-emerald-600">Solution : \( [-\frac{2}{3}; 1] \)</p>
+                        <p><span class="font-bold">Sur \( [1; +\infty[ \) :</span> \( x-1 \leqslant 2x+3 \) → \( -x
+                            \leqslant 4 \) → \( x \geqslant -4 \)</p>
+                        <p class="text-emerald-600">Solution : \( [1; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="mt-3 p-3 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Conclusion</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = ]-\infty; -4] \cup [-\frac{2}{3}; +\infty[ \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Équations avec valeur absolue -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Équations avec valeur
+                        absolue</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les équations suivantes
+                        dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( |x| = 7 \)</p>
+                    <p>b) \( |x - 4| = 3 \)</p>
+                    <p>c) \( |2x + 1| = 5 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( |3x - 2| = 10 \)</p>
+                    <p>e) \( |x - 2| = |x + 4| \)</p>
+                    <p>f) \( |2x + 3| = |x - 5| \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( |x| = 7 \) → \( x = 7 \) ou
+                        \( x = -7 \). <strong>\( \mathcal{S} = \{-7, 7\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( |x-4| = 3 \) → \( x-4 = 3
+                        \) → \( x=7 \) ou \( x-4 = -3 \) → \( x=1 \). <strong>\( \mathcal{S} = \{1, 7\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( |2x+1| = 5 \) → \( 2x+1 = 5
+                        \) → \( x=2 \) ou \( 2x+1 = -5 \) → \( x=-3 \). <strong>\( \mathcal{S} = \{-3, 2\} \)</strong>
+                    </p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( |3x-2| = 10 \) → \( 3x-2 =
+                        10 \) → \( x=4 \) ou \( 3x-2 = -10 \) → \( x=-\frac{8}{3} \). <strong>\( \mathcal{S} =
+                            \{-\frac{8}{3}, 4\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( |x-2| = |x+4| \) → \( x-2 =
+                        x+4 \) (impossible) ou \( x-2 = -(x+4) \) → \( 2x = -2 \) → \( x=-1 \). <strong>\( \mathcal{S} =
+                            \{-1\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( |2x+3| = |x-5| \) → \( 2x+3
+                        = x-5 \) → \( x=-8 \) ou \( 2x+3 = -(x-5) \) → \( 3x=2 \) → \( x=\frac{2}{3} \). <strong>\(
+                            \mathcal{S} = \{-8, \frac{2}{3}\} \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Inéquations avec valeur absolue -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inéquations avec valeur
+                        absolue</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les inéquations
+                        suivantes dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( |x| \leqslant 4 \)</p>
+                    <p>b) \( |x - 3| < 2 \)</p>
+                            <p>c) \( |x + 1| \geqslant 3 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( |2x - 1| > 5 \)</p>
+                    <p>e) \( |x - 2| \leqslant |x + 1| \)</p>
+                    <p>f) \( |2x + 1| < |x - 4| \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">a) \( |x| \leqslant 4 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( -4 \leqslant x \leqslant 4 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = [-4, 4] \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">b) \( |x-3| < 2 \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">\( -2 < x-3 < 2 \) → \( 1 < x < 5 \)</p>
+                                        <p
+                                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                                            \( \mathcal{S} = ]1, 5[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">c) \( |x+1| \geqslant 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x+1 \leqslant -3 \) ou \( x+1 \geqslant 3 \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x \leqslant -4 \) ou \( x \geqslant 2 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300">
+                            \( \mathcal{S} = ]-\infty; -4] \cup [2; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">d) \( |2x-1| > 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2x-1 < -5 \) ou \( 2x-1> 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2x < -4 \) → \( x < -2 \) ou \( 2x> 6 \) → \( x
+                                > 3 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300">
+                            \( \mathcal{S} = ]-\infty; -2[ \cup ]3; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">e) \( |x-2| \leqslant |x+1| \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Élévation au carré (positif) : \( (x-2)^2
+                            \leqslant (x+1)^2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x^2 - 4x + 4 \leqslant x^2 + 2x + 1 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( -6x \leqslant -3 \) → \( x \geqslant
+                            \frac{1}{2} \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = [\frac{1}{2}; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">f) \( |2x+1| < |x-4| \)</p>
+                                <p class="text-slate-600 dark:text-slate-400">Élévation au carré : \( (2x+1)^2 < (x-4)^2
+                                        \)</p>
+                                        <p class="text-slate-600 dark:text-slate-400">\( 4x^2 + 4x + 1 < x^2 - 8x + 16
+                                                \)</p>
+                                                <p class="text-slate-600 dark:text-slate-400">\( 3x^2 + 12x - 15 < 0 \)
+                                                        → \( x^2 + 4x - 5 < 0 \)</p>
+                                                        <p class="text-slate-600 dark:text-slate-400">\( (x+5)(x-1) < 0
+                                                                \) → \( -5 < x < 1 \)</p>
+                                                                <p
+                                                                    class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                                                                    \( \mathcal{S} = ]-5, 1[ \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Applications -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Applications géométriques
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Utiliser l'interprétation
+                        géométrique pour résoudre.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Exercice 1 :</strong> Trouver tous les réels \( x \) dont la distance à 5 est inférieure ou
+                    égale à 3.</p>
+                <p class="mt-3"><strong>Exercice 2 :</strong> Trouver tous les réels \( x \) dont la distance à −2 est
+                    strictement supérieure à 4.</p>
+                <p class="mt-3"><strong>Exercice 3 :</strong> Déterminer l'ensemble des réels \( x \) tels que \( x \)
+                    soit à une distance de 0 comprise entre 2 et 5 (inclus).</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( |x - 5| \leqslant 3 \) → \( -3 \leqslant x - 5
+                            \leqslant 3 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2 \leqslant x \leqslant 8 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = [2, 8] \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( |x + 2| > 4 \) → \( x + 2 < -4 \) ou \( x + 2>
+                                4 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x < -6 \) ou \( x> 2 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = ]-\infty; -6[ \cup ]2; +\infty[ \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 3</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2 \leqslant |x| \leqslant 5 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( -5 \leqslant x \leqslant -2 \) ou \( 2
+                            \leqslant x \leqslant 5 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( \mathcal{S} = [-5, -2] \cup [2, 5] \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Équation \( |X| = a \)</p>
+                <p class="text-slate-500 dark:text-slate-400">\( X = a \) ou \( X = -a \)<br>avec \( a \geqslant 0 \)
+                </p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Équation \( |X| = |Y| \)</p>
+                <p class="text-slate-500 dark:text-slate-400">\( X = Y \) ou \( X = -Y \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Inéquation \( |X| \leqslant a \)</p>
+                <p class="text-slate-500 dark:text-slate-400">\( -a \leqslant X \leqslant a \)<br>Intervalle fermé</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Inéquation \( |X| \geqslant a \)</p>
+                <p class="text-slate-500 dark:text-slate-400">\( X \leqslant -a \) ou \( X \geqslant a \)<br>Deux
+                    demi-droites</p>
+            </div>
+        </div>
+    </div>
+
+</div>

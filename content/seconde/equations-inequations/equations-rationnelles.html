@@ -1,0 +1,673 @@
+<!-- content/seconde/equations-inequations/equations-rationnelles.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Équations et Inéquations avec Fractions Rationnelles
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Sommes, produits, quotients — Maîtriser la résolution des équations et inéquations fractionnaires.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la résolution d'équations et inéquations avec fractions rationnelles</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir gérer les domaines de définition et les valeurs interdites</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les techniques de réduction au même dénominateur</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : PRÉREQUIS ET RAPPELS                               -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Prérequis et Rappels
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Rappels sur les fractions rationnelles -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Rappels sur les fractions rationnelles
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Une <strong>fraction rationnelle</strong> est le quotient de deux polynômes \( P(x) \) et \( Q(x) \),
+                    avec \( Q(x) \neq 0 \). On la note :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white">
+                            \( F(x) = \dfrac{P(x)}{Q(x)} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Le <strong>domaine de définition</strong> est \( \mathcal{D}_F = \{ x \in \mathbb{R} \mid Q(x) \neq 0 \} \).
+                    Les valeurs qui annulent le dénominateur sont les <strong>valeurs interdites</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( F(x) = \dfrac{2x + 1}{x - 3} \)</p>
+                    <p class="text-slate-600 dark:text-slate-400 mt-2">Domaine : \( \mathcal{D}_F = \mathbb{R} \setminus \{3\} \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Valeur interdite : \( x = 3 \)</p>
+                </div>
+                <div class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-2">⚠️ Règle fondamentale</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Avant toute résolution d'équation ou d'inéquation avec des fractions,
+                        on doit <strong>toujours</strong> déterminer le domaine de définition
+                        et exclure les <strong>valeurs interdites</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Opérations sur les fractions -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Rappels sur les opérations avec les fractions
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">➕ Addition / Soustraction</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{a}{b} + \dfrac{c}{d} = \dfrac{ad + bc}{bd} \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white mt-1">\( \dfrac{a}{b} - \dfrac{c}{d} = \dfrac{ad - bc}{bd} \)</p>
+                    <p class="text-sm text-slate-400 mt-2">On réduit au même dénominateur.</p>
+                </div>
+                <div class="p-5 bg-purple-50 dark:bg-purple-950/20 rounded-2xl border-2 border-purple-200 dark:border-purple-800">
+                    <p class="font-bold text-purple-700 dark:text-purple-300 text-xl mb-2">✖️ Multiplication</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{a}{b} \times \dfrac{c}{d} = \dfrac{ac}{bd} \)</p>
+                    <p class="text-sm text-slate-400 mt-2">On multiplie les numérateurs entre eux et les dénominateurs entre eux.</p>
+                </div>
+                <div class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">➗ Division</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c} = \dfrac{ad}{bc} \)</p>
+                    <p class="text-sm text-slate-400 mt-2">On multiplie par l'inverse de la seconde fraction.</p>
+                </div>
+                <div class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">📐 Simplification</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{a \times k}{b \times k} = \dfrac{a}{b} \)</p>
+                    <p class="text-sm text-slate-400 mt-2">On simplifie par les facteurs communs.</p>
+                </div>
+            </div>
+
+            <div class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">🚨 Attention :</span>
+                On ne peut <strong>jamais</strong> simplifier des termes dans une somme ou une différence.
+                On ne simplifie que des <strong>facteurs</strong> (produits).
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : ÉQUATIONS AVEC FRACTIONS RATIONNELLES              -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Équations avec Fractions Rationnelles
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Méthode générale -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Méthode générale de résolution
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Méthode en 5 étapes</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 — Domaine de définition</p>
+                        <p class="text-slate-600 dark:text-slate-400">Déterminer les valeurs qui annulent les dénominateurs.</p>
+                        <p class="text-sm text-slate-400 mt-1">On note \( \mathcal{D} \) le domaine de définition.</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 — Réduction au même dénominateur</p>
+                        <p class="text-slate-600 dark:text-slate-400">Trouver le dénominateur commun et mettre toutes les fractions sur ce dénominateur.</p>
+                        <p class="text-sm text-slate-400 mt-1">On obtient une équation de la forme \( \dfrac{A(x)}{B(x)} = 0 \).</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 — Équation équivalente</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{A(x)}{B(x)} = 0 \iff A(x) = 0 \) (avec \( B(x) \neq 0 \)).</p>
+                        <p class="text-sm text-slate-400 mt-1">On résout \( A(x) = 0 \).</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4 — Vérification</p>
+                        <p class="text-slate-600 dark:text-slate-400">Vérifier que les solutions trouvées appartiennent au domaine de définition.</p>
+                        <p class="text-sm text-slate-400 mt-1">Rejeter les solutions qui annulent le dénominateur.</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 5 — Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">Donner l'ensemble solution \( \mathcal{S} \).</p>
+                        <p class="text-sm text-slate-400 mt-1">Ne contenant que les solutions validées.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-5 bg-rose-50 dark:bg-rose-950/20 rounded-2xl border-2 border-rose-200 dark:border-rose-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-rose-600 dark:text-rose-400 text-lg">⚠️ Règle d'or :</span>
+                On ne peut <strong>jamais</strong> multiplier les deux membres d'une équation par une expression
+                qui contient l'inconnue sans <strong>vérifier</strong> que cette expression n'est pas nulle.
+                C'est pour cela qu'on commence par déterminer le domaine de définition.
+            </div>
+        </div>
+
+        <!-- 2.2 Cas particuliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Cas particuliers d'équations fractionnaires
+            </h3>
+
+            <!-- Cas 1 : Équation de la forme A/B = 0 -->
+            <div class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">Cas 1 : \( \dfrac{A(x)}{B(x)} = 0 \)</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Une fraction est nulle si et seulement si son <strong>numérateur</strong> est nul
+                    et son <strong>dénominateur</strong> est non nul.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-blue-200 dark:border-blue-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \dfrac{A(x)}{B(x)} = 0 \iff \begin{cases} A(x) = 0 \\ B(x) \neq 0 \end{cases} \)
+                        </p>
+                    </div>
+                </div>
+                <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                    <p class="font-bold text-[#1E293B] dark:text-white">📝 Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x - 3}{x + 2} = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq -2 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x - 3 = 0 \) → \( x = 3 \) (valide car \( 3 \neq -2 \))</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white font-bold text-blue-700 dark:text-blue-300">\( \mathcal{S} = \{3\} \)</p>
+                </div>
+            </div>
+
+            <!-- Cas 2 : Équation de la forme A/B = C/D -->
+            <div class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-5">
+                <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-4">Cas 2 : \( \dfrac{A(x)}{B(x)} = \dfrac{C(x)}{D(x)} \)</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    On utilise le <strong>produit en croix</strong> : \( A(x)D(x) = B(x)C(x) \).
+                </p>
+                <div class="flex justify-center my-4">
+                    <div class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \dfrac{A}{B} = \dfrac{C}{D} \iff A \times D = B \times C \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">Avec \( B \neq 0 \) et \( D \neq 0 \).</p>
+                <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 mt-4">
+                    <p class="font-bold text-[#1E293B] dark:text-white">📝 Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x + 1}{x - 2} = \dfrac{3}{x + 1} \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 2 \) et \( x \neq -1 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Produit en croix : \( (x+1)(x+1) = 3(x-2) \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x^2 + 2x + 1 = 3x - 6 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( x^2 - x + 7 = 0 \) → \( \Delta = 1 - 28 = -27 < 0 \)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = \varnothing \)</p>
+                </div>
+            </div>
+
+            <!-- Cas 3 : Équation avec somme de fractions -->
+            <div class="p-6 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">Cas 3 : \( \dfrac{A(x)}{B(x)} + \dfrac{C(x)}{D(x)} = 0 \)</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    On réduit au même dénominateur, puis on résout \( \dfrac{A(x)D(x) + B(x)C(x)}{B(x)D(x)} = 0 \).
+                </p>
+                <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700 mt-4">
+                    <p class="font-bold text-[#1E293B] dark:text-white">📝 Exemple</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{2}{x} + \dfrac{3}{x-1} = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 0 \) et \( x \neq 1 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \dfrac{2(x-1) + 3x}{x(x-1)} = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( \dfrac{2x - 2 + 3x}{x(x-1)} = 0 \) → \( \dfrac{5x - 2}{x(x-1)} = 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">\( 5x - 2 = 0 \) → \( x = \dfrac{2}{5} \) (valide)</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300">\( \mathcal{S} = \left\{\dfrac{2}{5}\right\} \)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.3 Exemples détaillés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.3 Exemples détaillés pas à pas
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 1</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x}{x-2} = \dfrac{3}{x+1} \)</p>
+                    <div class="mt-2 space-y-1 text-slate-600 dark:text-slate-400 text-sm">
+                        <p><strong>Étape 1 :</strong> Domaine \( x \neq 2, -1 \)</p>
+                        <p><strong>Étape 2 :</strong> Produit en croix</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x(x+1) = 3(x-2) \)</p>
+                        <p><strong>Étape 3 :</strong> Développement</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 + x = 3x - 6 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 2x + 6 = 0 \)</p>
+                        <p><strong>Étape 4 :</strong> Discriminant</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( \Delta = 4 - 24 = -20 < 0 \)</p>
+                        <p><strong>Conclusion :</strong> Pas de solution réelle.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = \varnothing \)</p>
+                    </div>
+                </div>
+                <div class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">✅ Exemple 2</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{2x-1}{x+3} = \dfrac{x}{x-1} \)</p>
+                    <div class="mt-2 space-y-1 text-slate-600 dark:text-slate-400 text-sm">
+                        <p><strong>Étape 1 :</strong> Domaine \( x \neq -3, 1 \)</p>
+                        <p><strong>Étape 2 :</strong> Produit en croix</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( (2x-1)(x-1) = x(x+3) \)</p>
+                        <p><strong>Étape 3 :</strong> Développement</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x^2 - 2x - x + 1 = x^2 + 3x \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x^2 - 3x + 1 = x^2 + 3x \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 6x + 1 = 0 \)</p>
+                        <p><strong>Étape 4 :</strong> Discriminant</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( \Delta = 36 - 4 = 32 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x = \dfrac{6 \pm 4\sqrt{2}}{2} = 3 \pm 2\sqrt{2} \)</p>
+                        <p><strong>Conclusion :</strong> Les deux solutions sont valides.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = \{3 - 2\sqrt{2}, 3 + 2\sqrt{2}\} \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : INÉQUATIONS AVEC FRACTIONS RATIONNELLES            -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Inéquations avec Fractions Rationnelles
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 3.1 Méthode générale -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Méthode générale de résolution
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">📐 Méthode en 5 étapes</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 — Domaine de définition</p>
+                        <p class="text-slate-600 dark:text-slate-400">Déterminer les valeurs interdites (dénominateurs nuls).</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 — Tout à gauche</p>
+                        <p class="text-slate-600 dark:text-slate-400">Ramener tous les termes dans le membre de gauche.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">\( \dfrac{A(x)}{B(x)} \leqslant 0 \)</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 — Réduction au même dénominateur</p>
+                        <p class="text-slate-600 dark:text-slate-400">Mettre toutes les fractions sur un même dénominateur.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-sm mt-1">\( \dfrac{P(x)}{Q(x)} \leqslant 0 \)</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4 — Tableau de signes</p>
+                        <p class="text-slate-600 dark:text-slate-400">Étudier le signe du quotient \( \dfrac{P(x)}{Q(x)} \).</p>
+                        <p class="text-sm text-slate-400 mt-1">Ne pas oublier les valeurs interdites !</p>
+                    </div>
+                    <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 5 — Conclusion</p>
+                        <p class="text-slate-600 dark:text-slate-400">Lire les intervalles où le quotient a le signe désiré.</p>
+                        <p class="text-sm text-slate-400 mt-1">Exclure les valeurs interdites.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">🚨 Règle cruciale :</span>
+                Pour une inéquation avec quotient, on <strong>ne multiplie jamais</strong> par le dénominateur
+                (qui peut être négatif) pour résoudre. On utilise <strong>toujours</strong> un tableau de signes.
+            </div>
+        </div>
+
+        <!-- 3.2 Règle des signes d'un quotient -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Règle des signes d'un quotient
+            </h3>
+
+            <div class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Signe d'un quotient</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Le signe d'un quotient \( \dfrac{P(x)}{Q(x)} \) est le même que celui du <strong>produit</strong>
+                    \( P(x) \times Q(x) \), mais les valeurs où \( Q(x) = 0 \) sont <strong>interdites</strong>.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-blue-200 dark:border-blue-700 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \text{signe}\left(\dfrac{P}{Q}\right) = \text{signe}(P \times Q) \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Les valeurs où \( Q(x) = 0 \) sont des <strong>doubles barres</strong> dans le tableau de signes.
+                </p>
+            </div>
+
+            <div class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4">
+                    Résoudre \( \dfrac{x - 2}{x + 1} \geqslant 0 \)
+                </p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 1 :</strong> Domaine : \( x \neq -1 \)</p>
+                        <p><strong>Étape 2 :</strong> Racines : numérateur \( x = 2 \), dénominateur \( x = -1 \) (interdit)</p>
+                        <p><strong>Étape 3 :</strong> Tableau de signes :</p>
+                        <div class="overflow-x-auto mt-2">
+                            <table class="w-full text-base border-collapse">
+                                <thead>
+                                    <tr class="bg-amber-100 dark:bg-amber-900/30">
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( x \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -\infty \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( -1 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( 2 \)</th>
+                                        <th class="p-2 border border-amber-200 dark:border-amber-700">\( +\infty \)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( x-2 \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">-</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">-</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">+</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( x+1 \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600">-</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0 ⚠️</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">+</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600">+</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 font-bold">\( \dfrac{x-2}{x+1} \)</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">+</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600 font-bold">∥</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-rose-600 font-bold">-</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center">0</td>
+                                        <td class="p-2 border border-amber-200 dark:border-amber-700 text-center text-emerald-600 font-bold">+</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><strong>Étape 4 :</strong> On cherche \( \geqslant 0 \) (positif ou nul).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 mt-2">\( \mathcal{S} = ]-\infty; -1[ \cup [2; +\infty[ \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.3 Cas particuliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Cas particuliers d'inéquations fractionnaires
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">Cas 1 : \( \dfrac{A}{B} \leqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">On étudie le signe du quotient.</p>
+                    <p class="text-sm text-slate-400 mt-2">Les solutions sont les intervalles où le quotient est négatif ou nul.</p>
+                </div>
+                <div class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 2 : \( \dfrac{A}{B} \geqslant 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">On étudie le signe du quotient.</p>
+                    <p class="text-sm text-slate-400 mt-2">Les solutions sont les intervalles où le quotient est positif ou nul.</p>
+                </div>
+                <div class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">Cas 3 : \( \dfrac{A}{B} < 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">On étudie le signe du quotient.</p>
+                    <p class="text-sm text-slate-400 mt-2">Les solutions sont les intervalles où le quotient est strictement négatif.</p>
+                </div>
+                <div class="p-5 bg-rose-50 dark:bg-rose-950/20 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-2">Cas 4 : \( \dfrac{A}{B} > 0 \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">On étudie le signe du quotient.</p>
+                    <p class="text-sm text-slate-400 mt-2">Les solutions sont les intervalles où le quotient est strictement positif.</p>
+                </div>
+            </div>
+
+            <div class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Attention :</span>
+                Pour les inégalités strictes (\( < \) et \( > \)), les valeurs où le numérateur s'annule
+                sont <strong>exclues</strong> des solutions. Pour les inégalités larges (\( \leqslant \) et \( \geqslant \)),
+                elles sont <strong>incluses</strong> (sauf si elles sont interdites).
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Équations fractionnaires -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD 1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Équations fractionnaires</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les équations suivantes dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( \dfrac{2x - 1}{x + 3} = 0 \)</p>
+                    <p>b) \( \dfrac{x}{x - 2} = \dfrac{3}{x + 1} \)</p>
+                    <p>c) \( \dfrac{2x + 1}{x - 1} = \dfrac{x}{x + 2} \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( \dfrac{1}{x} + \dfrac{2}{x - 1} = 0 \)</p>
+                    <p>e) \( \dfrac{3}{x + 2} = \dfrac{1}{x - 3} \)</p>
+                    <p>f) \( \dfrac{2x}{x^2 - 1} = \dfrac{1}{x + 1} \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher le corrigé</span>
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼ Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \dfrac{2x-1}{x+3}=0 \) → \( x \neq -3 \), \( 2x-1=0 \) → \( x=\frac{1}{2} \). <strong>\( \mathcal{S} = \{\frac{1}{2}\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \dfrac{x}{x-2} = \dfrac{3}{x+1} \) → \( x \neq 2, -1 \). Produit en croix : \( x(x+1)=3(x-2) \) → \( x^2+x=3x-6 \) → \( x^2-2x+6=0 \). \( \Delta = 4-24=-20<0 \). <strong>\( \mathcal{S} = \varnothing \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \dfrac{2x+1}{x-1} = \dfrac{x}{x+2} \) → \( x \neq 1, -2 \). \( (2x+1)(x+2)=x(x-1) \) → \( 2x^2+5x+2=x^2-x \) → \( x^2+6x+2=0 \). \( \Delta = 36-8=28 \), \( x = -3 \pm \sqrt{7} \). <strong>\( \mathcal{S} = \{-3-\sqrt{7}, -3+\sqrt{7}\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \dfrac{1}{x} + \dfrac{2}{x-1}=0 \) → \( x \neq 0, 1 \). \( \dfrac{x-1+2x}{x(x-1)}=0 \) → \( \dfrac{3x-1}{x(x-1)}=0 \) → \( x=\frac{1}{3} \). <strong>\( \mathcal{S} = \{\frac{1}{3}\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \dfrac{3}{x+2} = \dfrac{1}{x-3} \) → \( x \neq -2, 3 \). \( 3(x-3)=x+2 \) → \( 3x-9=x+2 \) → \( 2x=11 \) → \( x=\frac{11}{2} \). <strong>\( \mathcal{S} = \{\frac{11}{2}\} \)</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( \dfrac{2x}{x^2-1} = \dfrac{1}{x+1} \) → \( x \neq \pm 1 \). \( 2x(x+1)=x^2-1 \) → \( 2x^2+2x=x^2-1 \) → \( x^2+2x+1=0 \) → \( (x+1)^2=0 \) → \( x=-1 \) (interdit). <strong>\( \mathcal{S} = \varnothing \)</strong></p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Inéquations fractionnaires -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD 2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inéquations fractionnaires</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les inéquations suivantes dans \( \mathbb{R} \).</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( \dfrac{x - 2}{x + 3} \geqslant 0 \)</p>
+                    <p>b) \( \dfrac{2x + 1}{x - 4} < 0 \)</p>
+                    <p>c) \( \dfrac{x}{x - 1} \leqslant 2 \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( \dfrac{3x - 1}{x + 2} > 0 \)</p>
+                    <p>e) \( \dfrac{x^2 - 4}{x - 1} \leqslant 0 \)</p>
+                    <p>f) \( \dfrac{1}{x} + \dfrac{1}{x - 1} \geqslant 0 \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher le corrigé</span>
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼ Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">a) \( \dfrac{x-2}{x+3} \geqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq -3 \). Racines : \( x=2 \), \( x=-3 \) (interdit).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; -3[ \cup [2; +\infty[ \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]-\infty; -3[ \cup [2; +\infty[ \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">b) \( \dfrac{2x+1}{x-4} < 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 4 \). Racines : \( x=-\frac{1}{2} \), \( x=4 \) (interdit).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\frac{1}{2}; 4[ \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]-\frac{1}{2}; 4[ \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">c) \( \dfrac{x}{x-1} \leqslant 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x}{x-1} - 2 \leqslant 0 \) → \( \dfrac{x - 2(x-1)}{x-1} \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{-x+2}{x-1} \leqslant 0 \) → \( \dfrac{2-x}{x-1} \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 1 \). Racines : \( x=2 \), \( x=1 \) (interdit).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; 1[ \cup [2; +\infty[ \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]-\infty; 1[ \cup [2; +\infty[ \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">d) \( \dfrac{3x-1}{x+2} > 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq -2 \). Racines : \( x=\frac{1}{3} \), \( x=-2 \) (interdit).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; -2[ \cup ]\frac{1}{3}; +\infty[ \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]-\infty; -2[ \cup ]\frac{1}{3}; +\infty[ \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">e) \( \dfrac{x^2-4}{x-1} \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{(x-2)(x+2)}{x-1} \leqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 1 \). Racines : \( -2, 1, 2 \).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]-\infty; -2] \cup ]1; 2] \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]-\infty; -2] \cup ]1; 2] \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">f) \( \dfrac{1}{x} + \dfrac{1}{x-1} \geqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x-1+x}{x(x-1)} \geqslant 0 \) → \( \dfrac{2x-1}{x(x-1)} \geqslant 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( x \neq 0, 1 \). Racines : \( 0, \frac{1}{2}, 1 \).</p>
+                        <p class="text-slate-600 dark:text-slate-400">Tableau de signes → \( x \in ]0; \frac{1}{2}] \cup ]1; +\infty[ \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]0; \frac{1}{2}] \cup ]1; +\infty[ \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Problèmes -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD 3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Problèmes avec fractions</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Résoudre les problèmes suivants.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p><strong>Problème 1 :</strong> Trouver un nombre tel que la somme de son inverse et de l'inverse de son successeur soit égale à \( \frac{3}{2} \).</p>
+                <p class="mt-3"><strong>Problème 2 :</strong> Pour quelles valeurs de \( x \) la fraction \( \dfrac{x+1}{x-2} \) est-elle supérieure à \( 1 \) ?</p>
+                <p class="mt-3"><strong>Problème 3 :</strong> Un réservoir est rempli par deux robinets. Le premier met \( x \) heures, le second \( x+2 \) heures. À eux deux, ils mettent \( \frac{12}{5} \) heures. Quelle est la durée de chaque robinet ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher le corrigé</span>
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼ Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-4">
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">Soit \( x \) le nombre. Son inverse est \( \frac{1}{x} \), l'inverse de son successeur est \( \frac{1}{x+1} \).</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{1}{x} + \dfrac{1}{x+1} = \dfrac{3}{2} \) → \( x \neq 0, -1 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{2x+1}{x(x+1)} = \dfrac{3}{2} \) → \( 2(2x+1) = 3x(x+1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 4x+2 = 3x^2 + 3x \) → \( 3x^2 - x - 2 = 0 \) → \( (3x+2)(x-1) = 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x = 1 \) ou \( x = -\frac{2}{3} \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = \{-\frac{2}{3}, 1\} \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x+1}{x-2} > 1 \) → \( \dfrac{x+1}{x-2} - 1 > 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x+1 - (x-2)}{x-2} > 0 \) → \( \dfrac{3}{x-2} > 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x-2 > 0 \) → \( x > 2 \)</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( \mathcal{S} = ]2; +\infty[ \)</p>
+                    </div>
+                    <div class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Problème 3</p>
+                        <p class="text-slate-600 dark:text-slate-400">Le premier robinet remplit \( \frac{1}{x} \) du réservoir par heure, le second \( \frac{1}{x+2} \).</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{1}{x} + \dfrac{1}{x+2} = \dfrac{5}{12} \) → \( x \neq 0, -2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{2x+2}{x(x+2)} = \dfrac{5}{12} \) → \( 12(2x+2) = 5x(x+2) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 24x+24 = 5x^2 + 10x \) → \( 5x^2 - 14x - 24 = 0 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \Delta = 196 + 480 = 676 = 26^2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x = \dfrac{14 \pm 26}{10} \) → \( x = 4 \) ou \( x = -\frac{6}{5} \) (rejeté)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Premier robinet : 4 heures, second : 6 heures.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">\( x = 4 \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Domaine</p>
+                <p class="text-slate-500 dark:text-slate-400">Toujours commencer par<br>les valeurs interdites</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Équation</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \dfrac{A}{B}=0 \)<br>\( \iff A=0 \) et \( B\neq 0 \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Inéquation</p>
+                <p class="text-slate-500 dark:text-slate-400">Tableau de signes<br>Ne pas multiplier par le dénominateur</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Produit en croix</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \dfrac{A}{B} = \dfrac{C}{D} \)<br>\( \iff AD = BC \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

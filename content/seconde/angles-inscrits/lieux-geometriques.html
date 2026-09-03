@@ -1,0 +1,871 @@
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Lieux Géométriques
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            L'ensemble des points vérifiant une propriété géométrique.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Géométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Lieu</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de lieu géométrique</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Déterminer le lieu des points M tels que \( \widehat{AMB} = \theta \)</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les constructions géométriques associées</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : HISTOIRE ET DÉFINITIONS                            -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Histoire et définitions
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 1.1 Histoire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-amber-200 dark:border-amber-800">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Histoire des lieux géométriques
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <p>
+                        La notion de <strong>lieu géométrique</strong> remonte à l'Antiquité grecque.
+                        <strong>Platon</strong> (427-347 av. J.-C.) fut l'un des premiers à utiliser cette notion dans
+                        ses dialogues philosophiques pour décrire des ensembles de points.
+                    </p>
+                    <p>
+                        Mais c'est <strong>Apollonius de Perga</strong> (vers 262-190 av. J.-C.) qui a véritablement
+                        fondé la théorie des lieux géométriques dans son traité <em>"Les Coniques"</em>. Il y étudie
+                        systématiquement les ensembles de points vérifiant des propriétés comme :
+                    </p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>L'<strong>égalité de distances</strong> à un ou plusieurs points</li>
+                        <li>L'<strong>angle constant</strong> sous lequel on voit un segment</li>
+                        <li>Les <strong>rapports de distances</strong> constants</li>
+                    </ul>
+                    <p>
+                        Le théorème de l'<strong>arc capable</strong>, que nous allons étudier, est l'un des plus beaux
+                        exemples de lieu géométrique. Il fut démontré par <strong>Euclide</strong> dans ses
+                        <em>"Éléments"</em> et reste aujourd'hui un outil fondamental en géométrie.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Définition d'un lieu géométrique
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un <strong>lieu géométrique</strong> est l'ensemble de tous les points qui satisfont une
+                    <strong>même propriété</strong> géométrique.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-lg font-mono text-[#1E293B] dark:text-white">
+                            \( \mathcal{L} = \{ M \mid \text{propriété}(M) \} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Le cercle est le lieu des points équidistants d'un point fixe.
+                    </p>
+                    <p class="text-sm font-mono text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( \mathcal{C} = \{ M \mid OM = R \} \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        La médiatrice est le lieu des points équidistants de deux points.
+                    </p>
+                    <p class="text-sm font-mono text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( \mathcal{M} = \{ M \mid MA = MB \} \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        La bissectrice est le lieu des points équidistants de deux droites.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Objectif</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Nous allons déterminer le lieu des points \( M \) tels que l'angle \( \widehat{AMB} \) soit
+                        constant.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Figure introductive -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 1 : Lieu des points M tels que AMB = 60°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0.5,"y":2.958},{"label":"N","x":-1.5,"y":2.598}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"60°","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"60°","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Tous les points \( M \) sur l'arc \( \overset{\frown}{AB} \) (en vert) voient le segment \( [AB] \)
+                    sous le même angle \( 60^\circ \).
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : ÉTUDE PRÉLIMINAIRE                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Étude préliminaire
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 2.1 Cas où AB est perpendiculaire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Cas particulier : \( \theta = 90^\circ \)
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">📐 Théorème de Thalès</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( \theta = 90^\circ \), alors \( M \) se trouve sur le <strong>cercle de diamètre \( [AB]
+                            \)</strong>.
+                    </p>
+                    <p class="text-sm font-mono text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( \widehat{AMB} = 90^\circ \iff M \in \mathcal{C}_{AB} \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Démonstration</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( \widehat{AMB} = 90^\circ \), alors le triangle \( AMB \) est rectangle en \( M \).
+                        D'après le théorème de Thalès, \( M \) appartient au cercle de diamètre \( [AB] \).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 2 : Demi-cercle -->
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 2 : Lieu pour θ = 90° (cercle de diamètre AB)"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"M","x":0,"y":3},{"label":"N","x":-2,"y":-2.236}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#1E293B","dashed":true}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"90°","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"90°","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Pour \( \theta = 90^\circ \), le lieu de \( M \) est le <strong>cercle de diamètre \( [AB]
+                        \)</strong> (théorème de Thalès).
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Cas où AB n'est pas perpendiculaire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Cas général : \( \theta \neq 90^\circ \)
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">📐 Théorème de l'arc capable</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Si \( \theta \neq 90^\circ \), alors \( M \) se trouve sur un <strong>arc de cercle</strong>
+                        passant par \( A \) et \( B \).
+                    </p>
+                    <p class="text-sm font-mono text-emerald-700 dark:text-emerald-300 mt-2">
+                        \( \widehat{AMB} = \theta \iff M \in \text{arc}(A,B) \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Il existe <strong>deux arcs</strong> symétriques par rapport à \( (AB) \) qui conviennent.
+                        Le lieu complet est donc l'<strong>union de deux arcs de cercle</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 3 : Arc capable -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 3 : Arc capable pour θ = 60°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0.5,"y":2.958},{"label":"N","x":-0.5,"y":-2.958}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"},{"from":"N","to":"A","color":"#3B82F6"},{"from":"N","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"60°","color":"#EF4444"},{"vertex":"N","from":"A","to":"B","label":"60°","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Pour \( \theta = 60^\circ \), le lieu de \( M \) est l'<strong>arc de cercle</strong> passant par \(
+                    A \) et \( B \). Les points \( M \) et \( N \) sont sur le même arc.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : DÉTERMINATION DU LIEU                              -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Détermination du lieu des points M tels que \( \widehat{AMB} = \theta \)
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 3.1 Propriétés -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Propriétés fondamentales
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Le lieu est un <strong>arc de cercle</strong> passant par \( A \) et \( B \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        L'<strong>angle au centre</strong> correspondant vaut \( 2\theta \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Il existe <strong>deux arcs</strong> symétriques par rapport à \( (AB) \).
+                    </p>
+                </div>
+            </div>
+
+            <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème de l'arc
+                    capable</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    Le lieu des points \( M \) tels que \( \widehat{AMB} = \theta \) est l'<strong>arc de
+                        cercle</strong>
+                    passant par \( A \) et \( B \) dont l'angle au centre vaut \( 2\theta \).
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                        <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                            \( \mathcal{L} = \{ M \mid \widehat{AMB} = \theta \} = \text{arc}(A,B) \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.2 Démonstration -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Démonstration du théorème
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+                    <p><strong>1. Sens direct :</strong> Si \( M \) est sur l'arc de cercle passant par \( A \) et \( B
+                        \), alors d'après le théorème de l'angle inscrit, \( \widehat{AMB} = \frac{1}{2}\widehat{AOB} =
+                        \theta \).</p>
+                    <p><strong>2. Réciproque :</strong> Si \( \widehat{AMB} = \theta \), alors l'angle au centre \(
+                        \widehat{AOB} = 2\theta \). Le point \( M \) appartient donc au cercle de centre \( O \) passant
+                        par \( A \) et \( B \).</p>
+                    <p><strong>3. Conclusion :</strong> Le lieu de \( M \) est exactement l'arc de cercle passant par \(
+                        A \) et \( B \).</p>
+                </div>
+            </div>
+
+            <!-- Figure 4 : Démonstration -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 4 : Démonstration du théorème de l'arc capable"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0.5,"y":2.958}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"O","to":"A","color":"#3B82F6","vector":true},{"from":"O","to":"B","color":"#3B82F6","vector":true}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"θ","color":"#EF4444"},{"vertex":"O","from":"A","to":"B","label":"2θ","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \widehat{AMB} = \theta \) (rouge) et \( \widehat{AOB} = 2\theta \) (bleu). La relation \(
+                    \widehat{AMB} = \frac{1}{2}\widehat{AOB} \) est vérifiée.
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.3 Cas particuliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Cas particuliers
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 θ = 90°</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Le cercle de diamètre \( [AB] \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 θ = 60°</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Un arc de cercle dont l'angle au centre vaut 120°.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 θ = 30°</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Un arc de cercle dont l'angle au centre vaut 60°.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : CONSTRUCTION                                       -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Construction de l'arc capable
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 4.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.1 Principe de la construction
+            </h3>
+
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
+                Pour construire l'arc capable d'angle \( \theta \) passant par \( A \) et \( B \), il faut déterminer le
+                <strong>centre \( O \)</strong> du cercle.
+            </p>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">💡 Idée clé</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Le centre \( O \) est le point d'intersection de la <strong>médiatrice</strong> de \( [AB] \) et
+                    d'une <strong>droite faisant un angle \( 90^\circ - \theta \)</strong> avec \( (AB) \).
+                </p>
+            </div>
+        </div>
+
+        <!-- 4.2 Étapes -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.2 Construction en 5 étapes
+            </h3>
+
+            <div class="space-y-6">
+
+                <!-- Étape 1 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div class="flex items-start gap-4 mb-3">
+                        <span
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#1E293B] dark:text-white">Tracer le segment \( [AB] \)
+                            </h4>
+                            <p class="text-base text-slate-600 dark:text-slate-300">
+                                Commencer par tracer le segment \( [AB] \) dont on veut déterminer l'arc capable.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Figure étape 1 -->
+                    <div class="mt-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                        <div data-component="CircleFigure" data-title="Étape 1 : Tracer [AB]"
+                            data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                            data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0}]'
+                            data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]' data-width="500"
+                            data-height="200"></div>
+                    </div>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div class="flex items-start gap-4 mb-3">
+                        <span
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#1E293B] dark:text-white">Tracer la médiatrice de \( [AB]
+                                \)</h4>
+                            <p class="text-base text-slate-600 dark:text-slate-300">
+                                Construire la médiatrice de \( [AB] \). Le centre \( O \) se trouvera sur cette droite.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Figure étape 2 -->
+                    <div class="mt-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                        <div data-component="CircleFigure" data-title="Étape 2 : Médiatrice de [AB]"
+                            data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                            data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0}]'
+                            data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"0","to":"4","color":"#EF4444","dashed":true},{"from":"0","to":"-4","color":"#EF4444","dashed":true}]'
+                            data-width="500" data-height="300"></div>
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div class="flex items-start gap-4 mb-3">
+                        <span
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#1E293B] dark:text-white">Construire l'angle \( 90^\circ
+                                - \theta \)</h4>
+                            <p class="text-base text-slate-600 dark:text-slate-300">
+                                Tracer une droite passant par \( A \) faisant un angle \( 90^\circ - \theta \) avec \(
+                                (AB) \).
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Figure étape 3 -->
+                    <div class="mt-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                        <div data-component="CircleFigure" data-title="Étape 3 : Angle 90° - θ"
+                            data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                            data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"_T","x":0.5,"y":3.5}]'
+                            data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"A","to":"_T","color":"#10B981"}]'
+                            data-angles='[{"vertex":"A","from":"B","to":"_T","label":"90°-θ","color":"#EF4444"}]'
+                            data-width="500" data-height="300"></div>
+                    </div>
+                </div>
+
+                <!-- Étape 4 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div class="flex items-start gap-4 mb-3">
+                        <span
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#1E293B] dark:text-white">Déterminer le centre \( O \)
+                            </h4>
+                            <p class="text-base text-slate-600 dark:text-slate-300">
+                                Le centre \( O \) est l'intersection de la médiatrice avec la droite construite à
+                                l'étape 3.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Figure étape 4 -->
+                    <div class="mt-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                        <div data-component="CircleFigure" data-title="Étape 4 : Centre O"
+                            data-center='{"x":0,"y":0,"label":"O"}' data-radius="0"
+                            data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"_T","x":0.5,"y":3.5}]'
+                            data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"A","to":"_T","color":"#10B981"},{"from":"0","to":"4","color":"#EF4444","dashed":true},{"from":"0","to":"-4","color":"#EF4444","dashed":true}]'
+                            data-width="500" data-height="350"></div>
+                    </div>
+                </div>
+
+                <!-- Étape 5 -->
+                <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <div class="flex items-start gap-4 mb-3">
+                        <span
+                            class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-[#1E293B] dark:text-white">Tracer l'arc de cercle</h4>
+                            <p class="text-base text-slate-600 dark:text-slate-300">
+                                Tracer le cercle de centre \( O \) passant par \( A \) et \( B \). L'arc capable est
+                                l'arc qui ne contient pas \( O \).
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Figure étape 5 -->
+                    <div class="mt-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                        <div data-component="CircleFigure" data-title="Étape 5 : Arc capable final"
+                            data-center='{"x":0,"y":0,"label":"O"}' data-radius="3.16"
+                            data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"M","x":0,"y":3.16}]'
+                            data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                            data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                            data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                            data-angles='[{"vertex":"M","from":"A","to":"B","label":"θ","color":"#EF4444"}]'
+                            data-width="500" data-height="450"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 5 : EXERCICES                                          -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
+        Exercices d'application
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Détermination du lieu</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Déterminer le lieu des points \(
+                        M \) tels que \( \widehat{AMB} = 45^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Quel est l'angle au centre correspondant ?</p>
+                <p>b) Construire l'arc capable.</p>
+                <p>c) Quel est le lieu complet ?</p>
+            </div>
+
+            <!-- Figure exercice 1 -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                <div data-component="CircleFigure" data-title="Exercice 1 : θ = 45°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.121,"y":-2.121},{"label":"B","x":2.121,"y":-2.121},{"label":"M","x":0,"y":2.121}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"45°","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> L'angle au centre est \( 2
+                        \times 45^\circ = \boldsymbol{90^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Le centre \( O \) est à
+                        l'intersection de la médiatrice et d'une droite à \( 45^\circ \) de \( (AB) \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Le lieu complet est
+                        l'<strong>union de deux arcs</strong> de cercle symétriques par rapport à \( (AB) \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Construction d'un arc
+                        capable</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Construire l'arc capable d'angle
+                        \( 30^\circ \) passant par \( A \) et \( B \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Quelle est la valeur de l'angle au centre ?</p>
+                <p>b) À quelle distance de \( [AB] \) se trouve le centre ?</p>
+                <p>c) Tracer l'arc capable.</p>
+            </div>
+
+            <!-- Figure exercice 2 -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                <div data-component="CircleFigure" data-title="Exercice 2 : θ = 30°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0,"y":1.5}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"30°","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> L'angle au centre est \( 2
+                        \times 30^\circ = \boldsymbol{60^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Le centre \( O \) est à la
+                        distance \( R = \frac{AB}{2\sin(30^\circ)} = AB \) de \( A \) et \( B \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> L'arc capable est l'arc de
+                        cercle de centre \( O \) passant par \( A \) et \( B \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Propriété de l'arc capable
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( \mathcal{L} \) le lieu
+                        des points \( M \) tels que \( \widehat{AMB} = 120^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Quel est l'angle au centre correspondant ?</p>
+                <p>b) Le point \( M \) peut-il être entre \( A \) et \( B \) ? Justifier.</p>
+                <p>c) Quelle est la forme du lieu ?</p>
+            </div>
+
+            <!-- Figure exercice 3 -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                <div data-component="CircleFigure" data-title="Exercice 3 : θ = 120°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-1.5,"y":2.598},{"label":"B","x":1.5,"y":2.598},{"label":"M","x":0,"y":-2.598}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"120°","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> L'angle au centre est \( 2
+                        \times 120^\circ = \boldsymbol{240^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Non, car \( M \) doit voir \(
+                        [AB] \) sous un angle obtus. Il se trouve sur le <strong>grand arc</strong>.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Le lieu est un <strong>grand
+                            arc</strong> de cercle (plus de 180°).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse et application
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( A \) et \( B \) deux
+                        points fixes. Construire le lieu des points \( M \) tels que \( \widehat{AMB} = 60^\circ \) et
+                        \( MA = MB \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Que représente la condition \( MA = MB \) ?</p>
+                <p>b) Déterminer l'intersection du lieu avec la condition.</p>
+                <p>c) Quels sont les points solutions ?</p>
+            </div>
+
+            <!-- Figure exercice 4 -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                <div data-component="CircleFigure" data-title="Exercice 4 : θ = 60° et MA = MB"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-2.598,"y":-1.5},{"label":"B","x":2.598,"y":-1.5},{"label":"M","x":0,"y":1.5}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"0","to":"4","color":"#8B5CF6","dashed":true},{"from":"0","to":"-4","color":"#8B5CF6","dashed":true}]'
+                    data-highlighted-arcs='[{"from":"A","to":"B","color":"#10B981"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"60°","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( MA = MB \) signifie que \(
+                        M \) est sur la <strong>médiatrice</strong> de \( [AB] \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> L'intersection de l'arc
+                        capable avec la médiatrice donne <strong>deux points</strong> symétriques.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Les points solutions sont les
+                        deux points d'intersection de l'arc capable avec la médiatrice.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Problème ouvert</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Un point \( M \) se déplace de
+                        telle sorte que \( \widehat{AMB} = 90^\circ \). Quel est son lieu géométrique ?</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Reconnaître le théorème connu.</p>
+                <p>b) Décrire le lieu.</p>
+                <p>c) Que se passe-t-il si \( M \) se déplace sur le cercle ?</p>
+            </div>
+
+            <!-- Figure exercice 5 -->
+            <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl">
+                <div data-component="CircleFigure" data-title="Exercice 5 : θ = 90°"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-3,"y":0},{"label":"B","x":3,"y":0},{"label":"M","x":0,"y":3}]'
+                    data-chords='[{"from":"M","to":"A","color":"#EF4444"},{"from":"M","to":"B","color":"#EF4444"}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"M","from":"A","to":"B","label":"90°","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> C'est le <strong>théorème de
+                            Thalès</strong> dans le cercle.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Le lieu est le <strong>cercle
+                            de diamètre \( [AB] \)</strong>.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Si \( M \) se déplace sur le
+                        cercle, l'angle \( \widehat{AMB} \) reste toujours un angle droit.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Arc capable</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Lieu des points M tels que AMB = θ</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Angle au centre</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \widehat{AOB} = 2\theta \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Cas θ = 90°</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Cercle de diamètre AB</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Construction</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Médiatrice + angle 90°-θ</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Deux arcs</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Symétriques par rapport à (AB)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Théorème de Thalès</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Cas particulier de l'arc capable</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Centre O</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Sur la médiatrice de [AB]</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Rayon R</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( R = \frac{AB}{2\sin\theta} \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

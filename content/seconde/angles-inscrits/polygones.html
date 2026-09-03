@@ -1,0 +1,809 @@
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Polygones Réguliers
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Des figures parfaites aux propriétés remarquables.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Géométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Polygones</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">🎯 Objectifs
+            du chapitre</h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la définition et les propriétés des polygones réguliers</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les calculs d'angles, d'apothèmes et d'aires</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir construire les principaux polygones réguliers</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : HISTOIRE ET DÉFINITIONS                            -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Histoire et définitions
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 1.1 Histoire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-amber-200 dark:border-amber-800">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">1.1 Histoire des polygones
+                réguliers</h3>
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <p>Les polygones réguliers fascinent les mathématiciens depuis l'Antiquité. Les
+                        <strong>Pythagoriciens</strong> (VIe siècle av. J.-C.) voyaient dans le triangle équilatéral, le
+                        carré et l'hexagone régulier des figures parfaites.</p>
+                    <p><strong>Euclide</strong> (vers 300 av. J.-C.) a consacré le Livre IV de ses <em>"Éléments"</em> à
+                        la construction des polygones réguliers.</p>
+                    <p><strong>Gauss</strong> (1777-1855) a démontré en 1796 que le <strong>heptadécagone</strong> (17
+                        côtés) est constructible à la règle et au compas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">1.2 Définition d'un polygone
+                régulier</h3>
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Un <strong>polygone régulier</strong> est un polygone qui est à la fois <strong>équilatéral</strong>
+                    (tous ses côtés sont égaux) et <strong>équiangle</strong> (tous ses angles sont égaux).
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-lg font-mono text-[#1E293B] dark:text-white">\( \text{Polygone régulier} \iff
+                            \text{équilatéral} \cap \text{équiangle} \)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Figures des premiers polygones réguliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">1.3 Les premiers polygones
+                réguliers</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Triangle équilatéral -->
+                <div class="p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Triangle équilatéral (n=3)"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                        data-points='[{"label":"A","x":-1.732,"y":-1},{"label":"B","x":1.732,"y":-1},{"label":"C","x":0,"y":2}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                        data-width="280" data-height="280"></div>
+                    <p class="text-center text-sm font-bold text-[#1E293B] dark:text-white mt-2">n = 3</p>
+                </div>
+                <!-- Carré -->
+                <div class="p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Carré (n=4)" data-center='{"x":0,"y":0,"label":"O"}'
+                        data-radius="2"
+                        data-points='[{"label":"A","x":-1.414,"y":-1.414},{"label":"B","x":1.414,"y":-1.414},{"label":"C","x":1.414,"y":1.414},{"label":"D","x":-1.414,"y":1.414}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                        data-width="280" data-height="280"></div>
+                    <p class="text-center text-sm font-bold text-[#1E293B] dark:text-white mt-2">n = 4</p>
+                </div>
+                <!-- Hexagone -->
+                <div class="p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                    <div data-component="CircleFigure" data-title="Hexagone régulier (n=6)"
+                        data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                        data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732},{"label":"C","x":-1,"y":1.732},{"label":"D","x":-2,"y":0},{"label":"E","x":-1,"y":-1.732},{"label":"F","x":1,"y":-1.732}]'
+                        data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"E","color":"#3B82F6"},{"from":"E","to":"F","color":"#3B82F6"},{"from":"F","to":"A","color":"#3B82F6"}]'
+                        data-width="280" data-height="280"></div>
+                    <p class="text-center text-sm font-bold text-[#1E293B] dark:text-white mt-2">n = 6</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : ANGLES D'UN POLYGONE RÉGULIER                      -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Angles d'un polygone régulier
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 2.1 Angle au centre -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">2.1 Angle au centre</h3>
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">L'<strong>angle au
+                        centre</strong> d'un polygone régulier à \( n \) côtés est l'angle formé par deux rayons
+                    consécutifs.</p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">\( \alpha = \dfrac{360^\circ}{n} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">n=3</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \alpha = 120^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">n=4</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \alpha = 90^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">n=6</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \alpha = 60^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">n=8</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \alpha = 45^\circ \)</p>
+                </div>
+            </div>
+            <!-- Figure angle au centre -->
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Angle au centre d'un hexagone"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732}]'
+                    data-segments='[{"from":"O","to":"A","color":"#EF4444"},{"from":"O","to":"B","color":"#EF4444"}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"60°","color":"#EF4444"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Hexagone : angle au centre \(
+                    \alpha = 60^\circ \)</p>
+            </div>
+        </div>
+
+        <!-- 2.2 Angle intérieur -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">2.2 Angle intérieur</h3>
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">L'<strong>angle
+                        intérieur</strong> d'un polygone régulier à \( n \) côtés est l'angle formé par deux côtés
+                    consécutifs.</p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">\( \beta = \dfrac{(n-2) \times
+                            180^\circ}{n} \)</p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 text-center mt-2">On a également : \( \beta =
+                    180^\circ - \alpha \)</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div
+                    class="p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-center">
+                    <p class="font-bold text-amber-700 dark:text-amber-300">n=3</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \beta = 60^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-center">
+                    <p class="font-bold text-amber-700 dark:text-amber-300">n=4</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \beta = 90^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-center">
+                    <p class="font-bold text-amber-700 dark:text-amber-300">n=6</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \beta = 120^\circ \)</p>
+                </div>
+                <div
+                    class="p-3 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-center">
+                    <p class="font-bold text-amber-700 dark:text-amber-300">n=8</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400">\( \beta = 135^\circ \)</p>
+                </div>
+            </div>
+            <!-- Figure angle intérieur -->
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Angle intérieur d'un hexagone"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732},{"label":"C","x":-1,"y":1.732}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"B","from":"A","to":"C","label":"120°","color":"#EF4444"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Hexagone : angle intérieur \(
+                    \beta = 120^\circ \)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : APOTHÈME ET RELATIONS MÉTRIQUES                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Apothème et relations métriques
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 3.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">3.1 Définition de l'apothème
+            </h3>
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    L'<strong>apothème</strong> d'un polygone régulier est la <strong>distance</strong> du centre du
+                    polygone à l'un de ses côtés. C'est le rayon du <strong>cercle inscrit</strong>.</p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">\( r =
+                            \dfrac{c}{2\tan\left(\dfrac{\pi}{n}\right)} \)</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Figure apothème -->
+            <div class="p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Apothème d'un hexagone"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732},{"label":"H","x":1.5,"y":0.866}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"O","to":"A","color":"#EF4444","dashed":true},{"from":"O","to":"H","color":"#10B981","dashed":true},{"from":"H","to":"A","color":"#F59E0B","dashed":true}]'
+                    data-angles='[{"vertex":"H","from":"A","to":"0","label":"90°","color":"#F59E0B"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Apothème \( r = OH \), \( HA =
+                    \dfrac{c}{2} \)</p>
+            </div>
+        </div>
+
+        <!-- 3.2 Relations -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">3.2 Relations métriques
+                fondamentales</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Relation 1</p>
+                    <p class="text-base font-mono text-slate-600 dark:text-slate-400 mt-2">\( r =
+                        R\cos\left(\dfrac{\pi}{n}\right) \)</p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Relation 2</p>
+                    <p class="text-base font-mono text-slate-600 dark:text-slate-400 mt-2">\( c =
+                        2R\sin\left(\dfrac{\pi}{n}\right) \)</p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Relation 3</p>
+                    <p class="text-base font-mono text-slate-600 dark:text-slate-400 mt-2">\( R^2 = r^2 +
+                        \left(\dfrac{c}{2}\right)^2 \)</p>
+                </div>
+            </div>
+            <!-- Tableau -->
+            <div class="mt-4 overflow-x-auto">
+                <table class="w-full text-sm border-collapse border-2 border-slate-300 dark:border-slate-600">
+                    <thead>
+                        <tr class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B]">
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">n</th>
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">Nom</th>
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( \alpha \)</th>
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( \beta \)</th>
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( c \) (R=1)</th>
+                            <th class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( r \) (R=1)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-white dark:bg-slate-800">
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center font-bold">3</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">Triangle</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">120°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">60°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( \sqrt{3} \)
+                            </td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( \frac{1}{2} \)
+                            </td>
+                        </tr>
+                        <tr class="bg-slate-50 dark:bg-slate-700/50">
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center font-bold">4</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">Carré</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">90°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">90°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\( \sqrt{2} \)
+                            </td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\(
+                                \frac{\sqrt{2}}{2} \)</td>
+                        </tr>
+                        <tr class="bg-white dark:bg-slate-800">
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center font-bold">6</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">Hexagone</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">60°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">120°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">1</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\(
+                                \frac{\sqrt{3}}{2} \)</td>
+                        </tr>
+                        <tr class="bg-slate-50 dark:bg-slate-700/50">
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center font-bold">8</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">Octogone</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">45°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">135°</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\(
+                                \sqrt{2-\sqrt{2}} \)</td>
+                            <td class="border border-slate-300 dark:border-slate-600 p-2 text-center">\(
+                                \frac{\sqrt{2+\sqrt{2}}}{2} \)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : AIRE D'UN POLYGONE RÉGULIER                        -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Aire d'un polygone régulier
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 4.1 Formule -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">4.1 Formule de l'aire</h3>
+            <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">L'aire d'un polygone
+                    régulier à \( n \) côtés de longueur \( c \) et d'apothème \( r \) est :</p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                        <p class="text-2xl font-bold text-white dark:text-[#1E293B]">\( \mathcal{A} = \dfrac{n \times c
+                            \times r}{2} \)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Forme 1</p>
+                    <p class="text-sm font-mono text-slate-600 dark:text-slate-400 mt-1">\( \mathcal{A} = \dfrac{1}{2} n
+                        R^2 \sin\left(\dfrac{2\pi}{n}\right) \)</p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Forme 2</p>
+                    <p class="text-sm font-mono text-slate-600 dark:text-slate-400 mt-1">\( \mathcal{A} = n r^2
+                        \tan\left(\dfrac{\pi}{n}\right) \)</p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800 text-center">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">Forme 3</p>
+                    <p class="text-sm font-mono text-slate-600 dark:text-slate-400 mt-1">\( \mathcal{A} = \dfrac{n
+                        c^2}{4\tan\left(\dfrac{\pi}{n}\right)} \)</p>
+                </div>
+            </div>
+            <div
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 mt-4">
+                <p class="font-bold text-amber-700 dark:text-amber-300">📐 Démonstration</p>
+                <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-1">Le polygone est décomposable en
+                    \( n \) triangles isocèles de base \( c \) et de hauteur \( r \). L'aire de chaque triangle est \(
+                    \dfrac{1}{2} \times c \times r \). L'aire totale est donc \( n \times \dfrac{1}{2} \times c \times r
+                    \).</p>
+            </div>
+            <!-- Figure aire -->
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Décomposition en triangles"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732},{"label":"C","x":-1,"y":1.732},{"label":"D","x":-2,"y":0},{"label":"E","x":-1,"y":-1.732},{"label":"F","x":1,"y":-1.732},{"label":"H","x":1.5,"y":0.866}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"E","color":"#3B82F6"},{"from":"E","to":"F","color":"#3B82F6"},{"from":"F","to":"A","color":"#3B82F6"},{"from":"O","to":"A","color":"#EF4444","dashed":true},{"from":"O","to":"B","color":"#EF4444","dashed":true},{"from":"O","to":"H","color":"#10B981","dashed":true}]'
+                    data-width="350" data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Hexagone décomposé en 6 triangles
+                    isocèles</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 5 : CONSTRUCTION DES POLYGONES RÉGULIERS               -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
+        Construction des polygones réguliers
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 5.1 Principe -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">5.1 Principe général</h3>
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <ol class="list-decimal list-inside space-y-2 text-base text-slate-600 dark:text-slate-300">
+                    <li>Tracer un cercle de centre \( O \) et de rayon \( R \).</li>
+                    <li>Placer un point \( A_1 \) sur le cercle.</li>
+                    <li>À l'aide du rapporteur, reporter \( n \) fois l'angle \( \alpha = \dfrac{360^\circ}{n} \) depuis
+                        \( O \).</li>
+                    <li>Relier les points consécutifs pour former le polygone.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 5.2 Triangle équilatéral -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">5.2 Construction du triangle
+                équilatéral (n=3)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">📐 Méthode</p>
+                    <ol class="text-sm text-slate-600 dark:text-slate-400 mt-2 list-decimal list-inside space-y-1">
+                        <li>Tracer un cercle de centre \( O \).</li>
+                        <li>Placer un point \( A \) sur le cercle.</li>
+                        <li>Reporter l'angle \( \alpha = 120^\circ \).</li>
+                        <li>Relier les trois points.</li>
+                    </ol>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300">💡 Remarque</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">On peut aussi construire un triangle
+                        équilatéral en reportant le rayon \( R \) sur le cercle.</p>
+                </div>
+            </div>
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Construction du triangle équilatéral"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":0,"y":2},{"label":"B","x":-1.732,"y":-1},{"label":"C","x":1.732,"y":-1}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"120°","color":"#EF4444"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Angle au centre \( \alpha =
+                    120^\circ \)</p>
+            </div>
+        </div>
+
+        <!-- 5.3 Carré -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">5.3 Construction du carré
+                (n=4)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">📐 Méthode</p>
+                    <ol class="text-sm text-slate-600 dark:text-slate-400 mt-2 list-decimal list-inside space-y-1">
+                        <li>Tracer un cercle de centre \( O \).</li>
+                        <li>Tracer deux diamètres perpendiculaires.</li>
+                        <li>Relier les quatre points d'intersection.</li>
+                    </ol>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300">💡 Remarque</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">L'angle au centre est \( \alpha =
+                        90^\circ \).</p>
+                </div>
+            </div>
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Construction du carré"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":0,"y":2},{"label":"C","x":-2,"y":0},{"label":"D","x":0,"y":-2}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"90°","color":"#EF4444"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Angle au centre \( \alpha =
+                    90^\circ \)</p>
+            </div>
+        </div>
+
+        <!-- 5.4 Hexagone -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">5.4 Construction de
+                l'hexagone régulier (n=6)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300">📐 Méthode</p>
+                    <ol class="text-sm text-slate-600 dark:text-slate-400 mt-2 list-decimal list-inside space-y-1">
+                        <li>Tracer un cercle de centre \( O \) et de rayon \( R \).</li>
+                        <li>Placer un point \( A \) sur le cercle.</li>
+                        <li>Reporter le rayon \( R \) sur le cercle à partir de \( A \).</li>
+                        <li>Répéter pour obtenir 6 points.</li>
+                        <li>Relier les points consécutifs.</li>
+                    </ol>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300">💡 Remarque</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Le côté de l'hexagone régulier est égal
+                        au rayon \( R \).</p>
+                </div>
+            </div>
+            <div class="mt-4 p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Construction de l'hexagone régulier"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="2"
+                    data-points='[{"label":"A","x":2,"y":0},{"label":"B","x":1,"y":1.732},{"label":"C","x":-1,"y":1.732},{"label":"D","x":-2,"y":0},{"label":"E","x":-1,"y":-1.732},{"label":"F","x":1,"y":-1.732}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"D","color":"#3B82F6"},{"from":"D","to":"E","color":"#3B82F6"},{"from":"E","to":"F","color":"#3B82F6"},{"from":"F","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"O","from":"A","to":"B","label":"60°","color":"#EF4444"}]' data-width="300"
+                    data-height="300"></div>
+                <p class="text-center text-sm text-slate-600 dark:text-slate-400 mt-2">Angle au centre \( \alpha =
+                    60^\circ \), \( c = R \)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 6 : TRAVAUX DIRIGÉS                                   -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">6</span>
+        Travaux dirigés : Exercices d'application
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-4 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Angles d'un polygone
+                        régulier</h3>
+                    <p class="text-base text-slate-500 dark:text-slate-400">Un polygone régulier a 9 côtés.</p>
+                </div>
+            </div>
+            <div class="space-y-2 text-base text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Quel est l'angle au centre ?</p>
+                <p>b) Quel est l'angle intérieur ?</p>
+                <p>c) Quelle est la somme des angles intérieurs ?</p>
+            </div>
+            <details class="mt-4 group">
+                <summary
+                    class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base space-y-2 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \alpha =
+                        \dfrac{360^\circ}{9} = \boldsymbol{40^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \beta = \dfrac{(9-2) \times
+                        180^\circ}{9} = \boldsymbol{140^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( S = (9-2) \times 180^\circ
+                        = \boldsymbol{1260^\circ} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-4 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul de l'apothème</h3>
+                    <p class="text-base text-slate-500 dark:text-slate-400">Un hexagone régulier a un côté de 4 cm.</p>
+                </div>
+            </div>
+            <div class="space-y-2 text-base text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer le rayon \( R \).</p>
+                <p>b) Calculer l'apothème \( r \).</p>
+                <p>c) Calculer l'aire.</p>
+            </div>
+            <details class="mt-4 group">
+                <summary
+                    class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base space-y-2 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( R = c = \boldsymbol{4
+                        \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( r =
+                        \dfrac{c}{2\tan(30^\circ)} = \dfrac{4}{2 \times \frac{\sqrt{3}}{3}} =
+                        \boldsymbol{\dfrac{2\sqrt{3}}{3} \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \mathcal{A} = \dfrac{6
+                        \times 4 \times r}{2} = \boldsymbol{24\sqrt{3} \text{ cm}^2} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-4 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Aire d'un octogone</h3>
+                    <p class="text-base text-slate-500 dark:text-slate-400">Un octogone régulier a un rayon \( R = 5 \)
+                        cm.</p>
+                </div>
+            </div>
+            <div class="space-y-2 text-base text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer la longueur du côté.</p>
+                <p>b) Calculer l'apothème.</p>
+                <p>c) Calculer l'aire.</p>
+            </div>
+            <details class="mt-4 group">
+                <summary
+                    class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base space-y-2 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( c = 2R\sin(22,5^\circ) =
+                        \boldsymbol{3,827 \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( r = R\cos(22,5^\circ) =
+                        \boldsymbol{4,619 \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \mathcal{A} = \dfrac{8
+                        \times 3,827 \times 4,619}{2} = \boldsymbol{70,71 \text{ cm}^2} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-4 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Pentagone régulier</h3>
+                    <p class="text-base text-slate-500 dark:text-slate-400">Un pentagone régulier a un côté de 6 cm.</p>
+                </div>
+            </div>
+            <div class="space-y-2 text-base text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer le rayon \( R \).</p>
+                <p>b) Calculer l'apothème \( r \).</p>
+                <p>c) Calculer l'aire.</p>
+            </div>
+            <details class="mt-4 group">
+                <summary
+                    class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base space-y-2 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( R =
+                        \dfrac{c}{2\sin(36^\circ)} = \boldsymbol{5,104 \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( r = R\cos(36^\circ) =
+                        \boldsymbol{4,129 \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \mathcal{A} = \dfrac{5
+                        \times 6 \times 4,129}{2} = \boldsymbol{61,94 \text{ cm}^2} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6">
+            <div class="flex items-start gap-4 mb-4">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse</h3>
+                    <p class="text-base text-slate-500 dark:text-slate-400">Comparer l'aire d'un triangle équilatéral et
+                        d'un carré de même côté \( c = 4 \) cm.</p>
+                </div>
+            </div>
+            <div class="space-y-2 text-base text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer l'aire du triangle.</p>
+                <p>b) Calculer l'aire du carré.</p>
+                <p>c) Comparer les deux aires.</p>
+            </div>
+            <details class="mt-4 group">
+                <summary
+                    class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base space-y-2 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \mathcal{A}_{\triangle} =
+                        \dfrac{\sqrt{3}}{4} \times 4^2 = \boldsymbol{4\sqrt{3} \text{ cm}^2} \approx 6,93 \text{ cm}^2
+                        \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \mathcal{A}_{\square} = 4^2
+                        = \boldsymbol{16 \text{ cm}^2} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Le carré a une aire plus
+                        grande que le triangle équilatéral de même côté.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-base">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Polygone régulier</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Équilatéral et équiangle</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Angle au centre</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \alpha = \dfrac{360^\circ}{n} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Angle intérieur</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \beta = \dfrac{(n-2)180^\circ}{n} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Apothème</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( r = R\cos\left(\dfrac{\pi}{n}\right) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Côté</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( c = 2R\sin\left(\dfrac{\pi}{n}\right) \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Aire</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \mathcal{A} = \dfrac{ncr}{2} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Somme des angles</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( S = (n-2) \times 180^\circ \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white">Hexagone</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( c = R \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

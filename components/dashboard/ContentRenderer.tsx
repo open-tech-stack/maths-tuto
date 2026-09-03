@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 // components/dashboard/ContentRenderer.tsx
 import path from 'path';
 import { promises as fs } from 'fs';

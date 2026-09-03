@@ -1,14 +1,14 @@
 <!-- content/seconde/vecteurs/mesure-algebrique.html -->
-<div class="font-serif text-[#1E293B] dark:text-slate-200 max-w-4xl mx-auto text-[17px] leading-relaxed">
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
 
     <!-- ================================================================================== -->
     <!-- EN-TÊTE DE CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 pb-8 border-b border-slate-200 dark:border-slate-700">
-        <h1 class="text-5xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight">
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
             Mesure Algébrique
         </h1>
-        <p class="text-xl text-slate-500 dark:text-slate-400 font-light">
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
             Comprendre la mesure algébrique sur un axe : une introduction aux coordonnées et aux repères
         </p>
         <div class="mt-4 flex flex-wrap gap-3">
@@ -24,26 +24,22 @@
     <!-- ================================================================================== -->
     <!-- OBJECTIFS DU CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 p-6 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-700">
-        <h2 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
             🎯 Objectifs du chapitre
         </h2>
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-base text-slate-700 dark:text-slate-300">
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Comprendre la notion de mesure algébrique sur un axe orienté</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Maîtriser la différence entre distance et mesure algébrique</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Savoir calculer et interpréter une mesure algébrique</span>
-            </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
-                <span>Appliquer la mesure algébrique en géométrie et en physique</span>
             </li>
         </ul>
     </div>
@@ -51,10 +47,10 @@
     <!-- ================================================================================== -->
     <!-- INTRODUCTION -->
     <!-- ================================================================================== -->
-    <div class="mb-10 p-6 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
+    <div class="mb-12 p-8 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
         <h2 class="text-xl font-bold text-blue-700 dark:text-blue-300 mb-3">📖 Introduction : Pourquoi une mesure
             algébrique ?</h2>
-        <div class="space-y-4 text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+        <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
             <p>
                 Imaginez que vous êtes sur une autoroute et que vous voyez un panneau indiquant :
                 <strong>"Paris : 120 km"</strong>. Cette distance est <strong>positive</strong>.
@@ -69,9 +65,9 @@
                 <li>Aller de A vers B (sens positif)</li>
                 <li>Aller de B vers A (sens négatif)</li>
             </ul>
-            <div class="p-4 bg-white dark:bg-slate-900 rounded-lg border border-blue-200 dark:border-blue-700">
+            <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
                 <p class="font-bold text-blue-700 dark:text-blue-300">💡 Idée clé :</p>
-                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                     La mesure algébrique, c'est comme une <strong>distance avec un signe</strong>.
                     Elle indique non seulement <strong>combien</strong> on se déplace, mais aussi
                     <strong>dans quel sens</strong> on se déplace.
@@ -83,44 +79,45 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 1 : LA DROITE ORIENTÉE -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">1</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
         La droite orientée et l'axe
     </h2>
 
-    <!-- 1.1 Définition de l'axe -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 1.1 Définition de l'axe -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.1 Définition d'un axe orienté
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Un <strong>axe orienté</strong> est une droite sur laquelle on a choisi :
                 </p>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">① Une origine</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Un point O de référence</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">② Une unité</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Une longueur de référence</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">③ Un sens positif</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Orientation de la droite</p>
                     </div>
                 </div>
                 <div
-                    class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                    class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                     <p class="text-sm text-slate-600 dark:text-slate-400 text-center">
                         On représente généralement le sens positif par une <strong>flèche</strong> sur la droite.
                     </p>
@@ -128,29 +125,30 @@
             </div>
 
             <!-- Figure 1 : Axe orienté -->
-            <div class="p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 1 : Axe orienté</p>
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 1 : Axe orienté</p>
                 <div class="flex justify-center">
                     <svg width="500" height="120"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-axis" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto">
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#1E293B" />
                             </marker>
                         </defs>
                         <!-- Ligne de l'axe -->
-                        <line x1="40" y1="60" x2="460" y2="60" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-axis)" />
+                        <line x1="40" y1="60" x2="460" y2="60" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-axis)" />
                         <!-- Origine O -->
                         <circle cx="100" cy="60" r="5" fill="#FCD34D" />
                         <text x="95" y="85" class="text-sm font-bold fill-[#1E293B] dark:fill-white">O</text>
                         <!-- Traits de graduation -->
-                        <line x1="100" y1="55" x2="100" y2="65" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="160" y1="55" x2="160" y2="65" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="220" y1="55" x2="220" y2="65" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="280" y1="55" x2="280" y2="65" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="340" y1="55" x2="340" y2="65" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="400" y1="55" x2="400" y2="65" stroke="#1E293B" strokeWidth="1.5" />
+                        <line x1="100" y1="55" x2="100" y2="65" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="160" y1="55" x2="160" y2="65" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="220" y1="55" x2="220" y2="65" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="280" y1="55" x2="280" y2="65" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="340" y1="55" x2="340" y2="65" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="400" y1="55" x2="400" y2="65" stroke="#1E293B" stroke-width="1.5" />
                         <!-- Unités -->
                         <text x="155" y="50" class="text-xs fill-[#1E293B] dark:fill-white">1</text>
                         <text x="215" y="50" class="text-xs fill-[#1E293B] dark:fill-white">2</text>
@@ -171,15 +169,18 @@
                     </svg>
                 </div>
                 <div class="mt-3 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-center">
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Origine :</span>
                         <span class="text-slate-600 dark:text-slate-400">Point O</span>
                     </div>
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Unité :</span>
                         <span class="text-slate-600 dark:text-slate-400">1 carreau</span>
                     </div>
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Sens positif :</span>
                         <span class="text-slate-600 dark:text-slate-400">Vers la droite</span>
                     </div>
@@ -188,10 +189,10 @@
 
             <!-- Exemple concret -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">✅ Exemple concret : La droite
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">✅ Exemple concret : La droite
                     numérique</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         La <strong>droite numérique</strong> est un axe orienté où :
                     </p>
@@ -209,20 +210,20 @@
         </div>
 
         <!-- 1.2 Abscisse d'un point -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.2 Abscisse d'un point sur un axe
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     L'<strong>abscisse</strong> d'un point M sur un axe est le nombre réel \( x \) tel que :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overrightarrow{OM} = x \cdot \vec{i} \)
                         </p>
@@ -238,20 +239,21 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemples</p>
-                    <ul class="text-sm text-slate-600 dark:text-slate-400 mt-2 space-y-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemples</p>
+                    <ul class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2 space-y-2">
                         <li>• Si M est à 3 unités à droite de O, alors \( x_M = 3 \)</li>
                         <li>• Si M est à 2 unités à gauche de O, alors \( x_M = -2 \)</li>
                         <li>• Si M = O, alors \( x_M = 0 \)</li>
                     </ul>
                 </div>
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
-                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">💡 Remarque</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         L'abscisse d'un point est un <strong>nombre réel</strong> qui peut être :
                     </p>
-                    <ul class="list-disc list-inside text-sm text-slate-600 dark:text-slate-400 mt-1">
+                    <ul class="list-disc list-inside text-sm md:text-base text-slate-600 dark:text-slate-400 mt-1">
                         <li>Positif (si le point est dans le sens positif)</li>
                         <li>Négatif (si le point est dans le sens négatif)</li>
                         <li>Nul (si le point est à l'origine)</li>
@@ -260,18 +262,20 @@
             </div>
 
             <!-- Figure 2 : Abscisses -->
-            <div class="mt-4 p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 2 : Abscisses de points</p>
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 2 : Abscisses de
+                    points</p>
                 <div class="flex justify-center">
                     <svg width="500" height="140"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-abs" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto">
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#1E293B" />
                             </marker>
                         </defs>
-                        <line x1="40" y1="70" x2="460" y2="70" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-abs)" />
+                        <line x1="40" y1="70" x2="460" y2="70" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-abs)" />
                         <!-- Origine -->
                         <circle cx="200" cy="70" r="5" fill="#FCD34D" />
                         <text x="195" y="95" class="text-sm font-bold fill-[#1E293B] dark:fill-white">O</text>
@@ -287,21 +291,16 @@
                         <text x="365" y="60" class="text-sm font-bold fill-[#10B981]">C</text>
                         <text x="365" y="110" class="text-xs fill-[#10B981]">x_C = 5</text>
                         <!-- Graduations -->
-                        <line x1="140" y1="65" x2="140" y2="75" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="200" y1="65" x2="200" y2="75" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="260" y1="65" x2="260" y2="75" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="320" y1="65" x2="320" y2="75" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="360" y1="65" x2="360" y2="75" stroke="#1E293B" strokeWidth="1" />
-                        <text x="195" y="40" class="text-xs fill-[#1E293B] dark:fill-white">-5</text>
-                        <text x="195" y="40" class="text-xs fill-[#1E293B] dark:fill-white">-4</text>
+                        <line x1="140" y1="65" x2="140" y2="75" stroke="#1E293B" stroke-width="1" />
+                        <line x1="200" y1="65" x2="200" y2="75" stroke="#1E293B" stroke-width="1" />
+                        <line x1="260" y1="65" x2="260" y2="75" stroke="#1E293B" stroke-width="1" />
+                        <line x1="320" y1="65" x2="320" y2="75" stroke="#1E293B" stroke-width="1" />
+                        <line x1="360" y1="65" x2="360" y2="75" stroke="#1E293B" stroke-width="1" />
                         <text x="235" y="40" class="text-xs fill-[#1E293B] dark:fill-white">-3</text>
-                        <text x="255" y="40" class="text-xs fill-[#1E293B] dark:fill-white">-2</text>
                         <text x="295" y="40" class="text-xs fill-[#1E293B] dark:fill-white">-1</text>
                         <text x="255" y="40" class="text-xs fill-[#1E293B] dark:fill-white">1</text>
-                        <text x="315" y="40" class="text-xs fill-[#1E293B] dark:fill-white">2</text>
-                        <text x="355" y="40" class="text-xs fill-[#1E293B] dark:fill-white">3</text>
-                        <text x="395" y="40" class="text-xs fill-[#1E293B] dark:fill-white">4</text>
-                        <text x="435" y="40" class="text-xs fill-[#1E293B] dark:fill-white">5</text>
+                        <text x="315" y="40" class="text-xs fill-[#1E293B] dark:fill-white">3</text>
+                        <text x="395" y="40" class="text-xs fill-[#1E293B] dark:fill-white">5</text>
                     </svg>
                 </div>
                 <div class="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">
@@ -314,29 +313,30 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 2 : MESURE ALGÉBRIQUE D'UN SEGMENT -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">2</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
         Mesure algébrique d'un segment
     </h2>
 
-    <!-- 2.1 Définition -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 2.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.1 Définition de la mesure algébrique
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition fondamentale</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition fondamentale</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     La <strong>mesure algébrique</strong> du segment orienté \( [AB] \), notée \( \overline{AB} \), est
                     :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overline{AB} = x_B - x_A \)
                         </p>
@@ -346,7 +346,7 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white text-sm">Propriété</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             \( \overline{AB} = -\overline{BA} \)
@@ -354,7 +354,7 @@
                         <p class="text-xs text-slate-400 mt-1">Le signe change si on inverse l'ordre des points</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white text-sm">Relation avec la distance</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             \( |\overline{AB}| = AB \)
@@ -367,25 +367,25 @@
 
             <!-- Exemples -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">✅ Exemples fondamentaux</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">✅ Exemples fondamentaux</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
                         <p><strong>Exemple 1 :</strong> Soit A d'abscisse 2 et B d'abscisse 7.</p>
                         <p class="mt-1">\( \overline{AB} = 7 - 2 = \boldsymbol{5} \)</p>
                         <p class="text-xs text-slate-500 dark:text-slate-400">La mesure est positive car on va de A vers
                             B dans le sens positif.</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
                         <p><strong>Exemple 2 :</strong> Soit A d'abscisse 7 et B d'abscisse 2.</p>
                         <p class="mt-1">\( \overline{BA} = 2 - 7 = \boldsymbol{-5} \)</p>
                         <p class="text-xs text-slate-500 dark:text-slate-400">La mesure est négative car on va de B vers
                             A dans le sens négatif.</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
                         <p><strong>Exemple 3 :</strong> Soit A d'abscisse -3 et B d'abscisse 4.</p>
                         <p class="mt-1">\( \overline{AB} = 4 - (-3) = 4 + 3 = \boldsymbol{7} \)</p>
                         <p class="text-xs text-slate-500 dark:text-slate-400">La distance AB = 7 (valeur absolue de la
@@ -395,12 +395,12 @@
             </div>
 
             <!-- Figure 3 : Mesure algébrique -->
-            <div class="p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 3 : Mesure algébrique \(
-                    \overline{AB} \)</p>
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 3 : Mesure
+                    algébrique \( \overline{AB} \)</p>
                 <div class="flex justify-center">
                     <svg width="500" height="160"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-mesure" markerWidth="12" markerHeight="8" refX="10" refY="4"
                                 orient="auto">
@@ -410,8 +410,8 @@
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#FCD34D" />
                             </marker>
                         </defs>
-                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-mesure)" />
+                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-mesure)" />
                         <!-- Origine -->
                         <circle cx="150" cy="80" r="5" fill="#FCD34D" />
                         <text x="145" y="105" class="text-sm font-bold fill-[#1E293B] dark:fill-white">O</text>
@@ -425,16 +425,16 @@
                         <text x="365" y="70" class="text-sm font-bold fill-[#EF4444]">B</text>
                         <text x="365" y="120" class="text-xs fill-[#EF4444]">x_B = 5</text>
                         <!-- Vecteur AB -->
-                        <line x1="210" y1="80" x2="360" y2="80" stroke="#FCD34D" strokeWidth="3"
-                            markerEnd="url(#arrow-AB)" />
+                        <line x1="210" y1="80" x2="360" y2="80" stroke="#FCD34D" stroke-width="3"
+                            marker-end="url(#arrow-AB)" />
                         <text x="270" y="50" class="text-sm font-bold fill-[#FCD34D]">\( \overline{AB} = 5 - 2 = 3
                             \)</text>
                         <!-- Graduations -->
-                        <line x1="150" y1="75" x2="150" y2="85" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="210" y1="75" x2="210" y2="85" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="270" y1="75" x2="270" y2="85" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="330" y1="75" x2="330" y2="85" stroke="#1E293B" strokeWidth="1" />
-                        <line x1="360" y1="75" x2="360" y2="85" stroke="#1E293B" strokeWidth="1" />
+                        <line x1="150" y1="75" x2="150" y2="85" stroke="#1E293B" stroke-width="1" />
+                        <line x1="210" y1="75" x2="210" y2="85" stroke="#1E293B" stroke-width="1" />
+                        <line x1="270" y1="75" x2="270" y2="85" stroke="#1E293B" stroke-width="1" />
+                        <line x1="330" y1="75" x2="330" y2="85" stroke="#1E293B" stroke-width="1" />
+                        <line x1="360" y1="75" x2="360" y2="85" stroke="#1E293B" stroke-width="1" />
                         <text x="205" y="45" class="text-xs fill-[#1E293B] dark:fill-white">0</text>
                         <text x="265" y="45" class="text-xs fill-[#1E293B] dark:fill-white">1</text>
                         <text x="325" y="45" class="text-xs fill-[#1E293B] dark:fill-white">2</text>
@@ -448,22 +448,22 @@
         </div>
 
         <!-- 2.2 Interprétation géométrique -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.2 Interprétation géométrique et signe
             </h3>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">📌 Cas positif</p>
-                    <div class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">📌 Cas positif</p>
+                    <div class="mt-2 text-sm md:text-base text-slate-600 dark:text-slate-400">
                         <p>\( \overline{AB} > 0 \)</p>
                         <p class="mt-1">B est à droite de A<br>(dans le sens positif)</p>
                         <div class="flex justify-center mt-2">
                             <svg width="120" height="30">
-                                <line x1="10" y1="15" x2="80" y2="15" stroke="#FCD34D" strokeWidth="2"
-                                    markerEnd="url(#arrow-pos)" />
+                                <line x1="10" y1="15" x2="80" y2="15" stroke="#FCD34D" stroke-width="2"
+                                    marker-end="url(#arrow-pos)" />
                                 <text x="40" y="10" class="text-xs fill-[#FCD34D]">A → B</text>
                                 <defs>
                                     <marker id="arrow-pos" markerWidth="10" markerHeight="7" refX="8" refY="3.5"
@@ -475,15 +475,16 @@
                         </div>
                     </div>
                 </div>
-                <div class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border border-rose-200 dark:border-rose-800">
-                    <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">📌 Cas négatif</p>
-                    <div class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+                <div
+                    class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-lg text-rose-700 dark:text-rose-300">📌 Cas négatif</p>
+                    <div class="mt-2 text-sm md:text-base text-slate-600 dark:text-slate-400">
                         <p>\( \overline{AB} < 0 \)</p>
                                 <p class="mt-1">B est à gauche de A<br>(dans le sens négatif)</p>
                                 <div class="flex justify-center mt-2">
                                     <svg width="120" height="30">
-                                        <line x1="80" y1="15" x2="10" y2="15" stroke="#EF4444" strokeWidth="2"
-                                            markerEnd="url(#arrow-neg)" />
+                                        <line x1="80" y1="15" x2="10" y2="15" stroke="#EF4444" stroke-width="2"
+                                            marker-end="url(#arrow-neg)" />
                                         <text x="40" y="10" class="text-xs fill-[#EF4444]">A → B</text>
                                         <defs>
                                             <marker id="arrow-neg" markerWidth="10" markerHeight="7" refX="8" refY="3.5"
@@ -496,9 +497,9 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-700/30 rounded-xl border border-slate-200 dark:border-slate-700">
-                    <p class="font-bold text-[#1E293B] dark:text-white text-lg">📌 Cas nul</p>
-                    <div class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+                    class="p-4 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-lg text-[#1E293B] dark:text-white">📌 Cas nul</p>
+                    <div class="mt-2 text-sm md:text-base text-slate-600 dark:text-slate-400">
                         <p>\( \overline{AB} = 0 \)</p>
                         <p class="mt-1">A = B<br>(points confondus)</p>
                     </div>
@@ -506,7 +507,7 @@
             </div>
 
             <div
-                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800 text-base text-slate-700 dark:text-slate-300 mt-4">
+                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300 mt-4">
                 <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">🔑 Clé de compréhension :</span>
                 <p class="mt-2">
                     La mesure algébrique \( \overline{AB} \) indique le <strong>déplacement</strong> de A vers B :
@@ -520,20 +521,20 @@
         </div>
 
         <!-- 2.3 Relation de Chasles pour les mesures algébriques -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.3 Relation de Chasles pour les mesures algébriques
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Relation de Chasles</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Relation de Chasles</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Pour trois points A, B, C sur un axe orienté :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overline{AB} + \overline{BC} = \overline{AC} \)
                         </p>
@@ -546,9 +547,9 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 1</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple 1</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>A(2), B(5), C(8)</p>
                         <p class="mt-1">\( \overline{AB} = 5 - 2 = 3 \)</p>
                         <p>\( \overline{BC} = 8 - 5 = 3 \)</p>
@@ -557,9 +558,9 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple 2</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple 2</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>A(5), B(2), C(-1)</p>
                         <p class="mt-1">\( \overline{AB} = 2 - 5 = -3 \)</p>
                         <p>\( \overline{BC} = -1 - 2 = -3 \)</p>
@@ -570,12 +571,13 @@
             </div>
 
             <!-- Figure 4 : Relation de Chasles -->
-            <div class="mt-4 p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 4 : Relation de Chasles avec
-                    mesures algébriques</p>
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 4 : Relation de
+                    Chasles avec mesures algébriques</p>
                 <div class="flex justify-center">
                     <svg width="500" height="180"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-chasles" markerWidth="12" markerHeight="8" refX="10" refY="4"
                                 orient="auto">
@@ -594,8 +596,8 @@
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#10B981" />
                             </marker>
                         </defs>
-                        <line x1="40" y1="100" x2="460" y2="100" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-chasles)" />
+                        <line x1="40" y1="100" x2="460" y2="100" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-chasles)" />
                         <!-- Points -->
                         <circle cx="100" cy="100" r="5" fill="#FCD34D" />
                         <text x="85" y="85" class="text-sm font-bold fill-[#FCD34D]">A</text>
@@ -607,14 +609,14 @@
                         <text x="365" y="85" class="text-sm font-bold fill-[#EF4444]">C</text>
                         <text x="365" y="130" class="text-xs fill-[#EF4444]">x = 7</text>
                         <!-- Vecteurs -->
-                        <line x1="100" y1="100" x2="220" y2="100" stroke="#FCD34D" strokeWidth="3"
-                            markerEnd="url(#arrow-chasles-AB)" />
+                        <line x1="100" y1="100" x2="220" y2="100" stroke="#FCD34D" stroke-width="3"
+                            marker-end="url(#arrow-chasles-AB)" />
                         <text x="145" y="70" class="text-xs font-bold fill-[#FCD34D]">\( \overline{AB} = 3 \)</text>
-                        <line x1="220" y1="100" x2="360" y2="100" stroke="#3B82F6" strokeWidth="3"
-                            markerEnd="url(#arrow-chasles-BC)" />
+                        <line x1="220" y1="100" x2="360" y2="100" stroke="#3B82F6" stroke-width="3"
+                            marker-end="url(#arrow-chasles-BC)" />
                         <text x="275" y="70" class="text-xs font-bold fill-[#3B82F6]">\( \overline{BC} = 3 \)</text>
-                        <line x1="100" y1="120" x2="360" y2="120" stroke="#10B981" strokeWidth="3"
-                            markerEnd="url(#arrow-chasles-AC)" />
+                        <line x1="100" y1="120" x2="360" y2="120" stroke="#10B981" stroke-width="3"
+                            marker-end="url(#arrow-chasles-AC)" />
                         <text x="205" y="155" class="text-xs font-bold fill-[#10B981]">\( \overline{AC} = 6 \)</text>
                         <text x="190" y="170" class="text-xs fill-[#10B981]">\( \overline{AB} + \overline{BC} =
                             \overline{AC} \)</text>
@@ -630,48 +632,49 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 3 : PROPRIÉTÉS ET APPLICATIONS -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">3</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
         Propriétés et applications
     </h2>
 
-    <!-- 3.1 Propriétés fondamentales -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 3.1 Propriétés fondamentales -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.1 Propriétés fondamentales
             </h3>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">① Opposé</p>
-                    <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>\( \overline{AB} = -\overline{BA} \)</p>
                         <p class="text-xs text-slate-400">Inverser l'ordre change le signe</p>
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">② Additivité</p>
-                    <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>\( \overline{AB} + \overline{BC} = \overline{AC} \)</p>
                         <p class="text-xs text-slate-400">Relation de Chasles</p>
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">③ Distance</p>
-                    <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>\( |\overline{AB}| = AB \)</p>
                         <p class="text-xs text-slate-400">La valeur absolue donne la distance</p>
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">④ Multiplication par un scalaire</p>
-                    <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                    <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>\( \overline{kAB} = k \cdot \overline{AB} \)</p>
                         <p class="text-xs text-slate-400">La mesure algébrique est linéaire</p>
                     </div>
@@ -679,7 +682,7 @@
             </div>
 
             <div
-                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 text-base text-slate-600 dark:text-slate-400 mt-4">
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
                 <span class="font-bold text-amber-600 dark:text-amber-400 text-lg">💡 Application pratique :</span>
                 <p class="mt-1">
                     En physique, la mesure algébrique est utilisée pour représenter des <strong>déplacements</strong>
@@ -690,20 +693,20 @@
         </div>
 
         <!-- 3.2 Milieu d'un segment -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.2 Milieu d'un segment et mesure algébrique
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Le <strong>milieu</strong> M du segment [AB] est le point vérifiant :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overline{AM} = \overline{MB} \)
                         </p>
@@ -716,9 +719,9 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>A(2) et B(8)</p>
                         <p class="mt-1">\( x_M = \dfrac{2 + 8}{2} = \dfrac{10}{2} = 5 \)</p>
                         <p>\( \overline{AM} = 5 - 2 = 3 \)</p>
@@ -728,9 +731,9 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Autre exemple</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Autre exemple</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>A(-3) et B(5)</p>
                         <p class="mt-1">\( x_M = \dfrac{-3 + 5}{2} = \dfrac{2}{2} = 1 \)</p>
                         <p>\( \overline{AM} = 1 - (-3) = 4 \)</p>
@@ -742,11 +745,13 @@
             </div>
 
             <!-- Figure 5 : Milieu -->
-            <div class="mt-4 p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 5 : Milieu d'un segment</p>
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 5 : Milieu d'un
+                    segment</p>
                 <div class="flex justify-center">
                     <svg width="500" height="160"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-milieu" markerWidth="12" markerHeight="8" refX="10" refY="4"
                                 orient="auto">
@@ -761,8 +766,8 @@
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#3B82F6" />
                             </marker>
                         </defs>
-                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-milieu)" />
+                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-milieu)" />
                         <!-- Points -->
                         <circle cx="100" cy="80" r="5" fill="#FCD34D" />
                         <text x="85" y="65" class="text-sm font-bold fill-[#FCD34D]">A</text>
@@ -774,11 +779,11 @@
                         <text x="415" y="65" class="text-sm font-bold fill-[#EF4444]">B</text>
                         <text x="415" y="105" class="text-xs fill-[#EF4444]">x = 8</text>
                         <!-- Vecteurs -->
-                        <line x1="100" y1="80" x2="300" y2="80" stroke="#FCD34D" strokeWidth="3"
-                            markerEnd="url(#arrow-milieu-AM)" />
+                        <line x1="100" y1="80" x2="300" y2="80" stroke="#FCD34D" stroke-width="3"
+                            marker-end="url(#arrow-milieu-AM)" />
                         <text x="180" y="50" class="text-xs font-bold fill-[#FCD34D]">\( \overline{AM} = 3.5 \)</text>
-                        <line x1="300" y1="80" x2="410" y2="80" stroke="#3B82F6" strokeWidth="3"
-                            markerEnd="url(#arrow-milieu-MB)" />
+                        <line x1="300" y1="80" x2="410" y2="80" stroke="#3B82F6" stroke-width="3"
+                            marker-end="url(#arrow-milieu-MB)" />
                         <text x="340" y="130" class="text-xs font-bold fill-[#3B82F6]">\( \overline{MB} = 3.5 \)</text>
                         <text x="200" y="145" class="text-xs fill-[#10B981]">M est le milieu de [AB]</text>
                     </svg>
@@ -787,21 +792,21 @@
         </div>
 
         <!-- 3.3 Symétrie centrale -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.3 Symétrie centrale et mesure algébrique
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Le point \( A' \) est le <strong>symétrique</strong> de A par rapport au point O si O est le milieu
                     de [AA'].
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overline{OA'} = -\overline{OA} \)
                         </p>
@@ -814,9 +819,9 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>O(0) et A(3)</p>
                         <p class="mt-1">\( \overline{OA} = 3 - 0 = 3 \)</p>
                         <p>\( \overline{OA'} = -3 \)</p>
@@ -826,9 +831,9 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple</p>
-                    <div class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
+                    <div class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                         <p>O(2) et A(5)</p>
                         <p class="mt-1">\( \overline{OA} = 5 - 2 = 3 \)</p>
                         <p>\( \overline{OA'} = -3 \)</p>
@@ -840,12 +845,13 @@
             </div>
 
             <!-- Figure 6 : Symétrie -->
-            <div class="mt-4 p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 6 : Symétrie centrale sur un
-                    axe</p>
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 6 : Symétrie
+                    centrale sur un axe</p>
                 <div class="flex justify-center">
                     <svg width="500" height="160"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <defs>
                             <marker id="arrow-sym" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto">
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#1E293B" />
@@ -859,8 +865,8 @@
                                 <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#EF4444" />
                             </marker>
                         </defs>
-                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" strokeWidth="2"
-                            markerEnd="url(#arrow-sym)" />
+                        <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" stroke-width="2"
+                            marker-end="url(#arrow-sym)" />
                         <!-- Points -->
                         <circle cx="150" cy="80" r="5" fill="#EF4444" />
                         <text x="135" y="65" class="text-sm font-bold fill-[#EF4444]">A'</text>
@@ -872,11 +878,11 @@
                         <text x="355" y="65" class="text-sm font-bold fill-[#3B82F6]">A</text>
                         <text x="355" y="105" class="text-xs fill-[#3B82F6]">x = 3</text>
                         <!-- Vecteurs -->
-                        <line x1="150" y1="80" x2="250" y2="80" stroke="#EF4444" strokeWidth="3"
-                            markerEnd="url(#arrow-sym-neg)" />
+                        <line x1="150" y1="80" x2="250" y2="80" stroke="#EF4444" stroke-width="3"
+                            marker-end="url(#arrow-sym-neg)" />
                         <text x="185" y="50" class="text-xs font-bold fill-[#EF4444]">\( \overline{OA'} = -3 \)</text>
-                        <line x1="250" y1="80" x2="350" y2="80" stroke="#3B82F6" strokeWidth="3"
-                            markerEnd="url(#arrow-sym-pos)" />
+                        <line x1="250" y1="80" x2="350" y2="80" stroke="#3B82F6" stroke-width="3"
+                            marker-end="url(#arrow-sym-pos)" />
                         <text x="280" y="130" class="text-xs font-bold fill-[#3B82F6]">\( \overline{OA} = 3 \)</text>
                         <text x="180" y="145" class="text-xs fill-[#FCD34D]">O est le milieu de [AA']</text>
                     </svg>
@@ -888,269 +894,276 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 4 : EXERCICES DIRIGÉS -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">4</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
         Exercices dirigés avec corrections
     </h2>
 
-    <!-- Exercice 1 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">1</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Calcul de mesures algébriques</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Sur un axe orienté, on donne les abscisses
-                    suivantes :</p>
-            </div>
-        </div>
-        <div class="space-y-2 text-base text-slate-600 dark:text-slate-400 ml-10">
-            <p>A(2), B(7), C(-3), D(5)</p>
-            <p>Calculer :</p>
-        </div>
-        <div class="space-y-2 font-mono text-base text-[#1E293B] dark:text-white ml-10 mt-3">
-            <p>a) \( \overline{AB} \)</p>
-            <p>b) \( \overline{BA} \)</p>
-            <p>c) \( \overline{AC} \)</p>
-            <p>d) \( \overline{CD} \)</p>
-            <p>e) \( \overline{AD} + \overline{DC} \)</p>
-        </div>
+    <div class="space-y-6">
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-2 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = 7 - 2 =
-                    \boldsymbol{5} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overline{BA} = 2 - 7 =
-                    \boldsymbol{-5} \) (on vérifie que \( \overline{BA} = -\overline{AB} \))</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{AC} = -3 - 2 =
-                    \boldsymbol{-5} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \overline{CD} = 5 - (-3) = 5 +
-                    3 = \boldsymbol{8} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \overline{AD} = 5 - 2 = 3 \) et
-                    \( \overline{DC} = -3 - 5 = -8 \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300">\( \overline{AD} + \overline{DC} = 3 + (-8) =
-                    \boldsymbol{-5} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm">On vérifie que \( \overline{AD} +
-                    \overline{DC} = \overline{AC} = -5 \) ✅</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul de mesures
+                        algébriques</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Sur un axe orienté, on donne les
+                        abscisses suivantes :</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 2 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">2</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Milieu et symétrique</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Sur un axe orienté, on donne :</p>
+            <div class="space-y-2 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p>A(2), B(7), C(-3), D(5)</p>
+                <p>Calculer :</p>
             </div>
-        </div>
-        <div class="space-y-2 text-base text-slate-600 dark:text-slate-400 ml-10">
-            <p>A(-4), B(6), O(2)</p>
-            <p>a) Calculer l'abscisse du milieu M de [AB]</p>
-            <p>b) Calculer l'abscisse du symétrique A' de A par rapport à O</p>
-            <p>c) Calculer l'abscisse du symétrique B' de B par rapport à O</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12 mt-3">
+                <p>a) \( \overline{AB} \)</p>
+                <p>b) \( \overline{BA} \)</p>
+                <p>c) \( \overline{AC} \)</p>
+                <p>d) \( \overline{CD} \)</p>
+                <p>e) \( \overline{AD} + \overline{DC} \)</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = 7 - 2 =
+                        \boldsymbol{5} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overline{BA} = 2 - 7 =
+                        \boldsymbol{-5} \) (on vérifie que \( \overline{BA} = -\overline{AB} \))</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{AC} = -3 - 2 =
+                        \boldsymbol{-5} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \overline{CD} = 5 - (-3) =
+                        5 + 3 = \boldsymbol{8} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \overline{AD} = 5 - 2 = 3
+                        \) et \( \overline{DC} = -3 - 5 = -8 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( \overline{AD} + \overline{DC} = 3 + (-8) =
+                        \boldsymbol{-5} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm">On vérifie que \( \overline{AD} +
+                        \overline{DC} = \overline{AC} = -5 \) ✅</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-2 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( x_M = \dfrac{-4 + 6}{2} =
-                    \dfrac{2}{2} = \boldsymbol{1} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( x_{A'} = 2x_O - x_A = 2 \times
-                    2 - (-4) = 4 + 4 = \boldsymbol{8} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( x_{B'} = 2x_O - x_B = 4 - 6 =
-                    \boldsymbol{-2} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">Vérification : O est le milieu de [AA']
-                    car \( \dfrac{-4 + 8}{2} = 2 \) ✅</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Milieu et symétrique</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Sur un axe orienté, on donne :
+                    </p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 3 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">3</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Relation de Chasles</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Sur un axe, on donne A(1), B(4), C(7).</p>
+            <div class="space-y-2 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p>A(-4), B(6), O(2)</p>
+                <p>a) Calculer l'abscisse du milieu M de [AB]</p>
+                <p>b) Calculer l'abscisse du symétrique A' de A par rapport à O</p>
+                <p>c) Calculer l'abscisse du symétrique B' de B par rapport à O</p>
             </div>
-        </div>
-        <div class="space-y-2 font-mono text-base text-[#1E293B] dark:text-white ml-10 mt-3">
-            <p>Vérifier que \( \overline{AB} + \overline{BC} = \overline{AC} \)</p>
-            <p>a) Calculer \( \overline{AB} \)</p>
-            <p>b) Calculer \( \overline{BC} \)</p>
-            <p>c) Calculer \( \overline{AC} \)</p>
-            <p>d) Vérifier la relation</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( x_M = \dfrac{-4 + 6}{2} =
+                        \dfrac{2}{2} = \boldsymbol{1} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( x_{A'} = 2x_O - x_A = 2
+                        \times 2 - (-4) = 4 + 4 = \boldsymbol{8} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( x_{B'} = 2x_O - x_B = 4 - 6
+                        = \boldsymbol{-2} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">Vérification : O est le milieu de
+                        [AA'] car \( \dfrac{-4 + 8}{2} = 2 \) ✅</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-2 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = 4 - 1 =
-                    \boldsymbol{3} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overline{BC} = 7 - 4 =
-                    \boldsymbol{3} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{AC} = 7 - 1 =
-                    \boldsymbol{6} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \overline{AB} + \overline{BC} =
-                    3 + 3 = 6 = \overline{AC} \) ✅</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm">La relation de Chasles est vérifiée !</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Relation de Chasles</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Sur un axe, on donne A(1), B(4),
+                        C(7).</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 4 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">4</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Problème : Distance et mesure</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Deux points A et B ont pour abscisses \( x_A =
-                    -2 \) et \( x_B = 5 \).</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12 mt-3">
+                <p>Vérifier que \( \overline{AB} + \overline{BC} = \overline{AC} \)</p>
+                <p>a) Calculer \( \overline{AB} \)</p>
+                <p>b) Calculer \( \overline{BC} \)</p>
+                <p>c) Calculer \( \overline{AC} \)</p>
+                <p>d) Vérifier la relation</p>
             </div>
-        </div>
-        <div class="space-y-2 font-mono text-base text-[#1E293B] dark:text-white ml-10 mt-3">
-            <p>a) Calculer la mesure algébrique \( \overline{AB} \)</p>
-            <p>b) En déduire la distance AB</p>
-            <p>c) Calculer \( \overline{BA} \)</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = 4 - 1 =
+                        \boldsymbol{3} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overline{BC} = 7 - 4 =
+                        \boldsymbol{3} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{AC} = 7 - 1 =
+                        \boldsymbol{6} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \overline{AB} +
+                        \overline{BC} = 3 + 3 = 6 = \overline{AC} \) ✅</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm">La relation de Chasles est vérifiée !</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-2 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = x_B - x_A = 5 -
-                    (-2) = 5 + 2 = \boldsymbol{7} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( AB = |\overline{AB}| = |7| =
-                    \boldsymbol{7} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{BA} = x_A - x_B = -2
-                    - 5 = \boldsymbol{-7} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm">On vérifie que \( \overline{BA} =
-                    -\overline{AB} = -7 \) ✅</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Problème : Distance et
+                        mesure</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Deux points A et B ont pour
+                        abscisses \( x_A = -2 \) et \( x_B = 5 \).</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 5 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">5</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Application physique</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Un mobile se déplace sur un axe. Ses positions
-                    successives sont :</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12 mt-3">
+                <p>a) Calculer la mesure algébrique \( \overline{AB} \)</p>
+                <p>b) En déduire la distance AB</p>
+                <p>c) Calculer \( \overline{BA} \)</p>
             </div>
-        </div>
-        <div class="space-y-2 text-base text-slate-600 dark:text-slate-400 ml-10">
-            <p>t = 0s : position 2</p>
-            <p>t = 3s : position 8</p>
-            <p>t = 5s : position -1</p>
-            <p>a) Calculer le déplacement entre t=0s et t=3s</p>
-            <p>b) Calculer le déplacement entre t=3s et t=5s</p>
-            <p>c) Calculer le déplacement total entre t=0s et t=5s</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overline{AB} = x_B - x_A =
+                        5 - (-2) = 5 + 2 = \boldsymbol{7} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( AB = |\overline{AB}| = |7|
+                        = \boldsymbol{7} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overline{BA} = x_A - x_B =
+                        -2 - 5 = \boldsymbol{-7} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm">On vérifie que \( \overline{BA} =
+                        -\overline{AB} = -7 \) ✅</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-2 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Déplacement 0→3s : \( 8 - 2 =
-                    \boldsymbol{+6} \) (vers la droite)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Déplacement 3→5s : \( -1 - 8 =
-                    \boldsymbol{-9} \) (vers la gauche)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Déplacement total : \( -1 - 2 =
-                    \boldsymbol{-3} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm">Ou bien : \( +6 + (-9) = -3 \) ✅</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm">Le mobile a parcouru 15 unités (6 + 9) mais
-                    s'est déplacé net de 3 unités vers la gauche.</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Application physique</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Un mobile se déplace sur un axe.
+                        Ses positions successives sont :</p>
+                </div>
             </div>
-        </details>
+            <div class="space-y-2 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p>t = 0s : position 2</p>
+                <p>t = 3s : position 8</p>
+                <p>t = 5s : position -1</p>
+                <p>a) Calculer le déplacement entre t=0s et t=3s</p>
+                <p>b) Calculer le déplacement entre t=3s et t=5s</p>
+                <p>c) Calculer le déplacement total entre t=0s et t=5s</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> Déplacement 0→3s : \( 8 - 2 =
+                        \boldsymbol{+6} \) (vers la droite)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> Déplacement 3→5s : \( -1 - 8 =
+                        \boldsymbol{-9} \) (vers la gauche)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> Déplacement total : \( -1 - 2
+                        = \boldsymbol{-3} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm">Ou bien : \( +6 + (-9) = -3 \) ✅</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm">Le mobile a parcouru 15 unités (6 + 9)
+                        mais s'est déplacé net de 3 unités vers la gauche.</p>
+                </div>
+            </details>
+        </div>
     </div>
 
     <!-- MÉMENTO FINAL -->
     <div
-        class="mt-14 p-6 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
-        <h3 class="text-base font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">🧠 À retenir
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
             absolument</h3>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-base">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Définition</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Définition</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \overline{AB} = x_B - x_A \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Opposé</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Opposé</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \overline{BA} = -\overline{AB} \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Distance</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Distance</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( AB = |\overline{AB}| \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Chasles</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Chasles</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \overline{AB} + \overline{BC} = \overline{AC}
                     \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Milieu</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Milieu</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( x_M = \frac{x_A + x_B}{2} \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Symétrique</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Symétrique</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( x_{A'} = 2x_O - x_A \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Signe</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Signe</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">> 0 : sens positif</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">
                     < 0 : sens négatif</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Application</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Application</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">Déplacements en physique</p>
             </div>
         </div>

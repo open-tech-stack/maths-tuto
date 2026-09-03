@@ -1,0 +1,852 @@
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Relations Métriques dans un Triangle
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Des relations fondamentales entre côtés, angles et aires.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <span
+                class="text-xs font-medium bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] px-3 py-1 rounded-full">Seconde</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Trigonométrie</span>
+            <span
+                class="text-xs font-medium bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 px-3 py-1 rounded-full">Triangle</span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de sinus d'un angle et ses applications</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser les différentes formules de l'aire d'un triangle</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Connaître et utiliser le théorème des sinus</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : HISTOIRE ET DÉFINITIONS                             -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Histoire et définitions
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 1.1 Histoire -->
+        <div class="pl-8 md:pl-12 border-l-4 border-amber-200 dark:border-amber-800">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Histoire des relations métriques
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
+                    <p>
+                        Les relations métriques dans les triangles ont fasciné les mathématiciens depuis l'Antiquité.
+                        Les <strong>Babyloniens</strong> (vers 1800 av. J.-C.) utilisaient déjà des tables de rapports
+                        pour résoudre des problèmes de mesure.
+                    </p>
+                    <p>
+                        Mais c'est <strong>Hipparque</strong> (vers 190-120 av. J.-C.) qui est considéré comme le père
+                        de la <strong>trigonométrie</strong>. Il a créé les premières tables de <strong>cordes</strong>,
+                        ancêtres des sinus.
+                    </p>
+                    <p>
+                        Le mot <strong>"sinus"</strong> vient du latin <em>"sinus"</em> qui signifie "pli" ou "sein". Il
+                        a été introduit par <strong>Gérard de Crémone</strong> (XIIe siècle) en traduisant des textes
+                        arabes. Les Arabes utilisaient le mot <em>"jiba"</em> qui signifiait "pli" ou "poche".
+                    </p>
+                    <p>
+                        Le <strong>théorème des sinus</strong> a été découvert par <strong>Nasir al-Din al-Tusi</strong>
+                        (XIIIe siècle) et redécouvert indépendamment par <strong>Régiomontanus</strong> (XVe siècle) et
+                        <strong>Viète</strong> (XVIe siècle).
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.2 Notations -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Notations dans un triangle
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Conventions</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="text-center">
+                        <p class="text-lg font-bold text-[#1E293B] dark:text-white">Sommets</p>
+                        <p class="text-base text-slate-600 dark:text-slate-300">\( A, B, C \)</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-lg font-bold text-[#1E293B] dark:text-white">Angles</p>
+                        <p class="text-base text-slate-600 dark:text-slate-300">\( \alpha = \widehat{BAC} \), \( \beta =
+                            \widehat{ABC} \), \( \gamma = \widehat{ACB} \)</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-lg font-bold text-[#1E293B] dark:text-white">Côtés</p>
+                        <p class="text-base text-slate-600 dark:text-slate-300">\( a = BC \), \( b = AC \), \( c = AB \)
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-lg font-bold text-[#1E293B] dark:text-white">Périmètre</p>
+                        <p class="text-base text-slate-600 dark:text-slate-300">\( p = a + b + c \)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Figure 1 : Triangle avec notations -->
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 1 : Triangle ABC et ses notations"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":-2.5,"y":-1},{"label":"B","x":2.5,"y":-1},{"label":"C","x":0,"y":3}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"C","label":"α","color":"#EF4444"},{"vertex":"B","from":"A","to":"C","label":"β","color":"#EF4444"},{"vertex":"C","from":"A","to":"B","label":"γ","color":"#EF4444"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Triangle \( ABC \) avec : \( \alpha = \widehat{BAC} \), \( \beta = \widehat{ABC} \), \( \gamma =
+                    \widehat{ACB} \), \( a = BC \), \( b = AC \), \( c = AB \).
+                </div>
+            </div>
+        </div>
+
+        <!-- 1.3 Théorème de Pythagore généralisé -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Théorème de Pythagore généralisé
+            </h3>
+
+            <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème de Pythagore
+                    généralisé</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    Dans un triangle \( ABC \) quelconque, on a :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( a^2 = b^2 + c^2 - 2bc\cos\alpha \)
+                        </p>
+                    </div>
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( b^2 = a^2 + c^2 - 2ac\cos\beta \)
+                        </p>
+                    </div>
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( c^2 = a^2 + b^2 - 2ab\cos\gamma \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-white/70 dark:text-[#1E293B]/70 text-center mt-2">
+                    Cas particulier : si \( \gamma = 90^\circ \), alors \( \cos\gamma = 0 \) et \( c^2 = a^2 + b^2 \)
+                    (théorème de Pythagore).
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : SINUS D'UN ANGLE                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Sinus d'un angle
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 2.1 Définition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Définition du sinus
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Dans un triangle rectangle, le <strong>sinus</strong> d'un angle aigu est le rapport entre la
+                    <strong>longueur du côté opposé</strong> à cet angle et la <strong>longueur de
+                        l'hypoténuse</strong>.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">
+                            \( \sin\alpha = \dfrac{\text{côté opposé}}{\text{hypoténuse}} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( 0 < \sin\alpha < 1 \) pour \( 0^\circ < \alpha < 90^\circ \) </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( \sin(90^\circ - \alpha) = \cos\alpha \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriété 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( \sin\alpha = \sin(180^\circ - \alpha) \)
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 2 : Sinus dans un triangle rectangle -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 2 : Sinus d'un angle dans un triangle rectangle"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":-2,"y":0},{"label":"B","x":2,"y":0},{"label":"C","x":-2,"y":3}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"C","label":"α","color":"#EF4444"},{"vertex":"C","from":"A","to":"B","label":"90°","color":"#10B981"}]'
+                    data-width="500" data-height="400"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Dans le triangle rectangle \( ABC \) en \( C \), \( \sin\alpha = \dfrac{BC}{AB} = \dfrac{\text{côté
+                    opposé}}{\text{hypoténuse}} \).
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Sinus dans un triangle quelconque -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Sinus dans un triangle quelconque
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Dans un triangle quelconque, le <strong>sinus</strong> d'un angle est défini par la
+                    <strong>hauteur</strong> relative à un côté.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">
+                            \( \sin\alpha = \dfrac{h_a}{c} = \dfrac{h_b}{a} = \dfrac{h_c}{b} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Figure 3 : Sinus avec hauteur -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 3 : Sinus et hauteur dans un triangle"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":-2.5,"y":-1},{"label":"B","x":2.5,"y":-1},{"label":"C","x":0,"y":3}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"},{"from":"C","to":"0","color":"#EF4444","dashed":true}]'
+                    data-points='[{"label":"A","x":-2.5,"y":-1},{"label":"B","x":2.5,"y":-1},{"label":"C","x":0,"y":3},{"label":"H","x":0,"y":-1}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"C","label":"α","color":"#EF4444"},{"vertex":"H","from":"C","to":"0","label":"90°","color":"#10B981"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    La hauteur \( h_a = CH \) permet de calculer \( \sin\alpha = \dfrac{h_a}{b} = \dfrac{CH}{AC} \).
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : AIRE D'UN TRIANGLE                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Aire d'un triangle
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 3.1 Formule de base -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Formule fondamentale
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    L'<strong>aire</strong> d'un triangle est égale à la <strong>moitié</strong> du produit de la
+                    <strong>base</strong> par la <strong>hauteur</strong> correspondante.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-slate-300 dark:border-slate-600">
+                        <p class="text-xl font-bold text-[#1E293B] dark:text-white">
+                            \( \mathcal{A} = \dfrac{1}{2} \times \text{base} \times \text{hauteur} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( \mathcal{A} = \dfrac{1}{2}a h_a \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( \mathcal{A} = \dfrac{1}{2}b h_b \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( \mathcal{A} = \dfrac{1}{2}c h_c \)
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.2 Formule avec le sinus -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Formule de l'aire avec le sinus
+            </h3>
+
+            <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    L'aire d'un triangle est égale à la <strong>moitié</strong> du produit de deux côtés par le
+                    <strong>sinus</strong> de l'angle qu'ils forment.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( \mathcal{A} = \dfrac{1}{2}bc\sin\alpha \)
+                        </p>
+                    </div>
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( \mathcal{A} = \dfrac{1}{2}ac\sin\beta \)
+                        </p>
+                    </div>
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-4 py-2 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20 text-center">
+                        <p class="text-lg font-bold text-white dark:text-[#1E293B]">
+                            \( \mathcal{A} = \dfrac{1}{2}ab\sin\gamma \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Démonstration</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( h_c = b\sin\alpha \) donc \( \mathcal{A} = \dfrac{1}{2}c h_c = \dfrac{1}{2}bc\sin\alpha \).
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Remarque</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Cette formule est très utile lorsque l'on connaît deux côtés et l'angle compris entre eux.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Figure 4 : Aire avec sinus -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 4 : Aire d'un triangle avec sinus"
+                    data-center='{"x":0,"y":0,"label":""}' data-radius="0"
+                    data-points='[{"label":"A","x":-2.5,"y":-1},{"label":"B","x":2.5,"y":-1},{"label":"C","x":0,"y":3}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"C","label":"α","color":"#EF4444"}]' data-width="500"
+                    data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    \( \mathcal{A}_{ABC} = \dfrac{1}{2} \times AB \times AC \times \sin\alpha \)
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.3 Formule de Héron -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Formule de Héron
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-xl text-amber-700 dark:text-amber-300 mb-2">📐 Formule de Héron</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                    L'aire d'un triangle dont les côtés mesurent \( a \), \( b \) et \( c \) est donnée par :
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/50 dark:bg-slate-700/50 px-8 py-3 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p class="text-xl font-bold text-amber-700 dark:text-amber-300">
+                            \( \mathcal{A} = \sqrt{p(p-a)(p-b)(p-c)} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-center text-sm text-slate-500 dark:text-slate-400 mt-2">
+                    où \( p = \dfrac{a+b+c}{2} \) est le <strong>demi-périmètre</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Héron d'Alexandrie</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        La formule porte le nom de Héron d'Alexandrie (Ier siècle apr. J.-C.), mathématicien grec.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Utilisation</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Cette formule est très utile lorsque l'on connaît les trois côtés du triangle.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : THÉORÈME DES SINUS                                 -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Théorème des sinus
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- 4.1 Énoncé -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.1 Théorème des sinus
+            </h3>
+
+            <div class="p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
+                <p class="font-bold text-xl text-white dark:text-[#1E293B] text-center mb-3">📐 Théorème des sinus</p>
+                <p class="text-lg text-white/90 dark:text-[#1E293B]/90 text-center leading-relaxed">
+                    Dans tout triangle \( ABC \), les longueurs des côtés sont <strong>proportionnelles</strong> aux
+                    <strong>sinus</strong> des angles opposés.
+                </p>
+                <div class="flex justify-center mt-3">
+                    <div
+                        class="bg-white/10 dark:bg-[#1E293B]/10 px-8 py-3 rounded-xl border-2 border-white/20 dark:border-[#1E293B]/20">
+                        <p class="text-2xl font-bold text-white dark:text-[#1E293B]">
+                            \( \dfrac{a}{\sin\alpha} = \dfrac{b}{\sin\beta} = \dfrac{c}{\sin\gamma} = 2R \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-white/70 dark:text-[#1E293B]/70 text-center mt-2">
+                    où \( R \) est le <strong>rayon du cercle circonscrit</strong> au triangle.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( a = 2R\sin\alpha \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( b = 2R\sin\beta \)
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Forme 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        \( c = 2R\sin\gamma \)
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4.2 Démonstration -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.2 Démonstration du théorème
+            </h3>
+
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+                    <p><strong>1. Construction :</strong> Soit \( O \) le centre du cercle circonscrit au triangle \(
+                        ABC \). Soit \( R = OA = OB = OC \) le rayon.</p>
+                    <p><strong>2. Angle au centre :</strong> L'angle au centre \( \widehat{BOC} \) intercepte le même
+                        arc que \( \widehat{BAC} \). Donc \( \widehat{BOC} = 2\alpha \).</p>
+                    <p><strong>3. Triangle isocèle :</strong> Dans le triangle isocèle \( BOC \), on a \( OB = OC = R
+                        \).</p>
+                    <p><strong>4. Calcul de \( a \) :</strong> Par la formule de l'aire avec sinus ou par la loi des
+                        sinus dans le triangle \( BOC \) :</p>
+                    <p class="ml-4 font-mono">\( a = BC = 2R\sin\left(\dfrac{\widehat{BOC}}{2}\right) = 2R\sin\alpha \)
+                    </p>
+                    <p><strong>5. Généralisation :</strong> De même, \( b = 2R\sin\beta \) et \( c = 2R\sin\gamma \).
+                    </p>
+                    <p><strong>6. Conclusion :</strong> \( \dfrac{a}{\sin\alpha} = \dfrac{b}{\sin\beta} =
+                        \dfrac{c}{\sin\gamma} = 2R \).</p>
+                </div>
+            </div>
+
+            <!-- Figure 5 : Cercle circonscrit -->
+            <div
+                class="mt-4 p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <div data-component="CircleFigure" data-title="Figure 5 : Cercle circonscrit et théorème des sinus"
+                    data-center='{"x":0,"y":0,"label":"O"}' data-radius="3"
+                    data-points='[{"label":"A","x":-1.5,"y":-2.598},{"label":"B","x":2.598,"y":-1.5},{"label":"C","x":-2.598,"y":1.5}]'
+                    data-segments='[{"from":"A","to":"B","color":"#3B82F6"},{"from":"B","to":"C","color":"#3B82F6"},{"from":"C","to":"A","color":"#3B82F6"}]'
+                    data-angles='[{"vertex":"A","from":"B","to":"C","label":"α","color":"#EF4444"},{"vertex":"O","from":"B","to":"C","label":"2α","color":"#3B82F6"}]'
+                    data-width="500" data-height="450"></div>
+                <div class="mt-3 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Le cercle circonscrit de centre \( O \) et de rayon \( R \). L'angle au centre \( \widehat{BOC} =
+                    2\alpha \).
+                </div>
+            </div>
+        </div>
+
+        <!-- 4.3 Remarques et applications -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                4.3 Remarques et applications
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Remarque 1</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Le théorème des sinus permet de <strong>calculer un côté</strong> connaissant un côté et les
+                        angles.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Remarque 2</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Il permet également de <strong>calculer un angle</strong> connaissant deux côtés et un angle.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-lg">📐 Remarque 3</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        Le théorème est valable pour <strong>tous les triangles</strong>, rectangles ou non.
+                    </p>
+                </div>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Application</p>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
+                        En astronomie, le théorème des sinus est utilisé pour calculer des <strong>distances</strong>
+                        inaccessibles (parallaxe).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 5 : TRAVAUX DIRIGÉS                                   -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">5</span>
+        Travaux dirigés : Exercices d'application
+    </h2>
+
+    <div class="space-y-6">
+
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul d'aire avec sinus
+                    </h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Un triangle \( ABC \) a pour
+                        côtés \( AB = 6 \) cm, \( AC = 8 \) cm et \( \alpha = \widehat{BAC} = 30^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer l'aire du triangle.</p>
+                <p>b) En déduire la hauteur issue de \( C \).</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \mathcal{A} = \dfrac{1}{2}
+                        \times 6 \times 8 \times \sin(30^\circ) = \dfrac{1}{2} \times 48 \times \dfrac{1}{2} =
+                        \boldsymbol{12 \text{ cm}^2} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( h_c =
+                        \dfrac{2\mathcal{A}}{c} = \dfrac{24}{6} = \boldsymbol{4 \text{ cm}} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Théorème des sinus</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit un triangle \( ABC \) avec
+                        \( a = 5 \) cm, \( \alpha = 30^\circ \) et \( \beta = 45^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer \( b \).</p>
+                <p>b) Calculer \( c \).</p>
+                <p>c) Calculer le rayon \( R \) du cercle circonscrit.</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( b =
+                        \dfrac{a\sin\beta}{\sin\alpha} = \dfrac{5 \times \sin(45^\circ)}{\sin(30^\circ)} = \dfrac{5
+                        \times \frac{\sqrt{2}}{2}}{\frac{1}{2}} = \boldsymbol{5\sqrt{2} \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \gamma = 180^\circ -
+                        30^\circ - 45^\circ = 105^\circ \). \( c = \dfrac{a\sin\gamma}{\sin\alpha} = \dfrac{5 \times
+                        \sin(105^\circ)}{\sin(30^\circ)} = \boldsymbol{10\sin(105^\circ) \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( R = \dfrac{a}{2\sin\alpha}
+                        = \dfrac{5}{2 \times \frac{1}{2}} = \boldsymbol{5 \text{ cm}} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Formule de Héron</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Un triangle a pour côtés \( a =
+                        13 \) cm, \( b = 14 \) cm et \( c = 15 \) cm.</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer le demi-périmètre.</p>
+                <p>b) Calculer l'aire avec la formule de Héron.</p>
+                <p>c) En déduire la hauteur relative au côté \( a \).</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( p = \dfrac{13 + 14 + 15}{2}
+                        = \boldsymbol{21 \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \mathcal{A} = \sqrt{21
+                        \times 8 \times 7 \times 6} = \sqrt{7056} = \boldsymbol{84 \text{ cm}^2} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( h_a =
+                        \dfrac{2\mathcal{A}}{a} = \dfrac{168}{13} = \boldsymbol{\dfrac{168}{13} \text{ cm}} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calcul d'angles</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Un triangle \( ABC \) a pour
+                        côtés \( a = 6 \) cm, \( b = 8 \) cm et \( c = 10 \) cm.</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Quelle est la nature du triangle ?</p>
+                <p>b) Calculer l'angle \( \alpha \).</p>
+                <p>c) Calculer l'aire.</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( 6^2 + 8^2 = 36 + 64 = 100 =
+                        10^2 \). Le triangle est <strong>rectangle en \( A \).</strong></p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \sin\alpha = \dfrac{a}{c} =
+                        \dfrac{6}{10} = 0,6 \). Donc \( \alpha = \arcsin(0,6) \approx \boldsymbol{36,87^\circ} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \mathcal{A} = \dfrac{1}{2}
+                        \times 6 \times 8 = \boldsymbol{24 \text{ cm}^2} \).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Synthèse</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit un triangle \( ABC \) avec
+                        \( b = 8 \) cm, \( c = 6 \) cm et \( \alpha = 60^\circ \).</p>
+                </div>
+            </div>
+            <div class="space-y-3 text-base md:text-lg text-slate-700 dark:text-slate-300 ml-12">
+                <p>a) Calculer l'aire.</p>
+                <p>b) Calculer \( a \) avec le théorème de Pythagore généralisé.</p>
+                <p>c) Vérifier le théorème des sinus.</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \mathcal{A} = \dfrac{1}{2}
+                        \times 8 \times 6 \times \sin(60^\circ) = 24 \times \dfrac{\sqrt{3}}{2} = \boldsymbol{12\sqrt{3}
+                        \text{ cm}^2} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( a^2 = 8^2 + 6^2 - 2 \times
+                        8 \times 6 \times \cos(60^\circ) = 64 + 36 - 48 = 52 \). Donc \( a = \boldsymbol{2\sqrt{13}
+                        \text{ cm}} \).</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \dfrac{a}{\sin\alpha} =
+                        \dfrac{2\sqrt{13}}{\frac{\sqrt{3}}{2}} = \dfrac{4\sqrt{13}}{\sqrt{3}} \). Vérification avec les
+                        autres rapports.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Sinus</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \sin\alpha =
+                    \dfrac{\text{opposé}}{\text{hypoténuse}} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Aire 1</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \mathcal{A} = \dfrac{1}{2} \times \text{base}
+                    \times \text{hauteur} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Aire 2</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \mathcal{A} = \dfrac{1}{2}bc\sin\alpha \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Héron</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \mathcal{A} = \sqrt{p(p-a)(p-b)(p-c)} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Théorème des sinus</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \dfrac{a}{\sin\alpha} = 2R \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Pythagore généralisé</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( a^2 = b^2 + c^2 - 2bc\cos\alpha \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Cercle circonscrit</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( R = \dfrac{a}{2\sin\alpha} \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Angle supplémentaire</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400">\( \sin(180^\circ - \alpha) = \sin\alpha \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,14 +1,14 @@
 <!-- content/seconde/vecteurs/vecteurs.html -->
-<div class="font-serif text-[#1E293B] dark:text-slate-200 max-w-4xl mx-auto text-[17px] leading-relaxed">
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
 
     <!-- ================================================================================== -->
     <!-- EN-TÊTE DE CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 pb-8 border-b border-slate-200 dark:border-slate-700">
-        <h1 class="text-5xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight">
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
             Les Vecteurs
         </h1>
-        <p class="text-xl text-slate-500 dark:text-slate-400 font-light">
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
             Une exploration complète des vecteurs : de la définition fondamentale aux applications géométriques
         </p>
         <div class="mt-4 flex flex-wrap gap-3">
@@ -24,32 +24,24 @@
     <!-- ================================================================================== -->
     <!-- OBJECTIFS DU CHAPITRE -->
     <!-- ================================================================================== -->
-    <div class="mb-10 p-6 bg-slate-50 dark:bg-slate-800/40 rounded-xl border border-slate-200 dark:border-slate-700">
-        <h2 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
             🎯 Objectifs du chapitre
         </h2>
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-base text-slate-700 dark:text-slate-300">
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Comprendre la notion de vecteur comme un objet mathématique possédant direction, sens et
                     norme</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Maîtriser les opérations fondamentales : somme, différence et multiplication par un
                     scalaire</span>
             </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
                 <span>Savoir utiliser les combinaisons linéaires et la colinéarité</span>
-            </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
-                <span>Appliquer les vecteurs en géométrie : centre de gravité, vecteurs directeurs</span>
-            </li>
-            <li class="flex items-start gap-2">
-                <span class="text-[#1E293B] dark:text-white font-bold mt-0.5">▸</span>
-                <span>Développer une vision géométrique et analytique des vecteurs</span>
             </li>
         </ul>
     </div>
@@ -57,10 +49,10 @@
     <!-- ================================================================================== -->
     <!-- INTRODUCTION : POURQUOI LES VECTEURS ? -->
     <!-- ================================================================================== -->
-    <div class="mb-10 p-6 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
+    <div class="mb-12 p-8 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
         <h2 class="text-xl font-bold text-blue-700 dark:text-blue-300 mb-3">📖 Introduction : Pourquoi les vecteurs ?
         </h2>
-        <div class="space-y-4 text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+        <div class="space-y-4 text-base md:text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
             <p>
                 Imaginez que vous êtes sur une carte et que vous devez indiquer à quelqu'un comment aller d'un point A à
                 un point B.
@@ -77,13 +69,13 @@
                 Il permet de <strong>transporter</strong> des points, de <strong>déplacer</strong> des figures,
                 et de <strong>modéliser</strong> de nombreuses situations physiques (vitesse, force, ...).
             </p>
-            <div class="p-4 bg-white dark:bg-slate-900 rounded-lg border border-blue-200 dark:border-blue-700">
+            <div class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
                 <p class="font-bold text-blue-700 dark:text-blue-300">💡 Application concrète :</p>
-                <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-2">
                     En navigation, un vecteur peut représenter le déplacement d'un bateau : sa vitesse (norme),
                     sa route (direction) et s'il va vers l'avant ou l'arrière (sens).
                 </p>
-                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+                <p class="text-sm md:text-base text-slate-600 dark:text-slate-400 mt-1">
                     En physique, un vecteur représente une force : son intensité (norme), sa direction et son sens.
                 </p>
             </div>
@@ -93,36 +85,37 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 1 : DÉFINITIONS ET PREMIÈRES PROPRIÉTÉS -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-12 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">1</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
         Définitions et premières propriétés
     </h2>
 
-    <!-- 1.1 Définition fondamentale -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 1.1 Qu'est-ce qu'un vecteur ? -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.1 Qu'est-ce qu'un vecteur ? Définition fondamentale
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-6">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Un <strong>vecteur</strong> est un objet mathématique défini par <strong>trois
                         caractéristiques</strong> :
                 </p>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white text-lg">① Direction</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">La droite qui porte le vecteur<br>
                             <span class="text-xs text-slate-400">(l'orientation globale)</span>
                         </p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white text-lg">② Sens</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Le parcours de l'origine vers
                             l'extrémité<br>
@@ -130,7 +123,7 @@
                         </p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white text-lg">③ Norme</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">La longueur du vecteur<br>
                             <span class="text-xs text-slate-400">(la distance parcourue)</span>
@@ -141,10 +134,10 @@
 
             <!-- Exemple concret 1 -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-6">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">✅ Exemple concret 1 : Le
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">✅ Exemple concret 1 : Le
                     déplacement</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Supposons que vous êtes au point A (votre maison) et que vous allez au point B (l'école).
                         Votre déplacement peut être représenté par le vecteur <strong>\( \overrightarrow{AB}
@@ -152,17 +145,17 @@
                     </p>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-2">
                         <div
-                            class="bg-white dark:bg-slate-900 p-3 rounded-lg border border-emerald-200 dark:border-emerald-700 text-center">
+                            class="bg-white dark:bg-slate-900 p-3 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300">Direction</p>
                             <p class="text-sm">La rue qui relie votre maison à l'école</p>
                         </div>
                         <div
-                            class="bg-white dark:bg-slate-900 p-3 rounded-lg border border-emerald-200 dark:border-emerald-700 text-center">
+                            class="bg-white dark:bg-slate-900 p-3 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300">Sens</p>
                             <p class="text-sm">De votre maison vers l'école</p>
                         </div>
                         <div
-                            class="bg-white dark:bg-slate-900 p-3 rounded-lg border border-emerald-200 dark:border-emerald-700 text-center">
+                            class="bg-white dark:bg-slate-900 p-3 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300">Norme</p>
                             <p class="text-sm">La distance entre votre maison et l'école</p>
                         </div>
@@ -178,10 +171,10 @@
 
             <!-- Exemple concret 2 -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-6">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">✅ Exemple concret 2 : La
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">✅ Exemple concret 2 : La
                     vitesse d'un avion</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Un avion vole à 800 km/h vers le Nord-Est. Cette information est un <strong>vecteur
                             vitesse</strong> :
@@ -199,10 +192,10 @@
 
             <!-- Exemple concret 3 -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-6">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">✅ Exemple concret 3 : La force
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">✅ Exemple concret 3 : La force
                 </p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         En physique, une force est représentée par un vecteur. Par exemple, si vous poussez une caisse
                         vers la droite avec une force de 50 N :
@@ -221,21 +214,21 @@
 
             <!-- Notation -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Notation des vecteurs</p>
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Notation des vecteurs</p>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">\( \overrightarrow{AB} \)</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Vecteur d'origine A, d'extrémité B</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">\( \vec{u} \)</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Vecteur nommé u</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">\( \vec{0} \)</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">Vecteur nul (origine = extrémité)</p>
                     </div>
@@ -243,14 +236,14 @@
             </div>
 
             <!-- Figure: Vecteur AB -->
-            <div class="p-5 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-center">Figure 1 : Représentation du
-                    vecteur \( \overrightarrow{AB} \)</p>
+            <div class="p-6 bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3 text-center">Figure 1 : Représentation
+                    du vecteur \( \overrightarrow{AB} \)</p>
                 <div class="flex justify-center">
                     <svg width="400" height="200"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
                         <!-- Grille -->
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="100" x2="350" y2="100" />
                             <line x1="100" y1="50" x2="100" y2="150" />
                             <line x1="200" y1="50" x2="200" y2="150" />
@@ -258,13 +251,13 @@
                         </g>
                         <!-- Point A -->
                         <circle cx="100" cy="120" r="5" fill="#FCD34D" />
-                        <text x="85" y="140" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                        <text x="85" y="142" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                         <!-- Point B -->
                         <circle cx="300" cy="80" r="5" fill="#FCD34D" />
-                        <text x="305" y="75" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                        <text x="305" y="77" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                         <!-- Vecteur -->
-                        <line x1="100" y1="120" x2="300" y2="80" stroke="#FCD34D" strokeWidth="3"
-                            markerEnd="url(#arrowhead-basic)" />
+                        <line x1="100" y1="120" x2="300" y2="80" stroke="#FCD34D" stroke-width="3"
+                            marker-end="url(#arrowhead-basic)" />
                         <!-- Légende -->
                         <text x="180" y="60" class="text-base font-bold fill-[#FCD34D]">\( \overrightarrow{AB} \)</text>
                         <defs>
@@ -276,15 +269,18 @@
                     </svg>
                 </div>
                 <div class="mt-3 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-center">
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Direction :</span>
                         <span class="text-slate-600 dark:text-slate-400">La droite (AB)</span>
                     </div>
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Sens :</span>
                         <span class="text-slate-600 dark:text-slate-400">De A vers B (flèche)</span>
                     </div>
-                    <div class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-lg">
+                    <div
+                        class="p-2 bg-slate-50 dark:bg-slate-700/30 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                         <span class="font-bold text-[#1E293B] dark:text-white">Norme :</span>
                         <span class="text-slate-600 dark:text-slate-400">\( ||\overrightarrow{AB}|| = AB \)</span>
                     </div>
@@ -292,7 +288,7 @@
             </div>
 
             <div
-                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800 text-base text-slate-700 dark:text-slate-300 mt-4">
+                class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800 text-base md:text-lg text-slate-700 dark:text-slate-300 mt-4">
                 <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">📐 Remarque fondamentale :</span><br>
                 <p class="mt-2">
                     Un vecteur est <strong>indépendant de sa position</strong> dans le plan. On peut le
@@ -307,22 +303,22 @@
         </div>
 
         <!-- 1.2 Conséquences immédiates -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.2 Conséquences immédiates et cas particuliers
             </h3>
 
             <!-- Vecteur nul -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">① Le vecteur nul \( \vec{0} \)</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">① Le vecteur nul \( \vec{0} \)</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Le <strong>vecteur nul</strong>, noté \( \vec{0} \), est le vecteur dont l'origine et
                         l'extrémité sont confondues.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
                             \( \overrightarrow{AA} = \vec{0} \) pour tout point A
                         </p>
@@ -332,14 +328,14 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 Si vous restez chez vous (vous ne bougez pas), votre déplacement est le vecteur nul.
                             </p>
                         </div>
                         <div
-                            class="p-3 bg-amber-50 dark:bg-amber-950/30 rounded-lg border border-amber-200 dark:border-amber-800">
+                            class="p-3 bg-amber-50 dark:bg-amber-950/30 rounded-xl border-2 border-amber-200 dark:border-amber-800">
                             <p class="font-bold text-amber-700 dark:text-amber-300 text-sm">💡 Propriété</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \vec{u} + \vec{0} = \vec{u} \) (le vecteur nul est l'élément neutre de l'addition)
@@ -351,30 +347,30 @@
 
             <!-- Vecteurs égaux -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">② Vecteurs égaux</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">② Vecteurs égaux</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Deux vecteurs sont <strong>égaux</strong> si et seulement si ils ont la <strong>même
                             direction</strong>,
                         le <strong>même sens</strong> et la <strong>même norme</strong>.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
                             \( \overrightarrow{AB} = \overrightarrow{CD} \) ⇔ \( ABDC \) est un parallélogramme
                         </p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 Dans un parallélogramme ABCD, \( \overrightarrow{AB} = \overrightarrow{DC} \)
                             </p>
                         </div>
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 Dans un parallélogramme ABCD, \( \overrightarrow{AD} = \overrightarrow{BC} \)
@@ -383,40 +379,40 @@
                     </div>
                     <!-- Figure parallélogramme -->
                     <div
-                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 2 :
                             Parallélogramme ABCD</p>
                         <div class="flex justify-center">
                             <svg width="350" height="200"
-                                class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                                <g stroke="#e2e8f0" strokeWidth="0.5">
+                                class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                                <g stroke="#e2e8f0" stroke-width="0.5">
                                     <line x1="80" y1="150" x2="270" y2="150" />
                                     <line x1="130" y1="50" x2="320" y2="50" />
                                     <line x1="80" y1="150" x2="130" y2="50" />
                                     <line x1="270" y1="150" x2="320" y2="50" />
                                 </g>
                                 <circle cx="80" cy="150" r="4" fill="#FCD34D" />
-                                <text x="65" y="170" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                                <text x="65" y="172" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                                 <circle cx="270" cy="150" r="4" fill="#FCD34D" />
-                                <text x="275" y="170" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                                <text x="275" y="172" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                                 <circle cx="130" cy="50" r="4" fill="#FCD34D" />
-                                <text x="115" y="45" class="text-sm font-bold fill-[#1E293B] dark:fill-white">D</text>
+                                <text x="115" y="47" class="text-sm font-bold fill-[#1E293B] dark:fill-white">D</text>
                                 <circle cx="320" cy="50" r="4" fill="#FCD34D" />
-                                <text x="325" y="45" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                                <text x="325" y="47" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                                 <!-- Vecteurs AB et DC -->
-                                <line x1="80" y1="150" x2="270" y2="150" stroke="#FCD34D" strokeWidth="2"
-                                    markerEnd="url(#arrow-parallel)" />
-                                <line x1="320" y1="50" x2="130" y2="50" stroke="#FCD34D" strokeWidth="2"
-                                    markerEnd="url(#arrow-parallel)" />
+                                <line x1="80" y1="150" x2="270" y2="150" stroke="#FCD34D" stroke-width="2"
+                                    marker-end="url(#arrow-parallel)" />
+                                <line x1="320" y1="50" x2="130" y2="50" stroke="#FCD34D" stroke-width="2"
+                                    marker-end="url(#arrow-parallel)" />
                                 <text x="165" y="145" class="text-xs font-bold fill-[#FCD34D]">\( \overrightarrow{AB}
                                     \)</text>
                                 <text x="215" y="45" class="text-xs font-bold fill-[#FCD34D]">\( \overrightarrow{DC}
                                     \)</text>
                                 <!-- Vecteurs AD et BC -->
-                                <line x1="80" y1="150" x2="130" y2="50" stroke="#3B82F6" strokeWidth="2"
-                                    markerEnd="url(#arrow-blue)" />
-                                <line x1="270" y1="150" x2="320" y2="50" stroke="#3B82F6" strokeWidth="2"
-                                    markerEnd="url(#arrow-blue)" />
+                                <line x1="80" y1="150" x2="130" y2="50" stroke="#3B82F6" stroke-width="2"
+                                    marker-end="url(#arrow-blue)" />
+                                <line x1="270" y1="150" x2="320" y2="50" stroke="#3B82F6" stroke-width="2"
+                                    marker-end="url(#arrow-blue)" />
                                 <text x="95" y="95" class="text-xs font-bold fill-[#3B82F6]">\( \overrightarrow{AD}
                                     \)</text>
                                 <text x="285" y="95" class="text-xs font-bold fill-[#3B82F6]">\( \overrightarrow{BC}
@@ -434,11 +430,13 @@
                             </svg>
                         </div>
                         <div class="mt-2 grid grid-cols-2 gap-2 text-xs text-center">
-                            <div class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded">
+                            <div
+                                class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                                 <span class="font-bold text-emerald-700 dark:text-emerald-300">\( \overrightarrow{AB} =
                                     \overrightarrow{DC} \)</span>
                             </div>
-                            <div class="p-1 bg-blue-50 dark:bg-blue-950/20 rounded">
+                            <div
+                                class="p-1 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
                                 <span class="font-bold text-blue-700 dark:text-blue-300">\( \overrightarrow{AD} =
                                     \overrightarrow{BC} \)</span>
                             </div>
@@ -453,15 +451,15 @@
 
             <!-- Vecteurs opposés -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">③ Vecteurs opposés</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">③ Vecteurs opposés</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Deux vecteurs sont <strong>opposés</strong> s'ils ont la <strong>même direction</strong>,
                         la <strong>même norme</strong>, mais des <strong>sens opposés</strong>.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
                             \( -\overrightarrow{AB} = \overrightarrow{BA} \)
                         </p>
@@ -471,7 +469,7 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 Si \( \vec{u} = \overrightarrow{AB} \), alors \( -\vec{u} = \overrightarrow{BA} \)
@@ -481,7 +479,7 @@
                             </p>
                         </div>
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Propriété</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \vec{u} + (-\vec{u}) = \vec{0} \)
@@ -493,17 +491,17 @@
                     </div>
                     <!-- Figure vecteurs opposés -->
                     <div
-                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 3 : Vecteurs
                             opposés</p>
                         <div class="flex justify-center">
                             <svg width="300" height="100"
-                                class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                                <line x1="50" y1="50" x2="150" y2="50" stroke="#FCD34D" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-opp1)" />
+                                class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                                <line x1="50" y1="50" x2="150" y2="50" stroke="#FCD34D" stroke-width="2.5"
+                                    marker-end="url(#arrow-opp1)" />
                                 <text x="90" y="40" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
-                                <line x1="250" y1="50" x2="150" y2="50" stroke="#EF4444" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-opp2)" />
+                                <line x1="250" y1="50" x2="150" y2="50" stroke="#EF4444" stroke-width="2.5"
+                                    marker-end="url(#arrow-opp2)" />
                                 <text x="190" y="40" class="text-xs font-bold fill-[#EF4444]">\( -\vec{u} \)</text>
                                 <text x="55" y="30" class="text-xs fill-[#1E293B] dark:fill-white">A</text>
                                 <text x="150" y="30" class="text-xs fill-[#1E293B] dark:fill-white">B</text>
@@ -527,16 +525,16 @@
             </div>
 
             <!-- Relation de Chasles -->
-            <div class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">④ La relation de Chasles</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">④ La relation de Chasles</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         La <strong>relation de Chasles</strong> est l'une des propriétés les plus importantes des
                         vecteurs.
                         Elle permet de <strong>décomposer</strong> un vecteur en une somme de vecteurs.
                     </p>
                     <div
-                        class="p-3 bg-[#1E293B] dark:bg-white rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-[#1E293B] dark:bg-white rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-xl font-bold text-white dark:text-[#1E293B]">
                             \( \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC} \)
                         </p>
@@ -545,7 +543,7 @@
                         </p>
                     </div>
                     <div
-                        class="p-4 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-blue-700 dark:text-blue-300 text-sm">🔍 Interprétation géométrique</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
                             Si vous allez de A à B, puis de B à C, c'est comme si vous alliez directement de A à C.
@@ -554,35 +552,35 @@
                     </div>
                     <!-- Figure relation de Chasles -->
                     <div
-                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 4 : Relation
                             de Chasles</p>
                         <div class="flex justify-center">
                             <svg width="400" height="200"
-                                class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                                <g stroke="#e2e8f0" strokeWidth="0.5">
+                                class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                                <g stroke="#e2e8f0" stroke-width="0.5">
                                     <line x1="50" y1="170" x2="350" y2="170" />
                                     <line x1="80" y1="50" x2="160" y2="50" />
                                     <line x1="160" y1="170" x2="80" y2="50" />
                                 </g>
                                 <!-- Points -->
                                 <circle cx="80" cy="170" r="5" fill="#FCD34D" />
-                                <text x="65" y="190" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                                <text x="65" y="192" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                                 <circle cx="160" cy="50" r="5" fill="#FCD34D" />
-                                <text x="165" y="45" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                                <text x="165" y="47" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                                 <circle cx="320" cy="170" r="5" fill="#FCD34D" />
-                                <text x="325" y="190" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                                <text x="325" y="192" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                                 <!-- Vecteurs -->
-                                <line x1="80" y1="170" x2="160" y2="50" stroke="#FCD34D" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-chasles)" />
+                                <line x1="80" y1="170" x2="160" y2="50" stroke="#FCD34D" stroke-width="2.5"
+                                    marker-end="url(#arrow-chasles)" />
                                 <text x="105" y="100" class="text-xs font-bold fill-[#FCD34D]">\( \overrightarrow{AB}
                                     \)</text>
-                                <line x1="160" y1="50" x2="320" y2="170" stroke="#3B82F6" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-chasles-blue)" />
+                                <line x1="160" y1="50" x2="320" y2="170" stroke="#3B82F6" stroke-width="2.5"
+                                    marker-end="url(#arrow-chasles-blue)" />
                                 <text x="230" y="100" class="text-xs font-bold fill-[#3B82F6]">\( \overrightarrow{BC}
                                     \)</text>
-                                <line x1="80" y1="170" x2="320" y2="170" stroke="#10B981" strokeWidth="3"
-                                    markerEnd="url(#arrow-chasles-green)" />
+                                <line x1="80" y1="170" x2="320" y2="170" stroke="#10B981" stroke-width="3"
+                                    marker-end="url(#arrow-chasles-green)" />
                                 <text x="190" y="165" class="text-xs font-bold fill-[#10B981]">\( \overrightarrow{AC} =
                                     \overrightarrow{AB} + \overrightarrow{BC} \)</text>
                                 <defs>
@@ -604,7 +602,7 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple 1</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC} \)
@@ -614,7 +612,7 @@
                             </p>
                         </div>
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple 2</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \overrightarrow{AC} = \overrightarrow{AB} + \overrightarrow{BC} \)
@@ -625,7 +623,7 @@
                         </div>
                     </div>
                     <div
-                        class="p-3 bg-amber-50 dark:bg-amber-950/30 rounded-lg border border-amber-200 dark:border-amber-800 mt-2">
+                        class="p-3 bg-amber-50 dark:bg-amber-950/30 rounded-xl border-2 border-amber-200 dark:border-amber-800 mt-2">
                         <p class="font-bold text-amber-700 dark:text-amber-300 text-sm">💡 Astuce</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             La relation de Chasles peut être généralisée : \( \overrightarrow{AM} + \overrightarrow{MN}
@@ -636,7 +634,7 @@
                         </p>
                     </div>
                     <div
-                        class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                        class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
                         <p class="font-bold text-rose-700 dark:text-rose-300 text-sm">⚠️ Piège fréquent</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             La relation de Chasles ne fonctionne que si l'extrémité du premier vecteur est l'origine du
@@ -649,30 +647,30 @@
         </div>
 
         <!-- 1.3 Direction, sens et norme en détail -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.3 Direction, sens et norme : étude approfondie
             </h3>
 
             <!-- Direction -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">① La direction</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">① La direction</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         La <strong>direction</strong> d'un vecteur est celle de la <strong>droite</strong> qui le porte.
                         Deux vecteurs ont la <strong>même direction</strong> si leurs droites supports sont
                         <strong>parallèles</strong>.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
                             Deux vecteurs colinéaires ont la même direction
                         </p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \overrightarrow{AB} \) et \( \overrightarrow{CD} \) ont la même direction si (AB) //
@@ -680,7 +678,7 @@
                             </p>
                         </div>
                         <div
-                            class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                            class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
                             <p class="font-bold text-rose-700 dark:text-rose-300 text-sm">⚠️ Attention</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 Même direction ≠ même sens. Deux vecteurs peuvent avoir la même direction mais des sens
@@ -690,20 +688,20 @@
                     </div>
                     <!-- Figure direction -->
                     <div
-                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 5 : Vecteurs
                             de même direction</p>
                         <div class="flex justify-center">
                             <svg width="300" height="80"
-                                class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                                <line x1="30" y1="20" x2="120" y2="20" stroke="#FCD34D" strokeWidth="2"
-                                    markerEnd="url(#arrow-dir1)" />
+                                class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                                <line x1="30" y1="20" x2="120" y2="20" stroke="#FCD34D" stroke-width="2"
+                                    marker-end="url(#arrow-dir1)" />
                                 <text x="65" y="15" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
-                                <line x1="180" y1="20" x2="270" y2="20" stroke="#FCD34D" strokeWidth="2"
-                                    markerEnd="url(#arrow-dir1)" />
+                                <line x1="180" y1="20" x2="270" y2="20" stroke="#FCD34D" stroke-width="2"
+                                    marker-end="url(#arrow-dir1)" />
                                 <text x="215" y="15" class="text-xs font-bold fill-[#FCD34D]">\( \vec{v} \)</text>
-                                <line x1="30" y1="60" x2="120" y2="60" stroke="#EF4444" strokeWidth="2"
-                                    markerEnd="url(#arrow-dir2)" />
+                                <line x1="30" y1="60" x2="120" y2="60" stroke="#EF4444" stroke-width="2"
+                                    marker-end="url(#arrow-dir2)" />
                                 <text x="65" y="75" class="text-xs font-bold fill-[#EF4444]">\( \vec{w} \)</text>
                                 <text x="140" y="55" class="text-xs fill-slate-500 dark:fill-slate-400">Même
                                     direction</text>
@@ -729,9 +727,9 @@
 
             <!-- Sens -->
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">② Le sens</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">② Le sens</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Le <strong>sens</strong> d'un vecteur indique l'<strong>orientation</strong> sur sa direction.
                         Pour deux vecteurs de même direction :
@@ -744,17 +742,17 @@
                     </ul>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-2">
                         <div
-                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                             <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">↗ Même sens</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \overrightarrow{AB} \) et \( \overrightarrow{CD} \) pointent dans la même direction
                             </p>
                             <div class="flex justify-center mt-1">
                                 <svg width="120" height="20">
-                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-same1)" />
-                                    <line x1="70" y1="10" x2="110" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-same2)" />
+                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-same1)" />
+                                    <line x1="70" y1="10" x2="110" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-same2)" />
                                     <defs>
                                         <marker id="arrow-same1" markerWidth="8" markerHeight="6" refX="8" refY="3"
                                             orient="auto">
@@ -770,7 +768,7 @@
                             <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Même sens</p>
                         </div>
                         <div
-                            class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-lg border border-rose-200 dark:border-rose-800">
+                            class="p-3 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
                             <p class="font-bold text-rose-700 dark:text-rose-300 text-sm">↘ Sens opposés</p>
                             <p class="text-sm text-slate-600 dark:text-slate-400">
                                 \( \overrightarrow{AB} \) et \( \overrightarrow{DC} \) pointent dans des directions
@@ -778,10 +776,10 @@
                             </p>
                             <div class="flex justify-center mt-1">
                                 <svg width="120" height="20">
-                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-opposite1)" />
-                                    <line x1="110" y1="10" x2="70" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-opposite2)" />
+                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-opposite1)" />
+                                    <line x1="110" y1="10" x2="70" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-opposite2)" />
                                     <defs>
                                         <marker id="arrow-opposite1" markerWidth="8" markerHeight="6" refX="8" refY="3"
                                             orient="auto">
@@ -801,15 +799,15 @@
             </div>
 
             <!-- Norme -->
-            <div class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-2 text-lg">③ La norme</p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-2">③ La norme</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         La <strong>norme</strong> d'un vecteur est sa <strong>longueur</strong>.
                         On la note \( ||\vec{u}|| \) ou simplement la longueur du segment correspondant.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-center font-mono text-lg text-[#1E293B] dark:text-white">
                             \( ||\overrightarrow{AB}|| = AB \)
                         </p>
@@ -819,26 +817,26 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
                         <div
-                            class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                            class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                             <p class="font-bold text-[#1E293B] dark:text-white text-sm">Vecteur nul</p>
                             <p class="text-sm text-slate-500 dark:text-slate-400">\( ||\vec{0}|| = 0 \)</p>
                             <p class="text-xs text-slate-400">Aucune longueur</p>
                         </div>
                         <div
-                            class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                            class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                             <p class="font-bold text-[#1E293B] dark:text-white text-sm">Vecteur unitaire</p>
                             <p class="text-sm text-slate-500 dark:text-slate-400">\( ||\vec{u}|| = 1 \)</p>
                             <p class="text-xs text-slate-400">Longueur = 1 unité</p>
                         </div>
                         <div
-                            class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                            class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                             <p class="font-bold text-[#1E293B] dark:text-white text-sm">Opposé</p>
                             <p class="text-sm text-slate-500 dark:text-slate-400">\( ||-\vec{u}|| = ||\vec{u}|| \)</p>
                             <p class="text-xs text-slate-400">Même longueur</p>
                         </div>
                     </div>
                     <div
-                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                        class="p-3 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                         <p class="font-bold text-emerald-700 dark:text-emerald-300 text-sm">✅ Exemple concret</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             Si \( \vec{u} \) représente un déplacement de 5 km, alors \( ||\vec{u}|| = 5 \) km.
@@ -850,14 +848,14 @@
         </div>
 
         <!-- 1.4 Propriétés fondamentales -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 1.4 Propriétés fondamentales et résumé
             </h3>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-base md:text-lg">
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">① Égalité des vecteurs</p>
                     <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>Deux vecteurs sont égaux si et seulement si :</p>
@@ -869,7 +867,7 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">② Vecteurs colinéaires</p>
                     <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>Deux vecteurs sont colinéaires s'ils ont la <strong>même direction</strong>.</p>
@@ -878,7 +876,7 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">③ Vecteurs opposés</p>
                     <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>Deux vecteurs opposés ont :</p>
@@ -890,7 +888,7 @@
                     </div>
                 </div>
                 <div
-                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700">
+                    class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border-2 border-slate-200 dark:border-slate-700">
                     <p class="font-bold text-[#1E293B] dark:text-white mb-2">④ Vecteur nul</p>
                     <div class="space-y-2 text-slate-600 dark:text-slate-400">
                         <p>Le vecteur nul est :</p>
@@ -904,45 +902,46 @@
             </div>
 
             <!-- Tableau récapitulatif -->
-            <div class="mt-4 p-5 bg-[#1E293B] dark:bg-white rounded-xl border border-slate-200 dark:border-slate-600">
+            <div
+                class="mt-4 p-6 bg-[#1E293B] dark:bg-white rounded-2xl border-2 border-slate-200 dark:border-slate-600">
                 <p class="font-bold text-white dark:text-[#1E293B] text-center mb-3 text-lg">📊 Tableau récapitulatif
                     des propriétés</p>
                 <div class="overflow-x-auto">
                     <table class="w-full text-sm border-collapse">
                         <thead>
                             <tr class="bg-slate-700 dark:bg-slate-200 text-white dark:text-[#1E293B]">
-                                <th class="p-2 border border-slate-600 dark:border-slate-300 text-left">Propriété</th>
-                                <th class="p-2 border border-slate-600 dark:border-slate-300 text-left">Notation</th>
-                                <th class="p-2 border border-slate-600 dark:border-slate-300 text-left">Exemple</th>
+                                <th class="p-2 border-2 border-slate-600 dark:border-slate-300 text-left">Propriété</th>
+                                <th class="p-2 border-2 border-slate-600 dark:border-slate-300 text-left">Notation</th>
+                                <th class="p-2 border-2 border-slate-600 dark:border-slate-300 text-left">Exemple</th>
                             </tr>
                         </thead>
                         <tbody class="text-white/90 dark:text-[#1E293B]/90">
                             <tr>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Égalité</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Égalité</td>
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
                                     \vec{v} \)</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Même direction, sens,
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Même direction, sens,
                                     norme</td>
                             </tr>
                             <tr>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Opposé</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Opposé</td>
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
                                     -\vec{v} \)</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Même direction, sens
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Même direction, sens
                                     opposé</td>
                             </tr>
                             <tr>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Colinéarité</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Colinéarité</td>
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300 font-mono">\( \vec{u} =
                                     k\vec{v} \)</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Même direction, \( k \in
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Même direction, \( k \in
                                     \mathbb{R} \)</td>
                             </tr>
                             <tr>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Vecteur nul</td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300 font-mono">\( \vec{0} \)
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Vecteur nul</td>
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300 font-mono">\( \vec{0} \)
                                 </td>
-                                <td class="p-2 border border-slate-600 dark:border-slate-300">Norme nulle</td>
+                                <td class="p-2 border-2 border-slate-600 dark:border-slate-300">Norme nulle</td>
                             </tr>
                         </tbody>
                     </table>
@@ -954,30 +953,31 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 2 : CALCULS VECTORIELS -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">2</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
         Calculs vectoriels
     </h2>
 
-    <!-- 2.1 Somme de vecteurs -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 2.1 Somme de deux vecteurs -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.1 La somme de deux vecteurs
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition de la somme
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition de la somme
                     vectorielle</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     La <strong>somme</strong> de deux vecteurs \( \vec{u} \) et \( \vec{v} \) est le vecteur
                     \( \vec{u} + \vec{v} \) obtenu en plaçant l'origine de \( \vec{v} \) à l'extrémité de \( \vec{u} \).
                 </p>
                 <div class="flex justify-center my-4">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \vec{u} + \vec{v} = \overrightarrow{AC} \)
                         </p>
@@ -987,33 +987,33 @@
                 </div>
                 <!-- Figure somme -->
                 <div
-                    class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                    class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                     <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 6 : Somme de
                         deux vecteurs</p>
                     <div class="flex justify-center">
                         <svg width="400" height="200"
-                            class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                            <g stroke="#e2e8f0" strokeWidth="0.5">
+                            class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                            <g stroke="#e2e8f0" stroke-width="0.5">
                                 <line x1="50" y1="170" x2="350" y2="170" />
                                 <line x1="80" y1="50" x2="160" y2="50" />
                             </g>
                             <circle cx="80" cy="170" r="5" fill="#FCD34D" />
-                            <text x="65" y="190" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                            <text x="65" y="192" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                             <circle cx="160" cy="120" r="5" fill="#FCD34D" />
-                            <text x="165" y="115" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                            <text x="165" y="117" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                             <circle cx="320" cy="170" r="5" fill="#FCD34D" />
-                            <text x="325" y="190" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                            <text x="325" y="192" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                             <!-- Vecteur u -->
-                            <line x1="80" y1="170" x2="160" y2="120" stroke="#FCD34D" strokeWidth="2.5"
-                                markerEnd="url(#arrow-sum)" />
+                            <line x1="80" y1="170" x2="160" y2="120" stroke="#FCD34D" stroke-width="2.5"
+                                marker-end="url(#arrow-sum)" />
                             <text x="110" y="140" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
                             <!-- Vecteur v -->
-                            <line x1="160" y1="120" x2="320" y2="170" stroke="#3B82F6" strokeWidth="2.5"
-                                markerEnd="url(#arrow-sum-blue)" />
+                            <line x1="160" y1="120" x2="320" y2="170" stroke="#3B82F6" stroke-width="2.5"
+                                marker-end="url(#arrow-sum-blue)" />
                             <text x="230" y="140" class="text-xs font-bold fill-[#3B82F6]">\( \vec{v} \)</text>
                             <!-- Vecteur somme -->
-                            <line x1="80" y1="170" x2="320" y2="170" stroke="#10B981" strokeWidth="3"
-                                markerEnd="url(#arrow-sum-green)" />
+                            <line x1="80" y1="170" x2="320" y2="170" stroke="#10B981" stroke-width="3"
+                                marker-end="url(#arrow-sum-green)" />
                             <text x="190" y="165" class="text-xs font-bold fill-[#10B981]">\( \vec{u} + \vec{v}
                                 \)</text>
                             <defs>
@@ -1041,17 +1041,17 @@
 
             <!-- Règle du parallélogramme -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">📐 La règle du parallélogramme
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">📐 La règle du parallélogramme
                 </p>
-                <div class="space-y-3 text-base text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
                     <p>
                         Si \( \overrightarrow{AB} = \vec{u} \) et \( \overrightarrow{AD} = \vec{v} \), alors
                         \( \vec{u} + \vec{v} = \overrightarrow{AC} \), où C est le point tel que ABCD soit un
                         parallélogramme.
                     </p>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700 text-center">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700 text-center">
                         <p class="text-sm text-slate-600 dark:text-slate-400">
                             Dans un parallélogramme ABCD : <span
                                 class="font-bold text-emerald-700 dark:text-emerald-300">\( \overrightarrow{AC} =
@@ -1060,35 +1060,35 @@
                     </div>
                     <!-- Figure parallélogramme -->
                     <div
-                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-emerald-200 dark:border-emerald-700">
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-emerald-200 dark:border-emerald-700">
                         <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 7 : Règle du
                             parallélogramme</p>
                         <div class="flex justify-center">
                             <svg width="350" height="200"
-                                class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                                <g stroke="#e2e8f0" strokeWidth="0.5">
+                                class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                                <g stroke="#e2e8f0" stroke-width="0.5">
                                     <line x1="80" y1="150" x2="270" y2="150" />
                                     <line x1="130" y1="50" x2="320" y2="50" />
                                     <line x1="80" y1="150" x2="130" y2="50" />
                                     <line x1="270" y1="150" x2="320" y2="50" />
                                 </g>
                                 <circle cx="80" cy="150" r="5" fill="#FCD34D" />
-                                <text x="65" y="170" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                                <text x="65" y="172" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                                 <circle cx="270" cy="150" r="5" fill="#FCD34D" />
-                                <text x="275" y="170" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                                <text x="275" y="172" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                                 <circle cx="130" cy="50" r="5" fill="#FCD34D" />
-                                <text x="115" y="45" class="text-sm font-bold fill-[#1E293B] dark:fill-white">D</text>
+                                <text x="115" y="47" class="text-sm font-bold fill-[#1E293B] dark:fill-white">D</text>
                                 <circle cx="320" cy="50" r="5" fill="#FCD34D" />
-                                <text x="325" y="45" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                                <text x="325" y="47" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                                 <!-- Vecteurs -->
-                                <line x1="80" y1="150" x2="270" y2="150" stroke="#FCD34D" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-para)" />
+                                <line x1="80" y1="150" x2="270" y2="150" stroke="#FCD34D" stroke-width="2.5"
+                                    marker-end="url(#arrow-para)" />
                                 <text x="165" y="145" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
-                                <line x1="80" y1="150" x2="130" y2="50" stroke="#3B82F6" strokeWidth="2.5"
-                                    markerEnd="url(#arrow-para-blue)" />
+                                <line x1="80" y1="150" x2="130" y2="50" stroke="#3B82F6" stroke-width="2.5"
+                                    marker-end="url(#arrow-para-blue)" />
                                 <text x="95" y="95" class="text-xs font-bold fill-[#3B82F6]">\( \vec{v} \)</text>
-                                <line x1="80" y1="150" x2="320" y2="50" stroke="#10B981" strokeWidth="3"
-                                    markerEnd="url(#arrow-para-green)" />
+                                <line x1="80" y1="150" x2="320" y2="50" stroke="#10B981" stroke-width="3"
+                                    marker-end="url(#arrow-para-green)" />
                                 <text x="190" y="90" class="text-xs font-bold fill-[#10B981]">\( \vec{u} + \vec{v}
                                     \)</text>
                                 <defs>
@@ -1112,32 +1112,32 @@
             </div>
 
             <!-- Propriétés de l'addition -->
-            <div class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-lg">Propriétés de l'addition vectorielle
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">Propriétés de l'addition vectorielle
                 </p>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">① Associativité</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( (\vec{u} + \vec{v}) + \vec{w} = \vec{u}
                             + (\vec{v} + \vec{w}) \)</p>
                         <p class="text-xs text-slate-400 mt-1">L'ordre des parenthèses n'a pas d'importance</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">② Commutativité</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( \vec{u} + \vec{v} = \vec{v} + \vec{u}
                             \)</p>
                         <p class="text-xs text-slate-400 mt-1">On peut inverser l'ordre des vecteurs</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">③ Élément neutre</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( \vec{u} + \vec{0} = \vec{u} \)</p>
                         <p class="text-xs text-slate-400 mt-1">Le vecteur nul est l'élément neutre</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">④ Opposé</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( \vec{u} + (-\vec{u}) = \vec{0} \)</p>
                         <p class="text-xs text-slate-400 mt-1">La somme d'un vecteur et de son opposé donne le vecteur
@@ -1148,20 +1148,21 @@
         </div>
 
         <!-- 2.2 L'inégalité triangulaire -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.2 L'inégalité triangulaire
             </h3>
 
-            <div class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800 mb-4">
-                <p class="font-bold text-blue-700 dark:text-blue-300 text-center mb-3 text-lg">Inégalité triangulaire
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-4">
+                <p class="font-bold text-xl text-blue-700 dark:text-blue-300 text-center mb-3">Inégalité triangulaire
                 </p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Pour tous vecteurs \( \vec{u} \) et \( \vec{v} \) :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-blue-200 dark:border-blue-700">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-blue-200 dark:border-blue-700">
                         <p class="text-2xl font-bold text-blue-700 dark:text-blue-300">
                             \( ||\vec{u} + \vec{v}|| \leqslant ||\vec{u}|| + ||\vec{v}|| \)
                         </p>
@@ -1171,7 +1172,8 @@
                     L'inégalité triangulaire signifie que la <strong>longueur</strong> de la somme est inférieure ou
                     égale à la <strong>somme des longueurs</strong>.
                 </p>
-                <div class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-lg border border-blue-200 dark:border-blue-700">
+                <div
+                    class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
                     <p class="text-sm text-slate-600 dark:text-slate-400 text-center">
                         💡 C'est comme en géométrie : dans un triangle, la longueur d'un côté est toujours inférieure à
                         la somme des deux autres côtés.
@@ -1181,8 +1183,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Cas d'égalité</p>
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Cas d'égalité</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         \( ||\vec{u} + \vec{v}|| = ||\vec{u}|| + ||\vec{v}|| \) si et seulement si
                         \( \vec{u} \) et \( \vec{v} \) ont le <strong>même sens</strong>.
@@ -1191,8 +1193,9 @@
                         Les vecteurs s'additionnent en alignant leurs longueurs.
                     </p>
                 </div>
-                <div class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border border-rose-200 dark:border-rose-800">
-                    <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">⚠️ Cas extrême</p>
+                <div
+                    class="p-4 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-lg text-rose-700 dark:text-rose-300">⚠️ Cas extrême</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         Si \( \vec{u} \) et \( \vec{v} \) sont de <strong>sens opposés</strong>,
                         alors \( ||\vec{u} + \vec{v}|| = ||\vec{u}|| - ||\vec{v}|| \) (si \( ||\vec{u}|| \geqslant
@@ -1205,32 +1208,32 @@
             </div>
 
             <!-- Figure inégalité triangulaire -->
-            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 8 : L'inégalité
                     triangulaire</p>
                 <div class="flex justify-center">
                     <svg width="400" height="150"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="120" x2="350" y2="120" />
                         </g>
                         <circle cx="80" cy="120" r="5" fill="#FCD34D" />
-                        <text x="65" y="140" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                        <text x="65" y="142" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                         <circle cx="200" cy="40" r="5" fill="#FCD34D" />
-                        <text x="205" y="35" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                        <text x="205" y="37" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                         <circle cx="320" cy="120" r="5" fill="#FCD34D" />
-                        <text x="325" y="140" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                        <text x="325" y="142" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                         <!-- Vecteur u -->
-                        <line x1="80" y1="120" x2="200" y2="40" stroke="#FCD34D" strokeWidth="2.5"
-                            markerEnd="url(#arrow-tri)" />
+                        <line x1="80" y1="120" x2="200" y2="40" stroke="#FCD34D" stroke-width="2.5"
+                            marker-end="url(#arrow-tri)" />
                         <text x="125" y="75" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
                         <!-- Vecteur v -->
-                        <line x1="200" y1="40" x2="320" y2="120" stroke="#3B82F6" strokeWidth="2.5"
-                            markerEnd="url(#arrow-tri-blue)" />
+                        <line x1="200" y1="40" x2="320" y2="120" stroke="#3B82F6" stroke-width="2.5"
+                            marker-end="url(#arrow-tri-blue)" />
                         <text x="255" y="75" class="text-xs font-bold fill-[#3B82F6]">\( \vec{v} \)</text>
                         <!-- Vecteur somme -->
-                        <line x1="80" y1="120" x2="320" y2="120" stroke="#10B981" strokeWidth="3"
-                            markerEnd="url(#arrow-tri-green)" />
+                        <line x1="80" y1="120" x2="320" y2="120" stroke="#10B981" stroke-width="3"
+                            marker-end="url(#arrow-tri-green)" />
                         <text x="190" y="115" class="text-xs font-bold fill-[#10B981]">\( \vec{u} + \vec{v} \)</text>
                         <text x="140" y="25" class="text-xs fill-slate-500 dark:fill-slate-400">\( ||\vec{u} + \vec{v}||
                             \leqslant ||\vec{u}|| + ||\vec{v}|| \)</text>
@@ -1253,33 +1256,33 @@
         </div>
 
         <!-- 2.3 Multiplication par un scalaire -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 2.3 Multiplication d'un vecteur par un nombre réel
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Pour tout vecteur \( \vec{u} \) et tout nombre réel \( k \), le <strong>produit</strong>
                     \( k\vec{u} \) est le vecteur qui a :
                 </p>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">Direction</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">La même que \( \vec{u} \)</p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">Sens</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">
                             \( k > 0 \) : même sens<br>
                             \( k < 0 \) : sens opposé </p>
                     </div>
                     <div
-                        class="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-600 text-center">
+                        class="bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-slate-200 dark:border-slate-600 text-center">
                         <p class="font-bold text-[#1E293B] dark:text-white">Norme</p>
                         <p class="text-sm text-slate-500 dark:text-slate-400">\( ||k\vec{u}|| = |k| \times ||\vec{u}||
                             \)</p>
@@ -1288,30 +1291,30 @@
             </div>
 
             <!-- Figure multiplication -->
-            <div class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 mb-4">
+            <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 mb-4">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 9 : Multiplication
                     par un scalaire</p>
                 <div class="flex justify-center">
                     <svg width="400" height="150"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="80" x2="350" y2="80" />
                         </g>
                         <!-- Vecteur u -->
-                        <line x1="80" y1="80" x2="160" y2="80" stroke="#FCD34D" strokeWidth="2.5"
-                            markerEnd="url(#arrow-mult)" />
+                        <line x1="80" y1="80" x2="160" y2="80" stroke="#FCD34D" stroke-width="2.5"
+                            marker-end="url(#arrow-mult)" />
                         <text x="110" y="70" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
                         <text x="80" y="60" class="text-xs fill-[#1E293B] dark:fill-white">A</text>
                         <text x="160" y="60" class="text-xs fill-[#1E293B] dark:fill-white">B</text>
                         <!-- 2u -->
-                        <line x1="80" y1="120" x2="240" y2="120" stroke="#10B981" strokeWidth="3"
-                            markerEnd="url(#arrow-mult-green)" />
+                        <line x1="80" y1="120" x2="240" y2="120" stroke="#10B981" stroke-width="3"
+                            marker-end="url(#arrow-mult-green)" />
                         <text x="145" y="135" class="text-xs font-bold fill-[#10B981]">\( 2\vec{u} \)</text>
                         <text x="80" y="145" class="text-xs fill-[#1E293B] dark:fill-white">A</text>
                         <text x="240" y="145" class="text-xs fill-[#1E293B] dark:fill-white">C</text>
                         <!-- -2u -->
-                        <line x1="350" y1="80" x2="230" y2="80" stroke="#EF4444" strokeWidth="3"
-                            markerEnd="url(#arrow-mult-red)" />
+                        <line x1="350" y1="80" x2="230" y2="80" stroke="#EF4444" stroke-width="3"
+                            marker-end="url(#arrow-mult-red)" />
                         <text x="275" y="70" class="text-xs font-bold fill-[#EF4444]">\( -2\vec{u} \)</text>
                         <text x="350" y="60" class="text-xs fill-[#1E293B] dark:fill-white">D</text>
                         <text x="230" y="60" class="text-xs fill-[#1E293B] dark:fill-white">E</text>
@@ -1332,15 +1335,18 @@
                     </svg>
                 </div>
                 <div class="grid grid-cols-3 gap-2 text-xs text-center mt-1">
-                    <div class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded">
+                    <div
+                        class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                         <span class="font-bold text-emerald-700 dark:text-emerald-300">\( \vec{u} \)</span>
                         <span class="text-slate-500 dark:text-slate-400"> (norme = 1)</span>
                     </div>
-                    <div class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded">
+                    <div
+                        class="p-1 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
                         <span class="font-bold text-emerald-700 dark:text-emerald-300">\( 2\vec{u} \)</span>
                         <span class="text-slate-500 dark:text-slate-400"> (norme = 2)</span>
                     </div>
-                    <div class="p-1 bg-rose-50 dark:bg-rose-950/30 rounded">
+                    <div
+                        class="p-1 bg-rose-50 dark:bg-rose-950/30 rounded-xl border-2 border-rose-200 dark:border-rose-800">
                         <span class="font-bold text-rose-700 dark:text-rose-300">\( -2\vec{u} \)</span>
                         <span class="text-slate-500 dark:text-slate-400"> (norme = 2, sens opposé)</span>
                     </div>
@@ -1348,12 +1354,12 @@
             </div>
 
             <!-- Propriétés -->
-            <div class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600">
-                <p class="font-bold text-[#1E293B] dark:text-white mb-3 text-lg">Propriétés de la multiplication par un
+            <div class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">Propriétés de la multiplication par un
                     scalaire</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">① Distributivité par rapport à l'addition
                         </p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( k(\vec{u} + \vec{v}) = k\vec{u} +
@@ -1361,7 +1367,7 @@
                         <p class="text-xs text-slate-400 mt-1">On peut distribuer k sur la somme</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">② Distributivité par rapport à l'addition
                             des scalaires</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( (k + l)\vec{u} = k\vec{u} + l\vec{u} \)
@@ -1369,25 +1375,25 @@
                         <p class="text-xs text-slate-400 mt-1">On peut additionner les scalaires</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">③ Associativité mixte</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( k(l\vec{u}) = (kl)\vec{u} \)</p>
                         <p class="text-xs text-slate-400 mt-1">On peut multiplier les scalaires entre eux</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">④ Élément neutre</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( 1\vec{u} = \vec{u} \)</p>
                         <p class="text-xs text-slate-400 mt-1">Multiplier par 1 ne change rien</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">⑤ Absorbant</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( 0\vec{u} = \vec{0} \)</p>
                         <p class="text-xs text-slate-400 mt-1">Multiplier par 0 donne le vecteur nul</p>
                     </div>
                     <div
-                        class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+                        class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="font-bold text-[#1E293B] dark:text-white">⑥ Opposé</p>
                         <p class="text-sm text-slate-600 dark:text-slate-400">\( (-1)\vec{u} = -\vec{u} \)</p>
                         <p class="text-xs text-slate-400 mt-1">Multiplier par -1 donne le vecteur opposé</p>
@@ -1396,7 +1402,7 @@
             </div>
 
             <div
-                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 text-base text-slate-600 dark:text-slate-400 mt-4">
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
                 <span class="font-bold text-amber-600 dark:text-amber-400 text-lg">💡 Important :</span>
                 <p class="mt-1">
                     La multiplication d'un vecteur par un scalaire est une <strong>opération de dilatation</strong> :
@@ -1413,29 +1419,30 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 3 : COMBINAISONS LINÉAIRES ET COLINÉARITÉ -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">3</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
         Combinaisons linéaires et colinéarité
     </h2>
 
-    <!-- 3.1 Combinaisons linéaires -->
     <div class="space-y-8">
-        <div class="pl-10 border-l-2 border-[#1E293B] dark:border-white">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+
+        <!-- 3.1 Combinaisons linéaires -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.1 Définition des combinaisons linéaires
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Une <strong>combinaison linéaire</strong> de vecteurs \( \vec{v}_1, \vec{v}_2, ..., \vec{v}_n \)
                     est un vecteur de la forme :
                 </p>
                 <div class="flex justify-center my-4">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \vec{u} = a_1\vec{v}_1 + a_2\vec{v}_2 + ... + a_n\vec{v}_n \)
                         </p>
@@ -1451,8 +1458,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple simple</p>
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple simple</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         \( \vec{w} = 2\vec{u} - 3\vec{v} \) est une combinaison linéaire de \( \vec{u} \) et \( \vec{v}
                         \)
@@ -1462,8 +1469,9 @@
                         On a multiplié \( \vec{u} \) par 2 et \( \vec{v} \) par -3, puis on a additionné.
                     </p>
                 </div>
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/30 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">💡 Cas particuliers</p>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/30 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">💡 Cas particuliers</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         • Si tous les coefficients sont nuls, on obtient le vecteur nul.<br>
                         • Si un seul coefficient est non nul, on obtient un multiple du vecteur correspondant.<br>
@@ -1474,22 +1482,22 @@
         </div>
 
         <!-- 3.2 Colinéarité -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.2 Vecteurs colinéaires
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition de la
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition de la
                     colinéarité</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Deux vecteurs \( \vec{u} \) et \( \vec{v} \) sont dits <strong>colinéaires</strong> s'il existe
                     un nombre réel \( k \) tel que :
                 </p>
                 <div class="flex justify-center my-4">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \vec{u} = k\vec{v} \) ou \( \vec{v} = k\vec{u} \)
                         </p>
@@ -1499,7 +1507,7 @@
                     Cela signifie que les deux vecteurs ont la <strong>même direction</strong>.
                 </p>
                 <div
-                    class="mt-3 p-3 bg-amber-50 dark:bg-amber-950/30 rounded-lg border border-amber-200 dark:border-amber-800">
+                    class="mt-3 p-3 bg-amber-50 dark:bg-amber-950/30 rounded-xl border-2 border-amber-200 dark:border-amber-800">
                     <p class="text-sm text-slate-600 dark:text-slate-400">
                         💡 Si \( k > 0 \), les vecteurs ont le même sens. Si \( k < 0 \), ils ont des sens opposés. </p>
                 </div>
@@ -1507,10 +1515,10 @@
 
             <!-- Conséquences de la colinéarité -->
             <div
-                class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800 mb-4">
-                <p class="font-bold text-emerald-700 dark:text-emerald-300 mb-2 text-lg">📐 Conséquences de la
+                class="p-6 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800 mb-4">
+                <p class="font-bold text-xl text-emerald-700 dark:text-emerald-300 mb-2">📐 Conséquences de la
                     colinéarité</p>
-                <div class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+                <div class="space-y-3 text-sm md:text-base text-slate-600 dark:text-slate-400">
                     <p><strong>① Parallélisme :</strong> Si \( \overrightarrow{AB} \) et \( \overrightarrow{CD} \) sont
                         colinéaires, alors (AB) // (CD).</p>
                     <p><strong>② Alignement :</strong> Si \( \overrightarrow{AB} \) et \( \overrightarrow{AC} \) sont
@@ -1521,25 +1529,25 @@
             </div>
 
             <!-- Figure colinéarité -->
-            <div class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 mb-4">
+            <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 mb-4">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 10 : Vecteurs
                     colinéaires</p>
                 <div class="flex justify-center">
                     <svg width="400" height="150"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="50" x2="350" y2="50" />
                             <line x1="50" y1="80" x2="350" y2="80" />
                             <line x1="50" y1="110" x2="350" y2="110" />
                         </g>
-                        <line x1="80" y1="50" x2="150" y2="50" stroke="#FCD34D" strokeWidth="2.5"
-                            markerEnd="url(#arrow-col1)" />
+                        <line x1="80" y1="50" x2="150" y2="50" stroke="#FCD34D" stroke-width="2.5"
+                            marker-end="url(#arrow-col1)" />
                         <text x="105" y="40" class="text-xs font-bold fill-[#FCD34D]">\( \vec{u} \)</text>
-                        <line x1="200" y1="50" x2="320" y2="50" stroke="#FCD34D" strokeWidth="2.5"
-                            markerEnd="url(#arrow-col2)" />
+                        <line x1="200" y1="50" x2="320" y2="50" stroke="#FCD34D" stroke-width="2.5"
+                            marker-end="url(#arrow-col2)" />
                         <text x="250" y="40" class="text-xs font-bold fill-[#FCD34D]">\( 2\vec{u} \)</text>
-                        <line x1="80" y1="80" x2="150" y2="80" stroke="#EF4444" strokeWidth="2.5"
-                            markerEnd="url(#arrow-col3)" />
+                        <line x1="80" y1="80" x2="150" y2="80" stroke="#EF4444" stroke-width="2.5"
+                            marker-end="url(#arrow-col3)" />
                         <text x="105" y="95" class="text-xs font-bold fill-[#EF4444]">\( -\vec{u} \)</text>
                         <text x="170" y="75" class="text-xs fill-slate-500 dark:fill-slate-400">Même direction</text>
                         <text x="80" y="120" class="text-xs fill-slate-500 dark:fill-slate-400">Les trois vecteurs sont
@@ -1567,8 +1575,9 @@
 
             <!-- Vecteurs colinéaires et opposés -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Vecteurs colinéaires de même sens
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">📌 Vecteurs colinéaires de même sens
                     </p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         \( \vec{u} = k\vec{v} \) avec \( k > 0 \)
@@ -1577,10 +1586,10 @@
                         direction.</p>
                     <div class="flex justify-center mt-2">
                         <svg width="100" height="20">
-                            <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                markerEnd="url(#arrow-meme)" />
-                            <line x1="60" y1="10" x2="90" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                markerEnd="url(#arrow-meme)" />
+                            <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" stroke-width="2"
+                                marker-end="url(#arrow-meme)" />
+                            <line x1="60" y1="10" x2="90" y2="10" stroke="#FCD34D" stroke-width="2"
+                                marker-end="url(#arrow-meme)" />
                             <defs>
                                 <marker id="arrow-meme" markerWidth="8" markerHeight="6" refX="8" refY="3"
                                     orient="auto">
@@ -1590,8 +1599,9 @@
                         </svg>
                     </div>
                 </div>
-                <div class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border border-rose-200 dark:border-rose-800">
-                    <p class="font-bold text-rose-700 dark:text-rose-300 text-lg">📌 Vecteurs colinéaires de sens
+                <div
+                    class="p-4 bg-rose-50 dark:bg-rose-950/20 rounded-xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-lg text-rose-700 dark:text-rose-300">📌 Vecteurs colinéaires de sens
                         opposés</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         \( \vec{u} = k\vec{v} \) avec \( k < 0 \) </p>
@@ -1599,10 +1609,10 @@
                                 des directions opposées.</p>
                             <div class="flex justify-center mt-2">
                                 <svg width="100" height="20">
-                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-opp)" />
-                                    <line x1="90" y1="10" x2="60" y2="10" stroke="#FCD34D" strokeWidth="2"
-                                        markerEnd="url(#arrow-opp)" />
+                                    <line x1="10" y1="10" x2="50" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-opp)" />
+                                    <line x1="90" y1="10" x2="60" y2="10" stroke="#FCD34D" stroke-width="2"
+                                        marker-end="url(#arrow-opp)" />
                                     <defs>
                                         <marker id="arrow-opp" markerWidth="8" markerHeight="6" refX="8" refY="3"
                                             orient="auto">
@@ -1616,23 +1626,23 @@
         </div>
 
         <!-- 3.3 Vecteurs directeurs et pente -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.3 Vecteurs directeurs et pente
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Vecteur directeur d'une
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Vecteur directeur d'une
                     droite</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Un <strong>vecteur directeur</strong> d'une droite est un vecteur qui a la même direction que cette
                     droite.
                     Toute droite possède une infinité de vecteurs directeurs, tous colinéaires entre eux.
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-lg font-bold text-[#1E293B] dark:text-white">
                             Si une droite a pour équation \( ax + by + c = 0 \), alors \( \vec{u}(-b, a) \) est un
                             vecteur directeur.
@@ -1643,8 +1653,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple</p>
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         Pour la droite d'équation \( 2x - 3y + 5 = 0 \) :<br>
                         \( \vec{u}(3, 2) \) est un vecteur directeur.
@@ -1653,8 +1663,9 @@
                         En effet, \( a = 2, b = -3 \), donc \( \vec{u}(-b, a) = \vec{u}(3, 2) \).
                     </p>
                 </div>
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📊 Pente et vecteur directeur</p>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">📊 Pente et vecteur directeur</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         Si \( \vec{u}(x, y) \) est un vecteur directeur, la pente de la droite est \( m = \frac{y}{x} \)
                         (si \( x \neq 0 \)).
@@ -1666,17 +1677,17 @@
             </div>
 
             <!-- Figure vecteur directeur -->
-            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 11 : Vecteur
                     directeur d'une droite</p>
                 <div class="flex justify-center">
                     <svg width="350" height="200"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="170" x2="330" y2="170" />
-                            <line x1="80" y1="150" x2="200" y2="30" stroke="#FCD34D" strokeWidth="2" />
-                            <line x1="80" y1="150" x2="150" y2="80" stroke="#10B981" strokeWidth="2.5"
-                                markerEnd="url(#arrow-dir)" />
+                            <line x1="80" y1="150" x2="200" y2="30" stroke="#FCD34D" stroke-width="2" />
+                            <line x1="80" y1="150" x2="150" y2="80" stroke="#10B981" stroke-width="2.5"
+                                marker-end="url(#arrow-dir)" />
                         </g>
                         <text x="200" y="25" class="text-xs fill-[#1E293B] dark:fill-white">Droite (d)</text>
                         <text x="155" y="110" class="text-xs font-bold fill-[#10B981]">\( \vec{u} \)</text>
@@ -1697,20 +1708,20 @@
         </div>
 
         <!-- 3.4 Vecteurs unitaires -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.4 Vecteurs unitaires
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Un <strong>vecteur unitaire</strong> est un vecteur de <strong>norme égale à 1</strong>.
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( ||\vec{u}|| = 1 \)
                         </p>
@@ -1721,7 +1732,7 @@
                     vecteur unitaire.
                 </p>
                 <div
-                    class="mt-3 p-3 bg-amber-50 dark:bg-amber-950/30 rounded-lg border border-amber-200 dark:border-amber-800">
+                    class="mt-3 p-3 bg-amber-50 dark:bg-amber-950/30 rounded-xl border-2 border-amber-200 dark:border-amber-800">
                     <p class="text-sm text-slate-600 dark:text-slate-400">
                         💡 Normaliser un vecteur = le diviser par sa norme pour obtenir un vecteur unitaire.
                     </p>
@@ -1730,8 +1741,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Exemple</p>
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Exemple</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         Si \( \vec{v}(3, 4) \), alors \( ||\vec{v}|| = \sqrt{9 + 16} = 5 \).<br>
                         Le vecteur unitaire associé est \( \vec{u}(\frac{3}{5}, \frac{4}{5}) \).
@@ -1741,8 +1752,9 @@
                         \frac{16}{25}} = \sqrt{1} = 1 \)
                     </p>
                 </div>
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Vecteurs de base</p>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">📌 Vecteurs de base</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         \( \vec{i} = (1, 0) \) et \( \vec{j} = (0, 1) \) sont les vecteurs unitaires de base du repère
                         orthonormé.
@@ -1754,21 +1766,21 @@
             </div>
 
             <!-- Figure vecteurs unitaires -->
-            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600">
+            <div class="mt-4 p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 12 : Vecteurs
                     unitaires de base</p>
                 <div class="flex justify-center">
                     <svg width="300" height="200"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="150" x2="280" y2="150" />
                             <line x1="150" y1="30" x2="150" y2="180" />
                         </g>
-                        <line x1="150" y1="150" x2="220" y2="150" stroke="#FCD34D" strokeWidth="3"
-                            markerEnd="url(#arrow-unit1)" />
+                        <line x1="150" y1="150" x2="220" y2="150" stroke="#FCD34D" stroke-width="3"
+                            marker-end="url(#arrow-unit1)" />
                         <text x="180" y="145" class="text-xs font-bold fill-[#FCD34D]">\( \vec{i} \)</text>
-                        <line x1="150" y1="150" x2="150" y2="90" stroke="#3B82F6" strokeWidth="3"
-                            markerEnd="url(#arrow-unit2)" />
+                        <line x1="150" y1="150" x2="150" y2="90" stroke="#3B82F6" stroke-width="3"
+                            marker-end="url(#arrow-unit2)" />
                         <text x="155" y="115" class="text-xs font-bold fill-[#3B82F6]">\( \vec{j} \)</text>
                         <text x="80" y="170" class="text-xs fill-slate-500 dark:fill-slate-400">\( \vec{i} = (1,0) \),
                             \( \vec{j} = (0,1) \)</text>
@@ -1790,21 +1802,21 @@
         </div>
 
         <!-- 3.5 Centre de gravité -->
-        <div class="pl-10 border-l-2 border-slate-200 dark:border-slate-700">
-            <h3 class="text-xl font-bold text-[#1E293B] dark:text-white mb-4">
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
                 3.5 Centre de gravité d'un triangle
             </h3>
 
             <div
-                class="p-5 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-300 dark:border-slate-600 mb-4">
-                <p class="font-bold text-[#1E293B] dark:text-white text-center mb-3 text-lg">Définition</p>
-                <p class="text-base text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-4">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-3">Définition</p>
+                <p class="text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
                     Le <strong>centre de gravité</strong> G d'un triangle ABC est le point d'intersection des médianes.
                     Il vérifie la propriété fondamentale :
                 </p>
                 <div class="flex justify-center my-3">
                     <div
-                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border border-slate-200 dark:border-slate-600">
+                        class="bg-white dark:bg-slate-900 px-8 py-4 rounded-xl border-2 border-slate-200 dark:border-slate-600">
                         <p class="text-2xl font-bold text-[#1E293B] dark:text-white">
                             \( \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \)
                         </p>
@@ -1816,41 +1828,41 @@
             </div>
 
             <!-- Figure centre de gravité -->
-            <div class="p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-600 mb-4">
+            <div class="p-3 bg-white dark:bg-slate-900 rounded-xl border-2 border-slate-200 dark:border-slate-600 mb-4">
                 <p class="text-sm font-bold text-[#1E293B] dark:text-white text-center mb-2">Figure 13 : Centre de
                     gravité d'un triangle</p>
                 <div class="flex justify-center">
                     <svg width="350" height="220"
-                        class="border border-slate-200 dark:border-slate-700 rounded-lg bg-white dark:bg-slate-900">
-                        <g stroke="#e2e8f0" strokeWidth="0.5">
+                        class="border-2 border-slate-200 dark:border-slate-700 rounded-xl bg-white dark:bg-slate-900">
+                        <g stroke="#e2e8f0" stroke-width="0.5">
                             <line x1="50" y1="190" x2="300" y2="190" />
                         </g>
                         <circle cx="80" cy="180" r="5" fill="#FCD34D" />
-                        <text x="65" y="200" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
+                        <text x="65" y="202" class="text-sm font-bold fill-[#1E293B] dark:fill-white">A</text>
                         <circle cx="280" cy="180" r="5" fill="#FCD34D" />
-                        <text x="285" y="200" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
+                        <text x="285" y="202" class="text-sm font-bold fill-[#1E293B] dark:fill-white">B</text>
                         <circle cx="180" cy="40" r="5" fill="#FCD34D" />
-                        <text x="185" y="35" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
+                        <text x="185" y="37" class="text-sm font-bold fill-[#1E293B] dark:fill-white">C</text>
                         <!-- Médianes -->
-                        <line x1="80" y1="180" x2="230" y2="110" stroke="#94A3B8" strokeWidth="1.5"
-                            strokeDasharray="4,4" />
+                        <line x1="80" y1="180" x2="230" y2="110" stroke="#94A3B8" stroke-width="1.5"
+                            stroke-dasharray="4,4" />
                         <circle cx="230" cy="110" r="3" fill="#94A3B8" />
                         <text x="235" y="108" class="text-xs fill-[#94A3B8]">A'</text>
-                        <line x1="280" y1="180" x2="130" y2="110" stroke="#94A3B8" strokeWidth="1.5"
-                            strokeDasharray="4,4" />
+                        <line x1="280" y1="180" x2="130" y2="110" stroke="#94A3B8" stroke-width="1.5"
+                            stroke-dasharray="4,4" />
                         <circle cx="130" cy="110" r="3" fill="#94A3B8" />
                         <text x="115" y="108" class="text-xs fill-[#94A3B8]">B'</text>
-                        <line x1="180" y1="40" x2="180" y2="180" stroke="#94A3B8" strokeWidth="1.5"
-                            strokeDasharray="4,4" />
+                        <line x1="180" y1="40" x2="180" y2="180" stroke="#94A3B8" stroke-width="1.5"
+                            stroke-dasharray="4,4" />
                         <circle cx="180" cy="180" r="3" fill="#94A3B8" />
                         <text x="185" y="178" class="text-xs fill-[#94A3B8]">C'</text>
                         <!-- Centre de gravité -->
                         <circle cx="180" cy="140" r="6" fill="#10B981" />
-                        <text x="165" y="135" class="text-sm font-bold fill-[#10B981]">G</text>
+                        <text x="165" y="137" class="text-sm font-bold fill-[#10B981]">G</text>
                         <!-- Côtés du triangle -->
-                        <line x1="80" y1="180" x2="280" y2="180" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="80" y1="180" x2="180" y2="40" stroke="#1E293B" strokeWidth="1.5" />
-                        <line x1="280" y1="180" x2="180" y2="40" stroke="#1E293B" strokeWidth="1.5" />
+                        <line x1="80" y1="180" x2="280" y2="180" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="80" y1="180" x2="180" y2="40" stroke="#1E293B" stroke-width="1.5" />
+                        <line x1="280" y1="180" x2="180" y2="40" stroke="#1E293B" stroke-width="1.5" />
                         <text x="100" y="190" class="text-xs fill-[#1E293B] dark:fill-white">Les médianes sont
                             concourantes en G</text>
                     </svg>
@@ -1859,8 +1871,8 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div
-                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border border-emerald-200 dark:border-emerald-800">
-                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-lg">✅ Propriétés fondamentales</p>
+                    class="p-4 bg-emerald-50 dark:bg-emerald-950/30 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-lg text-emerald-700 dark:text-emerald-300">✅ Propriétés fondamentales</p>
                     <ul class="text-sm text-slate-600 dark:text-slate-400 mt-2 space-y-2">
                         <li>• \( \overrightarrow{AG} = \frac{2}{3}\overrightarrow{AA'} \) où A' est le milieu de [BC]
                         </li>
@@ -1869,13 +1881,14 @@
                         <li>• \( \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \)</li>
                     </ul>
                 </div>
-                <div class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border border-blue-200 dark:border-blue-800">
-                    <p class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Expression vectorielle</p>
+                <div
+                    class="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-lg text-blue-700 dark:text-blue-300">📌 Expression vectorielle</p>
                     <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
                         Pour tout point O du plan :
                     </p>
                     <div
-                        class="bg-white dark:bg-slate-900 p-3 rounded-lg mt-2 text-center border border-blue-200 dark:border-blue-700">
+                        class="bg-white dark:bg-slate-900 p-3 rounded-xl mt-2 text-center border-2 border-blue-200 dark:border-blue-700">
                         <p class="text-lg font-bold text-[#1E293B] dark:text-white">
                             \( \overrightarrow{OG} = \frac{\overrightarrow{OA} + \overrightarrow{OB} +
                             \overrightarrow{OC}}{3} \)
@@ -1888,7 +1901,7 @@
             </div>
 
             <div
-                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border border-amber-200 dark:border-amber-800 text-base text-slate-600 dark:text-slate-400 mt-4">
+                class="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-4">
                 <span class="font-bold text-amber-600 dark:text-amber-400 text-lg">💡 Démonstration :</span>
                 <p class="mt-1">
                     Si \( \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \), alors
@@ -1906,339 +1919,344 @@
     <!-- ================================================================================== -->
     <!-- PARTIE 4 : EXERCICES DIRIGÉS AVEC CORRECTIONS -->
     <!-- ================================================================================== -->
-    <h2 class="text-3xl font-bold text-[#1E293B] dark:text-white mt-14 mb-6 flex items-center gap-3">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
         <span
-            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center">4</span>
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
         Exercices dirigés avec corrections
     </h2>
 
-    <!-- Exercice 1 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">1</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Calculs de bases avec vecteurs</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Soient les vecteurs \( \vec{u} =
-                    \overrightarrow{AB} \) et \( \vec{v} = \overrightarrow{CD} \). Simplifier :</p>
-            </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>a) \( \overrightarrow{BA} \)</p>
-            <p>b) \( \overrightarrow{DC} \)</p>
-            <p>c) \( \overrightarrow{AB} + \overrightarrow{BC} \) avec \( \overrightarrow{BC} = \vec{v} \)</p>
-            <p>d) \( 2\vec{u} - 3\vec{v} \)</p>
-            <p>e) \( \vec{u} + (-\vec{u}) \)</p>
-        </div>
+    <div class="space-y-6">
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overrightarrow{BA} =
-                    -\overrightarrow{AB} = -\vec{u} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{DC} =
-                    -\overrightarrow{CD} = -\vec{v} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overrightarrow{AB} +
-                    \overrightarrow{BC} = \overrightarrow{AC} = \vec{u} + \vec{v} \) (Relation de Chasles)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( 2\vec{u} - 3\vec{v} \) (déjà
-                    simplifié, c'est une combinaison linéaire)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \vec{u} + (-\vec{u}) = \vec{0}
-                    \) (vecteur nul)</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Calculs de bases avec
+                        vecteurs</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soient les vecteurs \( \vec{u} =
+                        \overrightarrow{AB} \) et \( \vec{v} = \overrightarrow{CD} \). Simplifier :</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 2 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">2</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Colinéarité et détermination</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Déterminer si les vecteurs suivants sont
-                    colinéaires. Justifier.</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( \overrightarrow{BA} \)</p>
+                <p>b) \( \overrightarrow{DC} \)</p>
+                <p>c) \( \overrightarrow{AB} + \overrightarrow{BC} \) avec \( \overrightarrow{BC} = \vec{v} \)</p>
+                <p>d) \( 2\vec{u} - 3\vec{v} \)</p>
+                <p>e) \( \vec{u} + (-\vec{u}) \)</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>a) \( \vec{u}(2, 4) \) et \( \vec{v}(3, 6) \)</p>
-            <p>b) \( \vec{u}(-1, 3) \) et \( \vec{v}(2, -6) \)</p>
-            <p>c) \( \vec{u}(5, 2) \) et \( \vec{v}(10, 4) \)</p>
-            <p>d) \( \vec{u}(2, 3) \) et \( \vec{v}(4, 7) \)</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overrightarrow{BA} =
+                        -\overrightarrow{AB} = -\vec{u} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{DC} =
+                        -\overrightarrow{CD} = -\vec{v} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overrightarrow{AB} +
+                        \overrightarrow{BC} = \overrightarrow{AC} = \vec{u} + \vec{v} \) (Relation de Chasles)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( 2\vec{u} - 3\vec{v} \)
+                        (déjà simplifié, c'est une combinaison linéaire)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \vec{u} + (-\vec{u}) =
+                        \vec{0} \) (vecteur nul)</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \frac{2}{3} = \frac{4}{6} \) →
-                    \( \vec{u} = \frac{2}{3}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \frac{-1}{2} = \frac{3}{-6} \)
-                    → \( \vec{u} = -\frac{1}{2}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \frac{5}{10} = \frac{2}{4} =
-                    \frac{1}{2} \) → \( \vec{u} = \frac{1}{2}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \frac{2}{4} \neq \frac{3}{7} \)
-                    → <strong>Non colinéaires</strong> ❌</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 Astuce : deux vecteurs sont
-                    colinéaires si leurs coordonnées sont proportionnelles.</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Colinéarité et
+                        détermination</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Déterminer si les vecteurs
+                        suivants sont colinéaires. Justifier.</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 3 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">3</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Centre de gravité</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Soit ABC un triangle avec A(1,2), B(4,6),
-                    C(7,2).</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( \vec{u}(2, 4) \) et \( \vec{v}(3, 6) \)</p>
+                <p>b) \( \vec{u}(-1, 3) \) et \( \vec{v}(2, -6) \)</p>
+                <p>c) \( \vec{u}(5, 2) \) et \( \vec{v}(10, 4) \)</p>
+                <p>d) \( \vec{u}(2, 3) \) et \( \vec{v}(4, 7) \)</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>a) Calculer les coordonnées du centre de gravité G.</p>
-            <p>b) Vérifier que \( \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \).</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \frac{2}{3} = \frac{4}{6}
+                        \) → \( \vec{u} = \frac{2}{3}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \frac{-1}{2} = \frac{3}{-6}
+                        \) → \( \vec{u} = -\frac{1}{2}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \frac{5}{10} = \frac{2}{4}
+                        = \frac{1}{2} \) → \( \vec{u} = \frac{1}{2}\vec{v} \). <strong>Colinéaires</strong> ✅</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \frac{2}{4} \neq
+                        \frac{3}{7} \) → <strong>Non colinéaires</strong> ❌</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 Astuce : deux vecteurs sont
+                        colinéaires si leurs coordonnées sont proportionnelles.</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( G(\frac{1+4+7}{3},
-                    \frac{2+6+2}{3}) = G(\frac{12}{3}, \frac{10}{3}) = \boldsymbol{G(4, \frac{10}{3})} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{GA} = A - G =
-                    (1-4, 2-\frac{10}{3}) = (-3, -\frac{4}{3}) \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GB} = (4-4, 6-\frac{10}{3}) = (0,
-                    \frac{8}{3}) \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GC} = (7-4, 2-\frac{10}{3}) = (3,
-                    -\frac{4}{3}) \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GA} + \overrightarrow{GB} +
-                    \overrightarrow{GC} = (-3+0+3, -\frac{4}{3}+\frac{8}{3}-\frac{4}{3}) = (0, 0) \) ✅</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Centre de gravité</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit ABC un triangle avec A(1,2),
+                        B(4,6), C(7,2).</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 4 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">4</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Vecteurs directeurs</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Pour chaque droite, donner un vecteur directeur
-                    et sa pente.</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) Calculer les coordonnées du centre de gravité G.</p>
+                <p>b) Vérifier que \( \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \).</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>a) \( 2x + 3y - 6 = 0 \)</p>
-            <p>b) \( -x + 4y + 2 = 0 \)</p>
-            <p>c) \( y = 3x + 2 \)</p>
-            <p>d) \( y = -\frac{2}{3}x + 1 \)</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( G(\frac{1+4+7}{3},
+                        \frac{2+6+2}{3}) = G(\frac{12}{3}, \frac{10}{3}) = \boldsymbol{G(4, \frac{10}{3})} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{GA} = A - G
+                        = (1-4, 2-\frac{10}{3}) = (-3, -\frac{4}{3}) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GB} = (4-4, 6-\frac{10}{3}) =
+                        (0, \frac{8}{3}) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GC} = (7-4, 2-\frac{10}{3}) =
+                        (3, -\frac{4}{3}) \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300">\( \overrightarrow{GA} + \overrightarrow{GB} +
+                        \overrightarrow{GC} = (-3+0+3, -\frac{4}{3}+\frac{8}{3}-\frac{4}{3}) = (0, 0) \) ✅</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \vec{u}(-3, 2) \), pente \( m =
-                    -\frac{2}{3} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \vec{u}(-4, -1) \), pente \( m
-                    = \frac{1}{4} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( y = 3x + 2 \) → \( \vec{u}(1,
-                    3) \), pente \( m = 3 \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( y = -\frac{2}{3}x + 1 \) → \(
-                    \vec{u}(3, -2) \), pente \( m = -\frac{2}{3} \)</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Vecteurs directeurs</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Pour chaque droite, donner un
+                        vecteur directeur et sa pente.</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 5 -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">5</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Combinaisons linéaires</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Soit \( \vec{u} \) et \( \vec{v} \) deux
-                    vecteurs non colinéaires. Simplifier :</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( 2x + 3y - 6 = 0 \)</p>
+                <p>b) \( -x + 4y + 2 = 0 \)</p>
+                <p>c) \( y = 3x + 2 \)</p>
+                <p>d) \( y = -\frac{2}{3}x + 1 \)</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>a) \( \vec{w} = \frac{1}{2}\vec{u} + \frac{3}{4}\vec{v} \)</p>
-            <p>b) \( \vec{t} = 2\vec{u} - \vec{v} + \vec{u} + 3\vec{v} \)</p>
-            <p>c) \( \vec{s} = 3(\vec{u} + 2\vec{v}) - 2\vec{u} \)</p>
-            <p>d) \( \vec{r} = 2\vec{u} + 3\vec{v} - (\vec{u} - 2\vec{v}) \)</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \vec{u}(-3, 2) \), pente \(
+                        m = -\frac{2}{3} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \vec{u}(-4, -1) \), pente
+                        \( m = \frac{1}{4} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( y = 3x + 2 \) → \(
+                        \vec{u}(1, 3) \), pente \( m = 3 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( y = -\frac{2}{3}x + 1 \) →
+                        \( \vec{u}(3, -2) \), pente \( m = -\frac{2}{3} \)</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \vec{w} = \frac{1}{2}\vec{u} +
-                    \frac{3}{4}\vec{v} \) (déjà simplifié)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \vec{t} = (2\vec{u} + \vec{u})
-                    + (-\vec{v} + 3\vec{v}) = \boldsymbol{3\vec{u} + 2\vec{v}} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \vec{s} = 3\vec{u} + 6\vec{v} -
-                    2\vec{u} = \boldsymbol{\vec{u} + 6\vec{v}} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \vec{r} = 2\vec{u} + 3\vec{v} -
-                    \vec{u} + 2\vec{v} = \boldsymbol{\vec{u} + 5\vec{v}} \)</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">5</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Combinaisons linéaires</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soit \( \vec{u} \) et \( \vec{v}
+                        \) deux vecteurs non colinéaires. Simplifier :</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 6 - Somme vectorielle -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">6</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Somme vectorielle</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Dans un triangle ABC, placer les points et
-                    calculer les sommes vectorielles.</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>a) \( \vec{w} = \frac{1}{2}\vec{u} + \frac{3}{4}\vec{v} \)</p>
+                <p>b) \( \vec{t} = 2\vec{u} - \vec{v} + \vec{u} + 3\vec{v} \)</p>
+                <p>c) \( \vec{s} = 3(\vec{u} + 2\vec{v}) - 2\vec{u} \)</p>
+                <p>d) \( \vec{r} = 2\vec{u} + 3\vec{v} - (\vec{u} - 2\vec{v}) \)</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>Soit ABC un triangle.</p>
-            <p>a) Exprimer \( \overrightarrow{AB} + \overrightarrow{BC} \)</p>
-            <p>b) Exprimer \( \overrightarrow{AC} + \overrightarrow{CB} \)</p>
-            <p>c) \( \overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA} \)</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \vec{w} =
+                        \frac{1}{2}\vec{u} + \frac{3}{4}\vec{v} \) (déjà simplifié)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \vec{t} = (2\vec{u} +
+                        \vec{u}) + (-\vec{v} + 3\vec{v}) = \boldsymbol{3\vec{u} + 2\vec{v}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \vec{s} = 3\vec{u} +
+                        6\vec{v} - 2\vec{u} = \boldsymbol{\vec{u} + 6\vec{v}} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \vec{r} = 2\vec{u} +
+                        3\vec{v} - \vec{u} + 2\vec{v} = \boldsymbol{\vec{u} + 5\vec{v}} \)</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 6 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overrightarrow{AB} +
-                    \overrightarrow{BC} = \overrightarrow{AC} \) (Relation de Chasles)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{AC} +
-                    \overrightarrow{CB} = \overrightarrow{AB} \) (Relation de Chasles)</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overrightarrow{AB} +
-                    \overrightarrow{BC} + \overrightarrow{CA} = \overrightarrow{AC} + \overrightarrow{CA} =
-                    \overrightarrow{AA} = \vec{0} \)</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 Le chemin complet A → B → C → A ramène
-                    au point de départ.</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">6</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Somme vectorielle</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Dans un triangle ABC, placer les
+                        points et calculer les sommes vectorielles.</p>
+                </div>
             </div>
-        </details>
-    </div>
-
-    <!-- Exercice 7 - Inégalité triangulaire -->
-    <div class="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-6">
-        <div class="flex items-start gap-3 mb-4">
-            <span
-                class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-7 h-7 rounded-full flex items-center justify-center mt-0.5">7</span>
-            <div>
-                <h3 class="font-bold text-xl text-[#1E293B] dark:text-white">Inégalité triangulaire</h3>
-                <p class="text-base text-slate-500 dark:text-slate-400">Soient \( \vec{u} \) et \( \vec{v} \) deux
-                    vecteurs. On donne :</p>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>Soit ABC un triangle.</p>
+                <p>a) Exprimer \( \overrightarrow{AB} + \overrightarrow{BC} \)</p>
+                <p>b) Exprimer \( \overrightarrow{AC} + \overrightarrow{CB} \)</p>
+                <p>c) \( \overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CA} \)</p>
             </div>
-        </div>
-        <div class="space-y-3 font-mono text-base text-[#1E293B] dark:text-white ml-10">
-            <p>\( ||\vec{u}|| = 3 \) et \( ||\vec{v}|| = 4 \)</p>
-            <p>a) Quelle est la valeur maximale de \( ||\vec{u} + \vec{v}|| \) ? Dans quel cas ?</p>
-            <p>b) Quelle est la valeur minimale de \( ||\vec{u} + \vec{v}|| \) ? Dans quel cas ?</p>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \overrightarrow{AB} +
+                        \overrightarrow{BC} = \overrightarrow{AC} \) (Relation de Chasles)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \overrightarrow{AC} +
+                        \overrightarrow{CB} = \overrightarrow{AB} \) (Relation de Chasles)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \overrightarrow{AB} +
+                        \overrightarrow{BC} + \overrightarrow{CA} = \overrightarrow{AC} + \overrightarrow{CA} =
+                        \overrightarrow{AA} = \vec{0} \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 Le chemin complet A → B → C → A
+                        ramène au point de départ.</p>
+                </div>
+            </details>
         </div>
 
-        <details class="mt-4 group">
-            <summary
-                class="text-base font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-2 border-t border-slate-200 dark:border-slate-700 pt-3 mt-3">
-                <span class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded group-open:hidden">▶ Voir le
-                    corrigé</span>
+        <!-- Exercice 7 -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-6 md:p-8">
+            <div class="flex items-start gap-4 mb-5">
                 <span
-                    class="text-sm bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded hidden group-open:inline-block">▼
-                    Masquer le corrigé</span>
-            </summary>
-            <div
-                class="mt-3 p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-lg text-base space-y-3 border border-emerald-200 dark:border-emerald-800">
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( ||\vec{u} + \vec{v}||_{max} = 3
-                    + 4 = \boldsymbol{7} \). Cas : \( \vec{u} \) et \( \vec{v} \) ont le même sens.</p>
-                <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( ||\vec{u} + \vec{v}||_{min} =
-                    |4 - 3| = \boldsymbol{1} \). Cas : \( \vec{u} \) et \( \vec{v} \) ont des sens opposés.</p>
-                <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 L'inégalité triangulaire donne : \( 1
-                    \leqslant ||\vec{u} + \vec{v}|| \leqslant 7 \)</p>
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1">7</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Inégalité triangulaire</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Soient \( \vec{u} \) et \(
+                        \vec{v} \) deux vecteurs. On donne :</p>
+                </div>
             </div>
-        </details>
+            <div class="space-y-3 font-mono text-base md:text-lg text-[#1E293B] dark:text-white ml-12">
+                <p>\( ||\vec{u}|| = 3 \) et \( ||\vec{v}|| = 4 \)</p>
+                <p>a) Quelle est la valeur maximale de \( ||\vec{u} + \vec{v}|| \) ? Dans quel cas ?</p>
+                <p>b) Quelle est la valeur minimale de \( ||\vec{u} + \vec{v}|| \) ? Dans quel cas ?</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Voir le
+                        corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( ||\vec{u} + \vec{v}||_{max}
+                        = 3 + 4 = \boldsymbol{7} \). Cas : \( \vec{u} \) et \( \vec{v} \) ont le même sens.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( ||\vec{u} + \vec{v}||_{min}
+                        = |4 - 3| = \boldsymbol{1} \). Cas : \( \vec{u} \) et \( \vec{v} \) ont des sens opposés.</p>
+                    <p class="text-emerald-700 dark:text-emerald-300 text-sm mt-2">💡 L'inégalité triangulaire donne :
+                        \( 1 \leqslant ||\vec{u} + \vec{v}|| \leqslant 7 \)</p>
+                </div>
+            </details>
+        </div>
     </div>
 
     <!-- MÉMENTO FINAL -->
     <div
-        class="mt-14 p-6 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
-        <h3 class="text-base font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">🧠 À retenir
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
             absolument</h3>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-base">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Définition</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Définition</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">Direction, sens, norme</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Somme</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Somme</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">Règle du parallélogramme</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Multiplication</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Multiplication</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( ||k\vec{u}|| = |k| \times ||\vec{u}|| \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Colinéarité</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Colinéarité</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \vec{u} = k\vec{v} \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Vecteur directeur</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Vecteur directeur</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \vec{u}(-b, a) \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Centre de gravité</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Centre de gravité</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( \overrightarrow{GA} + \overrightarrow{GB} +
                     \overrightarrow{GC} = \vec{0} \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Vecteur unitaire</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Vecteur unitaire</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( ||\vec{u}|| = 1 \)</p>
             </div>
             <div>
-                <p class="font-bold text-[#1E293B] dark:text-white">Inégalité triangulaire</p>
+                <p class="font-bold text-[#1E293B] dark:text-white text-lg">Inégalité triangulaire</p>
                 <p class="text-sm text-slate-500 dark:text-slate-400">\( ||\vec{u} + \vec{v}|| \leqslant ||\vec{u}|| +
                     ||\vec{v}|| \)</p>
             </div>

@@ -64,7 +64,7 @@ export default function Sidebar({ onToggle }: { onToggle?: (expanded: boolean) =
           </div>
           {isExpanded && (
             <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-linear-to-r from-white to-slate-300 transition-all duration-300 whitespace-nowrap">
-              WP Maths
+              OL Maths
             </span>
           )}
         </div>

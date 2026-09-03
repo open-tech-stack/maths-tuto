@@ -1,0 +1,907 @@
+<!-- content/seconde/polynomes-fractions/fractions.html -->
+<div class="font-sans text-[#1E293B] dark:text-slate-200 max-w-full">
+
+    <!-- ============================================================ -->
+    <!-- EN-TÊTE DE CHAPITRE                                           -->
+    <!-- ============================================================ -->
+    <div class="mb-12 pb-10 border-b-2 border-slate-200 dark:border-slate-700">
+        <h1 class="text-5xl md:text-6xl font-bold text-[#1E293B] dark:text-white mb-4 tracking-tight leading-tight">
+            Fractions Rationnelles
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light leading-relaxed">
+            Définitions, simplification, décomposition en éléments simples — Maîtriser les quotients de polynômes.
+        </p>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- OBJECTIFS DU CHAPITRE                                        -->
+    <!-- ============================================================ -->
+    <div class="mb-12 p-8 bg-slate-50 dark:bg-slate-800/40 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+        <h2 class="text-base font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-5">
+            🎯 Objectifs du chapitre
+        </h2>
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-base md:text-lg text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Comprendre la notion de fraction rationnelle et son domaine de définition</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Maîtriser la simplification des fractions rationnelles</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <span class="text-[#1E293B] dark:text-white font-bold text-xl mt-0.5">▸</span>
+                <span>Savoir décomposer une fraction rationnelle en éléments simples</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 1 : GÉNÉRALITÉS                                       -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">1</span>
+        Généralités sur les Fractions Rationnelles
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 1.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.1 Introduction — Qu'est-ce qu'une fraction rationnelle ?
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Les fractions rationnelles sont l'analogue des nombres rationnels pour les polynômes.
+                    Elles ont été étudiées par les mathématiciens arabes puis par les européens à partir du XVIᵉ siècle.
+                    La décomposition en éléments simples, en particulier, a été développée par Leibniz et Bernoulli
+                    pour faciliter l'intégration des fonctions rationnelles.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Définition</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Une <strong>fraction rationnelle</strong> est le quotient de deux polynômes \( P(x) \) et \( Q(x)
+                    \),
+                    avec \( Q(x) \neq 0 \). On la note :
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white">
+                            \( F(x) = \dfrac{P(x)}{Q(x)} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Où \( P \) et \( Q \) sont des polynômes, \( Q \neq 0 \). Le degré de la fraction est \( \deg(P) -
+                    \deg(Q) \).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300 font-semibold text-xl mb-2">✅ Exemples de fractions
+                        rationnelles</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li>\( \dfrac{2x + 1}{x - 3} \)</li>
+                        <li>\( \dfrac{x^2 - 4}{x^2 + 1} \)</li>
+                        <li>\( \dfrac{3}{x^2 - 2x + 1} \)</li>
+                        <li>\( \dfrac{x^3 + 2x}{x^2 - 5x + 6} \)</li>
+                    </ul>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="text-rose-700 dark:text-rose-300 font-semibold text-xl mb-2">✗ Expressions non
+                        rationnelles</p>
+                    <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1.5">
+                        <li>\( \sqrt{x} \) (racine)</li>
+                        <li>\( \sin(x) \) (trigonométrique)</li>
+                        <li>\( e^x \) (exponentielle)</li>
+                        <li>\( \ln(x) \) (logarithme)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mt-5">
+                <span class="font-bold text-blue-700 dark:text-blue-300 text-lg">📌 Remarque :</span>
+                <span class="text-base md:text-lg text-slate-600 dark:text-slate-300">
+                    Une fraction rationnelle est définie pour toutes les valeurs de \( x \) sauf celles qui annulent le
+                    dénominateur.
+                    Ces valeurs sont appelées les <strong>pôles</strong> de la fraction.
+                </span>
+            </div>
+        </div>
+
+        <!-- 1.2 Vocabulaire et définitions -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.2 Vocabulaire et définitions fondamentales
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Numérateur et dénominateur</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Dans \( F(x) = \dfrac{P(x)}{Q(x)} \), \( P(x) \) est le <strong>numérateur</strong>
+                        et \( Q(x) \) est le <strong>dénominateur</strong>.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( F(x) = \dfrac{x^2 - 1}{x + 2} \)</p>
+                        <p class="text-sm text-slate-400">Numérateur : \( x^2 - 1 \), Dénominateur : \( x + 2 \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Domaine de définition</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Le <strong>domaine de définition</strong> de \( F(x) = \dfrac{P(x)}{Q(x)} \) est :
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( \mathcal{D}_F = \mathbb{R} \setminus \{x
+                            \mid Q(x) = 0\} \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Tous les réels sauf les racines du dénominateur.</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border-2 border-slate-200 dark:border-slate-700">
+                    <p class="font-bold text-xl text-[#1E293B] dark:text-white mb-3">📐 Pôles</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Les <strong>pôles</strong> d'une fraction rationnelle sont les valeurs qui annulent le
+                        dénominateur.
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-600">
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( F(x) = \dfrac{1}{x - 3} \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Pôle : \( x = 3 \)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Attention :</span>
+                Une fraction rationnelle n'est <strong>pas définie</strong> en ses pôles.
+                Il faut toujours commencer par déterminer le domaine de définition avant toute opération.
+            </div>
+        </div>
+
+        <!-- 1.3 Théorèmes fondamentaux -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                1.3 Théorèmes fondamentaux
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 1 — Égalité de
+                        fractions</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Deux fractions rationnelles \( \dfrac{P_1}{Q_1} \) et \( \dfrac{P_2}{Q_2} \) sont égales
+                        si et seulement si :
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center">\( P_1 \times Q_2 = P_2 \times
+                            Q_1 \)</p>
+                        <p class="text-sm text-slate-400 mt-1">(Produits en croix)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 2 — Simplification
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Une fraction rationnelle peut être simplifiée en divisant le numérateur et le dénominateur
+                        par leur <strong>PGCD</strong> (plus grand commun diviseur).
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center">\( \dfrac{P}{Q} = \dfrac{P \div
+                            D}{Q \div D} \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Où \( D = \text{PGCD}(P, Q) \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 3 — Partie entière
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Toute fraction rationnelle \( \dfrac{P}{Q} \) peut s'écrire comme la somme d'un
+                        <strong>polynôme</strong>
+                        (la partie entière) et d'une fraction <strong>propre</strong> (degré du numérateur &lt; degré du
+                        dénominateur).
+                    </p>
+                    <div
+                        class="mt-3 p-3 bg-white dark:bg-slate-900 rounded-xl border border-blue-200 dark:border-blue-700">
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center">\( \dfrac{P}{Q} = E(x) +
+                            \dfrac{R(x)}{Q(x)} \)</p>
+                        <p class="text-sm text-slate-400 mt-1">Avec \( \deg(R) < \deg(Q) \)</p>
+                    </div>
+                </div>
+                <div
+                    class="p-5 bg-blue-50 dark:bg-blue-950/20 rounded-2xl border-2 border-blue-200 dark:border-blue-800">
+                    <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-2">📐 Théorème 4 — Décomposition en
+                        éléments simples</p>
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Toute fraction rationnelle propre peut être décomposée en une somme de <strong>fractions
+                            élémentaires</strong>
+                        de la forme \( \dfrac{A}{(x - a)^k} \) ou \( \dfrac{Ax + B}{(x^2 + px + q)^k} \).
+                    </p>
+                    <p class="text-sm text-slate-400 mt-2">C'est la fameuse <strong>décomposition en éléments
+                            simples</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 2 : SIMPLIFICATION                                     -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">2</span>
+        Simplification des Fractions Rationnelles
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 2.1 Principe de simplification -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.1 Principe de simplification
+            </h3>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Méthode de simplification
+                </p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    Pour simplifier une fraction rationnelle, on factorise le numérateur et le dénominateur,
+                    puis on <strong>supprime les facteurs communs</strong>.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white">
+                            \( \dfrac{P(x)}{Q(x)} = \dfrac{P_1(x) \times R(x)}{Q_1(x) \times R(x)} =
+                            \dfrac{P_1(x)}{Q_1(x)} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    On simplifie par le facteur commun \( R(x) \).
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé</p>
+                <div class="space-y-3 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <p>Simplifier \( F(x) = \dfrac{x^2 - 4}{x^2 - 5x + 6} \).</p>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 1 :</strong> Factorisation du numérateur.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 4 = (x - 2)(x + 2) \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 2 :</strong> Factorisation du dénominateur.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( x^2 - 5x + 6 = (x - 2)(x - 3) \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 3 :</strong> Simplification par le facteur commun \( (x - 2) \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( F(x) = \dfrac{(x - 2)(x + 2)}{(x - 2)(x -
+                            3)} = \dfrac{x + 2}{x - 3} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Résultat :</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( F(x) = \dfrac{x + 2}{x - 3} \)</p>
+                        <p class="text-sm text-slate-400 mt-1">avec \( x \neq 2 \) et \( x \neq 3 \).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2.2 Cas particuliers -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                2.2 Cas particuliers de simplification
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-base md:text-lg">
+                <div
+                    class="p-5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="font-bold text-emerald-700 dark:text-emerald-300 text-xl mb-2">Cas 1 : Facteur commun
+                        évident</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{3x^2 + 6x}{x^2 + 2x} = \dfrac{3x(x +
+                        2)}{x(x + 2)} = \mathbf{3} \)</p>
+                    <p class="text-sm text-slate-400 mt-1">(avec \( x \neq 0, -2 \))</p>
+                </div>
+                <div
+                    class="p-5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                    <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-2">Cas 2 : Identité remarquable
+                    </p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x^2 - 9}{x + 3} = \dfrac{(x - 3)(x +
+                        3)}{x + 3} = \mathbf{x - 3} \)</p>
+                    <p class="text-sm text-slate-400 mt-1">(avec \( x \neq -3 \))</p>
+                </div>
+                <div
+                    class="p-5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border-2 border-rose-200 dark:border-rose-800">
+                    <p class="font-bold text-rose-700 dark:text-rose-300 text-xl mb-2">Cas 3 : Pas de simplification</p>
+                    <p class="font-mono text-[#1E293B] dark:text-white">\( \dfrac{x^2 + 1}{x^2 - 1} \)</p>
+                    <p class="text-slate-600 dark:text-slate-400">Pas de facteur commun → irréductible.</p>
+                    <p class="text-sm text-slate-400 mt-1">\( x \neq -1, 1 \)</p>
+                </div>
+            </div>
+
+            <div
+                class="p-5 bg-red-50 dark:bg-red-950/20 rounded-2xl border-2 border-red-200 dark:border-red-800 text-base md:text-lg text-slate-600 dark:text-slate-400 mt-5">
+                <span class="font-bold text-red-600 dark:text-red-400 text-lg">⚠️ Piège fréquent :</span>
+                On ne simplifie <strong>jamais</strong> des termes dans une somme ou une différence.
+                On ne peut simplifier que des <strong>facteurs</strong> (produits).
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 3 : DÉCOMPOSITION EN ÉLÉMENTS SIMPLES                  -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">3</span>
+        Décomposition en Éléments Simples
+    </h2>
+
+    <div class="space-y-10">
+
+        <!-- 3.1 Introduction -->
+        <div class="pl-8 md:pl-12 border-l-4 border-[#1E293B] dark:border-white">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.1 Introduction à la décomposition en éléments simples
+            </h3>
+
+            <div
+                class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800 mb-5">
+                <p class="text-base font-bold text-amber-700 dark:text-amber-300 mb-2">📖 Histoire</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                    La décomposition en éléments simples a été développée par John Bernoulli et Gottfried Leibniz
+                    à la fin du XVIIᵉ siècle. Elle est devenue un outil fondamental en analyse pour l'intégration
+                    des fonctions rationnelles et la résolution d'équations différentielles.
+                </p>
+            </div>
+
+            <div
+                class="p-6 bg-slate-100 dark:bg-slate-800 rounded-2xl border-2 border-slate-300 dark:border-slate-600 mb-5">
+                <p class="font-bold text-xl text-[#1E293B] dark:text-white text-center mb-4">Principe</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-300 text-center leading-relaxed">
+                    La décomposition en éléments simples consiste à écrire une fraction rationnelle
+                    <strong>propre</strong>
+                    (\( \deg(P) < \deg(Q) \)) comme une somme de <strong>fractions plus simples</strong>.
+                </p>
+                <div class="flex justify-center my-4">
+                    <div
+                        class="bg-white dark:bg-slate-900 px-8 py-5 rounded-2xl border-2 border-slate-200 dark:border-slate-600 text-center">
+                        <p class="text-xl md:text-2xl font-bold text-[#1E293B] dark:text-white">
+                            \( \dfrac{P(x)}{Q(x)} = \sum \dfrac{A_i}{(x - a_i)^{k_i}} + \sum \dfrac{B_j x + C_j}{(x^2 +
+                            p_j x + q_j)^{l_j}} \)
+                        </p>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    Les \( A_i, B_j, C_j \) sont des constantes réelles à déterminer.
+                </p>
+            </div>
+        </div>
+
+        <!-- 3.2 Méthode pratique de décomposition -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.2 Méthode pratique de décomposition
+            </h3>
+
+            <div
+                class="p-6 bg-blue-50 dark:bg-blue-950/30 rounded-2xl border-2 border-blue-200 dark:border-blue-800 mb-5">
+                <p class="font-bold text-blue-700 dark:text-blue-300 text-xl mb-4">📐 Étapes de la décomposition</p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 1 — Vérification</p>
+                        <p class="mt-1">S'assurer que la fraction est <strong>propre</strong> (degré du numérateur &lt;
+                            degré du dénominateur).</p>
+                        <p class="text-sm text-slate-400 mt-1">Si ce n'est pas le cas, on effectue la division
+                            euclidienne.</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 2 — Factorisation</p>
+                        <p class="mt-1">Factoriser complètement le dénominateur \( Q(x) \) dans \( \mathbb{R} \).</p>
+                        <p class="text-sm text-slate-400 mt-1">On obtient des facteurs de degré 1 ou 2 irréductibles.
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 3 — Structure</p>
+                        <p class="mt-1">Déterminer la structure de la décomposition selon les facteurs :</p>
+                        <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1 mt-2">
+                            <li>Facteur \( (x - a)^k \) → termes \( \dfrac{A_1}{x-a} + \dfrac{A_2}{(x-a)^2} + \dots +
+                                \dfrac{A_k}{(x-a)^k} \)</li>
+                            <li>Facteur \( (x^2 + px + q)^l \) (irréductible) → termes \( \dfrac{B_1 x + C_1}{x^2 + px +
+                                q} + \dots + \dfrac{B_l x + C_l}{(x^2 + px + q)^l} \)</li>
+                        </ul>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-blue-200 dark:border-blue-700">
+                        <p class="font-bold text-[#1E293B] dark:text-white">Étape 4 — Détermination des coefficients</p>
+                        <p class="mt-1">On détermine les constantes en :</p>
+                        <ul class="list-disc pl-5 text-slate-600 dark:text-slate-400 space-y-1 mt-2">
+                            <li>Multipliant par le dénominateur commun</li>
+                            <li>Identifiant les coefficients des puissances de \( x \)</li>
+                            <li>Ou en évaluant en des valeurs particulières (méthode des pôles)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exemple détaillé -->
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple détaillé</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4">
+                    Décomposer \( F(x) = \dfrac{3x + 5}{(x - 1)(x + 2)} \) en éléments simples.
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 1 :</strong> La fraction est déjà propre (\( \deg = 1 < 2 \)).</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 2 :</strong> Le dénominateur est déjà factorisé : \( (x - 1)(x + 2) \).</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 3 :</strong> Structure de la décomposition.</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center text-xl mt-2">\( \dfrac{3x +
+                            5}{(x - 1)(x + 2)} = \dfrac{A}{x - 1} + \dfrac{B}{x + 2} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Étape 4 :</strong> Détermination des coefficients.</p>
+                        <p class="mt-2">On multiplie par \( (x - 1)(x + 2) \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 3x + 5 = A(x + 2) + B(x - 1) \)</p>
+                        <p class="mt-2">On identifie les coefficients :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 3x + 5 = (A + B)x + (2A - B) \)</p>
+                        <div class="mt-2 p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg">
+                            <p>\( A + B = 3 \)</p>
+                            <p>\( 2A - B = 5 \)</p>
+                        </div>
+                        <p class="mt-2">En résolvant :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( A = \frac{8}{3} \) et \( B = \frac{1}{3}
+                            \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Résultat :</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 text-xl">
+                            \( \dfrac{3x + 5}{(x - 1)(x + 2)} = \dfrac{8/3}{x - 1} + \dfrac{1/3}{x + 2} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3.3 Cas des pôles multiples -->
+        <div class="pl-8 md:pl-12 border-l-4 border-slate-200 dark:border-slate-700">
+            <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] dark:text-white mb-4">
+                3.3 Cas des pôles multiples
+            </h3>
+
+            <div
+                class="p-6 bg-amber-50 dark:bg-amber-950/20 rounded-2xl border-2 border-amber-200 dark:border-amber-800">
+                <p class="font-bold text-amber-700 dark:text-amber-300 text-xl mb-4">📝 Exemple avec pôle multiple</p>
+                <p class="text-base md:text-lg text-slate-600 dark:text-slate-400 mb-4">
+                    Décomposer \( F(x) = \dfrac{2x^2 + 3x + 1}{(x - 1)^2(x + 2)} \) en éléments simples.
+                </p>
+                <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400">
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Structure :</strong> Le dénominateur a un pôle double en \( x = 1 \).</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white text-center text-xl mt-2">
+                            \( \dfrac{2x^2 + 3x + 1}{(x - 1)^2(x + 2)} = \dfrac{A}{x - 1} + \dfrac{B}{(x - 1)^2} +
+                            \dfrac{C}{x + 2} \)
+                        </p>
+                    </div>
+                    <div
+                        class="p-4 bg-white dark:bg-slate-900 rounded-xl border-2 border-amber-200 dark:border-amber-700">
+                        <p><strong>Détermination des coefficients :</strong></p>
+                        <p class="mt-2">On multiplie par \( (x - 1)^2(x + 2) \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2x^2 + 3x + 1 = A(x - 1)(x + 2) + B(x +
+                            2) + C(x - 1)^2 \)</p>
+                        <p class="mt-2">On évalue en \( x = 1 \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2 + 3 + 1 = B(3) \) → \( 6 = 3B \) → \( B
+                            = 2 \)</p>
+                        <p class="mt-2">On évalue en \( x = -2 \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 8 - 6 + 1 = C(-3)^2 \) → \( 3 = 9C \) →
+                            \( C = \frac{1}{3} \)</p>
+                        <p class="mt-2">On identifie les coefficients de \( x^2 \) :</p>
+                        <p class="font-mono text-[#1E293B] dark:text-white">\( 2 = A + C \) → \( 2 = A + \frac{1}{3} \)
+                            → \( A = \frac{5}{3} \)</p>
+                    </div>
+                    <div
+                        class="p-4 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">✅ Résultat :</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300 text-lg">
+                            \( F(x) = \dfrac{5/3}{x - 1} + \dfrac{2}{(x - 1)^2} + \dfrac{1/3}{x + 2} \)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- PARTIE 4 : TRAVAUX DIRIGÉS                                    -->
+    <!-- ============================================================ -->
+    <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] dark:text-white mt-14 mb-8 flex items-center gap-4">
+        <span
+            class="text-base font-mono bg-[#1E293B] text-white dark:bg-white dark:text-[#1E293B] w-10 h-10 rounded-full flex items-center justify-center shrink-0">4</span>
+        Travaux Dirigés
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- TD 1 : Simplification -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    1</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Simplification de fractions
+                        rationnelles</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Simplifier les fractions
+                        suivantes.</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( \dfrac{x^2 - 1}{x^2 - 2x + 1} \)</p>
+                    <p>b) \( \dfrac{x^2 - 4x + 4}{x^2 - 4} \)</p>
+                    <p>c) \( \dfrac{x^2 + x - 6}{x^2 - 3x + 2} \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( \dfrac{2x^2 + 5x - 3}{x^2 + 4x + 3} \)</p>
+                    <p>e) \( \dfrac{x^3 - 8}{x^2 - 4} \)</p>
+                    <p>f) \( \dfrac{x^3 + 27}{x^2 - 9} \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-emerald-200 dark:border-emerald-800">
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>a)</strong> \( \dfrac{x^2 - 1}{x^2 - 2x +
+                        1} = \dfrac{(x-1)(x+1)}{(x-1)^2} = \mathbf{\dfrac{x+1}{x-1}} \) avec \( x \neq 1 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>b)</strong> \( \dfrac{x^2 - 4x + 4}{x^2 -
+                        4} = \dfrac{(x-2)^2}{(x-2)(x+2)} = \mathbf{\dfrac{x-2}{x+2}} \) avec \( x \neq 2 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>c)</strong> \( \dfrac{x^2 + x - 6}{x^2 -
+                        3x + 2} = \dfrac{(x+3)(x-2)}{(x-1)(x-2)} = \mathbf{\dfrac{x+3}{x-1}} \) avec \( x \neq 2 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>d)</strong> \( \dfrac{2x^2 + 5x - 3}{x^2 +
+                        4x + 3} = \dfrac{(2x-1)(x+3)}{(x+1)(x+3)} = \mathbf{\dfrac{2x-1}{x+1}} \) avec \( x \neq -3 \)
+                    </p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>e)</strong> \( \dfrac{x^3 - 8}{x^2 - 4} =
+                        \dfrac{(x-2)(x^2+2x+4)}{(x-2)(x+2)} = \mathbf{\dfrac{x^2+2x+4}{x+2}} \) avec \( x \neq 2 \)</p>
+                    <p class="text-emerald-700 dark:text-emerald-300"><strong>f)</strong> \( \dfrac{x^3 + 27}{x^2 - 9} =
+                        \dfrac{(x+3)(x^2-3x+9)}{(x-3)(x+3)} = \mathbf{\dfrac{x^2-3x+9}{x-3}} \) avec \( x \neq -3 \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 2 : Domaine de définition -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    2</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Domaine de définition et
+                        pôles</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Déterminer le domaine de
+                        définition de chaque fraction.</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( F(x) = \dfrac{1}{x - 3} \)</p>
+                    <p>b) \( G(x) = \dfrac{x + 1}{x^2 - 4} \)</p>
+                    <p>c) \( H(x) = \dfrac{2x}{x^2 + 1} \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( I(x) = \dfrac{3x - 1}{x^2 - 5x + 6} \)</p>
+                    <p>e) \( J(x) = \dfrac{x^2 - 1}{x^3 - 8} \)</p>
+                    <p>f) \( K(x) = \dfrac{x + 2}{x^2 + 2x + 1} \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-blue-50 dark:bg-blue-950/20 rounded-xl text-base md:text-lg space-y-3 border-2 border-blue-200 dark:border-blue-800">
+                    <p class="text-blue-700 dark:text-blue-300"><strong>a)</strong> \( \mathcal{D}_F = \mathbb{R}
+                        \setminus \{3\} \) (pôle : 3)</p>
+                    <p class="text-blue-700 dark:text-blue-300"><strong>b)</strong> \( x^2 - 4 = 0 \) → \( x = -2 \) ou
+                        \( x = 2 \) → \( \mathcal{D}_G = \mathbb{R} \setminus \{-2, 2\} \)</p>
+                    <p class="text-blue-700 dark:text-blue-300"><strong>c)</strong> \( x^2 + 1 = 0 \) → pas de racine
+                        réelle → \( \mathcal{D}_H = \mathbb{R} \)</p>
+                    <p class="text-blue-700 dark:text-blue-300"><strong>d)</strong> \( x^2 - 5x + 6 = (x-2)(x-3) = 0 \)
+                        → \( \mathcal{D}_I = \mathbb{R} \setminus \{2, 3\} \)</p>
+                    <p class="text-blue-700 dark:text-blue-300"><strong>e)</strong> \( x^3 - 8 = (x-2)(x^2+2x+4) = 0 \)
+                        → \( \mathcal{D}_J = \mathbb{R} \setminus \{2\} \)</p>
+                    <p class="text-blue-700 dark:text-blue-300"><strong>f)</strong> \( x^2 + 2x + 1 = (x+1)^2 = 0 \) →
+                        \( \mathcal{D}_K = \mathbb{R} \setminus \{-1\} \)</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 3 : Décomposition en éléments simples -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    3</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Décomposition en éléments
+                        simples</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Décomposer les fractions
+                        suivantes en éléments simples.</p>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-lg md:text-xl text-[#1E293B] dark:text-white ml-12">
+                <div class="space-y-3">
+                    <p>a) \( \dfrac{1}{(x-1)(x+2)} \)</p>
+                    <p>b) \( \dfrac{2x+1}{(x-3)(x+1)} \)</p>
+                    <p>c) \( \dfrac{x+5}{(x-1)(x+2)} \)</p>
+                </div>
+                <div class="space-y-3">
+                    <p>d) \( \dfrac{3x+4}{(x-2)(x+3)} \)</p>
+                    <p>e) \( \dfrac{2x^2 + x + 1}{(x-1)^2(x+2)} \)</p>
+                    <p>f) \( \dfrac{x}{(x-1)^2(x+1)} \)</p>
+                </div>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé détaillé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div class="mt-4 space-y-6">
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">a) \( \dfrac{1}{(x-1)(x+2)} =
+                            \dfrac{A}{x-1} + \dfrac{B}{x+2} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 1 = A(x+2) + B(x-1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=1 \) → \( 1 = 3A \) → \( A = \frac{1}{3} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-2 \) → \( 1 = -3B \) → \( B = -\frac{1}{3}
+                            \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = \dfrac{1/3}{x-1} - \dfrac{1/3}{x+2} \)</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">b) \( \dfrac{2x+1}{(x-3)(x+1)} =
+                            \dfrac{A}{x-3} + \dfrac{B}{x+1} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2x+1 = A(x+1) + B(x-3) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=3 \) → \( 7 = 4A \) → \( A = \frac{7}{4} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-1 \) → \( -1 = -4B \) → \( B = \frac{1}{4}
+                            \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = \dfrac{7/4}{x-3} + \dfrac{1/4}{x+1} \)</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">c) \( \dfrac{x+5}{(x-1)(x+2)} =
+                            \dfrac{A}{x-1} + \dfrac{B}{x+2} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x+5 = A(x+2) + B(x-1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=1 \) → \( 6 = 3A \) → \( A = 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-2 \) → \( 3 = -3B \) → \( B = -1 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = \dfrac{2}{x-1} - \dfrac{1}{x+2} \)</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl border-2 border-emerald-200 dark:border-emerald-800">
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">d) \( \dfrac{3x+4}{(x-2)(x+3)} =
+                            \dfrac{A}{x-2} + \dfrac{B}{x+3} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 3x+4 = A(x+3) + B(x-2) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=2 \) → \( 10 = 5A \) → \( A = 2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-3 \) → \( -5 = -5B \) → \( B = 1 \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = \dfrac{2}{x-2} + \dfrac{1}{x+3} \)</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">e) \( \dfrac{2x^2 + x + 1}{(x-1)^2(x+2)}
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( = \dfrac{A}{x-1} + \dfrac{B}{(x-1)^2} +
+                            \dfrac{C}{x+2} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( 2x^2 + x + 1 = A(x-1)(x+2) + B(x+2) + C(x-1)^2
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=1 \) → \( 4 = 3B \) → \( B = \frac{4}{3} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-2 \) → \( 7 = 9C \) → \( C = \frac{7}{9} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=0 \) → \( 1 = -2A + 2B + C \) → \( 1 = -2A +
+                            \frac{8}{3} + \frac{7}{9} \) → \( A = \frac{11}{9} \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300">
+                            \( = \dfrac{11/9}{x-1} + \dfrac{4/3}{(x-1)^2} + \dfrac{7/9}{x+2} \)</p>
+                    </div>
+
+                    <div
+                        class="p-5 bg-amber-50 dark:bg-amber-950/20 rounded-xl border-2 border-amber-200 dark:border-amber-800">
+                        <p class="font-bold text-amber-700 dark:text-amber-300">f) \( \dfrac{x}{(x-1)^2(x+1)} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( = \dfrac{A}{x-1} + \dfrac{B}{(x-1)^2} +
+                            \dfrac{C}{x+1} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x = A(x-1)(x+1) + B(x+1) + C(x-1)^2 \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=1 \) → \( 1 = 2B \) → \( B = \frac{1}{2} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-1 \) → \( -1 = 4C \) → \( C = -\frac{1}{4}
+                            \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=0 \) → \( 0 = -A + B + C \) → \( 0 = -A +
+                            \frac{1}{2} - \frac{1}{4} \) → \( A = \frac{1}{4} \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-amber-700 dark:text-amber-300">
+                            \( = \dfrac{1/4}{x-1} + \dfrac{1/2}{(x-1)^2} - \dfrac{1/4}{x+1} \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- TD 4 : Applications -->
+        <div class="bg-white dark:bg-slate-800 rounded-2xl border-2 border-slate-200 dark:border-slate-700 p-8 td-card">
+            <div class="flex items-start gap-4 mb-5">
+                <span
+                    class="bg-[#1E293B] dark:bg-white text-white dark:text-[#1E293B] text-base font-bold w-9 h-9 rounded-full flex items-center justify-center shrink-0 mt-1">TD
+                    4</span>
+                <div>
+                    <h3 class="font-bold text-xl md:text-2xl text-[#1E293B] dark:text-white">Applications</h3>
+                    <p class="text-base md:text-lg text-slate-500 dark:text-slate-400">Exercices d'application sur les
+                        fractions rationnelles.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 1 — Simplification</p>
+                <p class="text-slate-600 dark:text-slate-400">Simplifier \( \dfrac{x^2 - 5x + 6}{x^2 - 9} \) et
+                    déterminer son domaine de définition.</p>
+            </div>
+
+            <div class="space-y-4 text-base md:text-lg text-slate-600 dark:text-slate-400 ml-12 mt-4">
+                <p class="font-bold text-[#1E293B] dark:text-white">📝 Exercice 2 — Décomposition</p>
+                <p class="text-slate-600 dark:text-slate-400">Décomposer \( \dfrac{x^2 + 2x + 2}{(x-1)(x^2+1)} \) en
+                    éléments simples.</p>
+            </div>
+
+            <details class="mt-5 group">
+                <summary
+                    class="text-base md:text-lg font-bold text-[#1E293B] dark:text-white cursor-pointer list-none flex items-center gap-3 border-t-2 border-slate-200 dark:border-slate-700 pt-4 mt-4">
+                    <span class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded group-open:hidden">▶ Afficher
+                        le corrigé</span>
+                    <span
+                        class="text-sm bg-slate-200 dark:bg-slate-700 px-3 py-1 rounded hidden group-open:inline-block">▼
+                        Masquer le corrigé</span>
+                </summary>
+                <div
+                    class="mt-4 p-5 bg-emerald-50 dark:bg-emerald-950/20 rounded-xl text-base md:text-lg space-y-4 border-2 border-emerald-200 dark:border-emerald-800">
+                    <div>
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 1</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x^2 - 5x + 6}{x^2 - 9} =
+                            \dfrac{(x-2)(x-3)}{(x-3)(x+3)} = \mathbf{\dfrac{x-2}{x+3}} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">Domaine : \( \mathcal{D} = \mathbb{R} \setminus
+                            \{-3, 3\} \)</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-emerald-700 dark:text-emerald-300">Exercice 2</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( \dfrac{x^2 + 2x + 2}{(x-1)(x^2+1)} =
+                            \dfrac{A}{x-1} + \dfrac{Bx + C}{x^2+1} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x^2 + 2x + 2 = A(x^2+1) + (Bx+C)(x-1) \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=1 \) → \( 5 = 2A \) → \( A = \frac{5}{2} \)
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=0 \) → \( 2 = A - C \) → \( 2 = \frac{5}{2} -
+                            C \) → \( C = \frac{1}{2} \)</p>
+                        <p class="text-slate-600 dark:text-slate-400">\( x=-1 \) → \( 1 = 2A + (-B + C)(-2) \) → \( 1 =
+                            5 + 2B - 2C \) → \( 1 = 5 + 2B - 1 \) → \( B = -\frac{3}{2} \)</p>
+                        <p
+                            class="font-mono text-[#1E293B] dark:text-white font-bold text-emerald-700 dark:text-emerald-300">
+                            \( = \dfrac{5/2}{x-1} + \dfrac{-3x/2 + 1/2}{x^2+1} = \dfrac{5}{2(x-1)} + \dfrac{1 -
+                            3x}{2(x^2+1)} \)</p>
+                    </div>
+                </div>
+            </details>
+        </div>
+
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- MÉMENTO FINAL                                                 -->
+    <!-- ============================================================ -->
+    <div
+        class="mt-14 p-8 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border-2 border-slate-200 dark:border-slate-700 text-center">
+        <h3 class="text-lg font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-5">🧠 À retenir
+            absolument</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-base md:text-lg">
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Définition</p>
+                <p class="text-slate-500 dark:text-slate-400">\( F(x) = \dfrac{P(x)}{Q(x)} \)<br>\( Q(x) \neq 0 \)</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Domaine</p>
+                <p class="text-slate-500 dark:text-slate-400">\( \mathbb{R} \setminus \{x \mid Q(x)=0\} \)<br>Pôles =
+                    racines de Q</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Simplification</p>
+                <p class="text-slate-500 dark:text-slate-400">Factoriser puis<br>supprimer les facteurs communs</p>
+            </div>
+            <div>
+                <p class="font-bold text-[#1E293B] dark:text-white text-xl">Décomposition</p>
+                <p class="text-slate-500 dark:text-slate-400">Somme de fractions simples<br>\( \dfrac{A}{(x-a)^k} \) ou
+                    \( \dfrac{Ax+B}{(x^2+px+q)^k} \)</p>
+            </div>
+        </div>
+    </div>
+
+</div>
