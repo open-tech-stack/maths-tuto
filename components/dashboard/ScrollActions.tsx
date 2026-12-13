@@ -21,18 +21,14 @@ export default function ScrollActions() {
       const mainElement = document.querySelector('main.flex-1.overflow-y-auto');
       if (mainElement) {
         scrollContainerRef.current = mainElement as HTMLElement;
-        console.log("✅ Conteneur trouvé : main.flex-1.overflow-y-auto");
         return true;
       }
 
       const overflowElement = document.querySelector('.overflow-y-auto');
       if (overflowElement) {
         scrollContainerRef.current = overflowElement as HTMLElement;
-        console.log("✅ Conteneur trouvé : .overflow-y-auto");
         return true;
       }
-
-      console.log("⚠️ Aucun conteneur trouvé, utilisation de window");
       scrollContainerRef.current = null;
       return false;
     };
@@ -51,12 +47,10 @@ export default function ScrollActions() {
 
         if (scrollY > 300) {
           if (!isVisible) {
-            console.log("🔼 ScrollActions : Affiché !", scrollY);
             setIsVisible(true);
           }
         } else {
           if (isVisible) {
-            console.log("🔽 ScrollActions : Caché !", scrollY);
             setIsVisible(false);
           }
         }
@@ -64,10 +58,8 @@ export default function ScrollActions() {
 
       if (scrollContainerRef.current) {
         scrollContainerRef.current.addEventListener("scroll", toggleVisibility);
-        console.log("👂 Écouteur ajouté sur le conteneur");
       } else {
         window.addEventListener("scroll", toggleVisibility);
-        console.log("👂 Écouteur ajouté sur window");
       }
 
       toggleVisibility();

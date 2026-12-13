@@ -4,15 +4,11 @@ import ContentRenderer from "@/components/dashboard/ContentRenderer";
 import {
   ChevronLeft,
   BookOpen,
-  Clock,
-  User,
-  Calendar,
   ArrowRight,
   Home,
 } from "lucide-react";
 import CourseNavigation from "@/components/dashboard/CourseNavigation";
-
-console.log("📦 [ChapterPage] Données JSON importées : ✅ Succès");
+import { isChapterWritten } from "@/lib/content";
 
 export async function generateStaticParams() {
   if (!data || !data.classes) return [];
@@ -24,7 +20,6 @@ export async function generateStaticParams() {
       }
     }
   }
-  console.log(`✅ ${paths.length} pages de chapitres générées.`);
   return paths;
 }
 
@@ -38,11 +33,13 @@ export default async function ChapterPage({
   // 1. Recherche ultra-sécurisée
   let foundChapter = null;
   let foundModule = null;
+  let foundClassLabel = "";
 
   for (const cls of data.classes) {
     for (const mod of cls.modules) {
       if (mod.id === moduleId) {
         foundModule = mod;
+        foundClassLabel = cls.label;
         foundChapter = mod.chapters.find((c) => c.id === chapterId);
         break;
       }
@@ -58,6 +55,7 @@ export default async function ChapterPage({
         if (chap) {
           foundChapter = chap;
           foundModule = mod;
+          foundClassLabel = cls.label;
           break;
         }
       }
@@ -149,94 +147,22 @@ export default async function ChapterPage({
         </div>
       </div>
 
-      {/* Métadonnées du chapitre - plus compactes */}
-      <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4 mb-6">
-        <div className="bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-3 flex items-center gap-3 shadow-sm">
-          <div className="p-2 bg-[#FCD34D]/10 rounded-lg shrink-0">
-            <BookOpen size={16} className="text-[#FCD34D]" />
-          </div>
-          <div className="min-w-0">
-            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
-              Module
-            </p>
-            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white truncate">
-              {foundModule.title}
-            </p>
-          </div>
-        </div>
-
-        <div className="bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-3 flex items-center gap-3 shadow-sm">
-          <div className="p-2 bg-blue-500/10 rounded-lg shrink-0">
-            <Clock size={16} className="text-blue-500" />
-          </div>
-          <div>
-            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
-              Durée
-            </p>
-            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
-              45 min
-            </p>
-          </div>
-        </div>
-
-        <div className="bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-3 flex items-center gap-3 shadow-sm">
-          <div className="p-2 bg-purple-500/10 rounded-lg shrink-0">
-            <User size={16} className="text-purple-500" />
-          </div>
-          <div>
-            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
-              Niveau
-            </p>
-            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
-              Intermédiaire
-            </p>
-          </div>
-        </div>
-
-        <div className="bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-3 flex items-center gap-3 shadow-sm">
-          <div className="p-2 bg-emerald-500/10 rounded-lg shrink-0">
-            <Calendar size={16} className="text-emerald-500" />
-          </div>
-          <div>
-            <p className="text-[14px] text-zinc-500 dark:text-zinc-400 font-medium">
-              Mise à jour
-            </p>
-            <p className="text-[14px] font-semibold text-[#1E293B] dark:text-white">
-              Aujourd&apos;hui
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* Indicateur de progression - plus compact */}
-      <div className="mb-6 bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 shadow-sm">
-        <div className="flex items-center justify-between mb-2">
-          <div className="flex items-center gap-2">
-            <span className="text-[14px] font-medium text-[#1E293B] dark:text-white">
-              Progression du module
-            </span>
-            <span className="text-[14px] text-zinc-500 dark:text-zinc-400 bg-slate-100 dark:bg-slate-700/50 px-2 py-0.5 rounded-full">
-              {foundModule.chapters.indexOf(foundChapter) + 1}/
-              {foundModule.chapters.length}
-            </span>
-          </div>
-          <span className="text-[14px] font-bold text-[#FCD34D]">
-            {Math.round(
-              ((foundModule.chapters.indexOf(foundChapter) + 1) /
-                foundModule.chapters.length) *
-                100,
-            )}
-            %
+      {/* Informations réelles du chapitre */}
+      <div className="mt-4 mb-6 flex flex-wrap items-center gap-2 text-sm">
+        <span className="rounded-full bg-[#1E293B] px-3 py-1 font-medium text-white dark:bg-white dark:text-[#1E293B]">
+          {foundClassLabel}
+        </span>
+        <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-600 dark:bg-slate-700/60 dark:text-slate-300">
+          {foundModule.title}
+        </span>
+        <span className="text-slate-500 dark:text-slate-400">
+          Chapitre {foundModule.chapters.indexOf(foundChapter) + 1} sur {foundModule.chapters.length}
+        </span>
+        {!isChapterWritten(foundChapter.contentFile) && (
+          <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 font-medium text-amber-600 dark:text-amber-300">
+            En rédaction
           </span>
-        </div>
-        <div className="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
-          <div
-            className="h-full bg-linear-to-r from-[#FCD34D] to-yellow-400 rounded-full transition-all duration-500"
-            style={{
-              width: `${Math.round(((foundModule.chapters.indexOf(foundChapter) + 1) / foundModule.chapters.length) * 100)}%`,
-            }}
-          />
-        </div>
+        )}
       </div>
 
       {/* Contenu principal - ÉLARGI ET POLICE AUGMENTÉE */}
