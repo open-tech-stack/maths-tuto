@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# sources de cours : fichiers temporaires de compilation
+/course/**/.build/

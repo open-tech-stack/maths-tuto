@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+  \coordinate (A) at (1.6,3.2); \coordinate (B) at (0,0); \coordinate (C) at (4.4,0.3);
+  \coordinate (I) at ($(A)!0.5!(B)$); \coordinate (J) at ($(A)!0.5!(C)$);
+  \draw[line width=1pt] (A)--(B)--(C)--cycle;
+  \draw[vecr] (I)--(J) node[midway,above=1pt] {$\overrightarrow{IJ}$};
+  \draw[vec] (B)--(C) node[midway,below] {$\overrightarrow{BC}$};
+  \foreach \p/\pos in {A/above,B/below left,C/below right} {
+    \node[pt] at (\p) {}; \node[\pos] at (\p) {$\p$};}
+  \node[pt] at (I) {}; \node[left] at (I) {$I$};
+  \node[pt] at (J) {}; \node[right] at (J) {$J$};
+\end{tikzpicture}

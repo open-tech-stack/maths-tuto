@@ -101,7 +101,7 @@ export default async function ContentRenderer({ filePath }: { filePath?: string 
   }
 
   return (
-    <div className="font-book prose prose-lg prose-slate dark:prose-invert max-w-none leading-relaxed [&_.katex]:text-[1.05em]">
+    <div className={`font-book max-w-none [&_.katex]:text-[1.05em] ${html.includes("class=\"bloc ") || html.includes("class=\"exercice") ? "cours" : "prose prose-lg prose-slate dark:prose-invert leading-relaxed"}`}>
       {nodes}
     </div>
   );

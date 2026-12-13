@@ -1,0 +1,211 @@
+<p>Le plan est l’ensemble des points d’une feuille « sans bord ». Pour décrire un déplacement (« aller de <span class="math inline">\(A\)</span> vers <span class="math inline">\(B\)</span> »), il ne suffit pas de connaître la distance : il faut aussi la <strong>direction</strong> et le <strong>sens</strong>. C’est exactement ce que mesure un vecteur.</p>
+<h2 data-number="1" id="bipoints-et-vecteurs"><span class="header-section-number">1</span> Bipoints et vecteurs</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Bipoint</span></p>
+<p>Un <em>bipoint</em> est un couple <span class="math inline">\((A,B)\)</span> de points du plan. <span class="math inline">\(A\)</span> est son <em>origine</em> et <span class="math inline">\(B\)</span> son <em>extrémité</em>.</p>
+</div>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Bipoints équipollents</span></p>
+<p>Deux bipoints <span class="math inline">\((A,B)\)</span> et <span class="math inline">\((C,D)\)</span> sont <em>équipollents</em> lorsque <span class="math inline">\(ABDC\)</span> est un parallélogramme, éventuellement aplati. Cela revient à dire que les segments <span class="math inline">\([AD]\)</span> et <span class="math inline">\([BC]\)</span> ont le même milieu.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/equipollence.svg" style="width:55.0%" loading="lazy" alt="Les bipoints (A,B) et (C,D) sont équipollents : ABDC est un parallélogramme de centre I." />
+<figcaption aria-hidden="true">Les bipoints <span class="math inline">\((A,B)\)</span> et <span class="math inline">\((C,D)\)</span> sont équipollents : <span class="math inline">\(ABDC\)</span> est un parallélogramme de centre <span class="math inline">\(I\)</span>.</figcaption>
+</figure>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Vecteur</span></p>
+<p>L’ensemble de tous les bipoints équipollents à <span class="math inline">\((A,B)\)</span> est un <em>vecteur</em>, noté <span class="math inline">\(\overrightarrow{AB}\)</span>. Chaque bipoint de cet ensemble est un <em>représentant</em> de ce vecteur. On note aussi un vecteur par une lettre surmontée d’une flèche : <span class="math inline">\(\vec u\)</span>, <span class="math inline">\(\vec v\)</span>, …</p>
+</div>
+<p>Un vecteur <span class="math inline">\(\overrightarrow{AB}\)</span> (<span class="math inline">\(A \neq B\)</span>) est caractérisé par trois données :</p>
+<ul>
+<li>sa <strong>direction</strong> : celle de la droite <span class="math inline">\((AB)\)</span> ;</li>
+<li>son <strong>sens</strong> : de <span class="math inline">\(A\)</span> vers <span class="math inline">\(B\)</span> ;</li>
+<li>sa <strong>norme</strong> : la longueur <span class="math inline">\(AB\)</span>, notée <span class="math inline">\(\|\overrightarrow{AB}\|\)</span>.</li>
+</ul>
+<p>Le <strong>vecteur nul</strong>, noté <span class="math inline">\(\vec 0\)</span>, est le vecteur <span class="math inline">\(\overrightarrow{AA}\)</span> ; il est le même pour tout point <span class="math inline">\(A\)</span> et sa norme est <span class="math inline">\(0\)</span>. L’<strong>opposé</strong> de <span class="math inline">\(\overrightarrow{AB}\)</span> est <span class="math inline">\(\overrightarrow{BA}\)</span> : on écrit <span class="math inline">\(\overrightarrow{BA}=-\overrightarrow{AB}\)</span>.</p>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Égalité de deux vecteurs</span></p>
+<p>Pour quatre points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span>, les trois propositions suivantes sont équivalentes :</p>
+<ul>
+<li><span class="math inline">\(\overrightarrow{AB}=\overrightarrow{CD}\)</span> ;</li>
+<li><span class="math inline">\(ABDC\)</span> est un parallélogramme (éventuellement aplati) ;</li>
+<li><span class="math inline">\([AD]\)</span> et <span class="math inline">\([BC]\)</span> ont le même milieu.</li>
+</ul>
+</div>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Représentant d'origine donnée</span></p>
+<p>Pour tout vecteur <span class="math inline">\(\vec u\)</span> et tout point <span class="math inline">\(M\)</span>, il existe un <strong>unique</strong> point <span class="math inline">\(N\)</span> tel que <span class="math inline">\(\overrightarrow{MN}=\vec u\)</span>.</p>
+</div>
+<div class="bloc bloc-exemple"><p class="bloc-titre"><span class="bloc-label">Exemple</span></p>
+<p>Si <span class="math inline">\(ABCD\)</span> est un parallélogramme, alors <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{DC}\)</span> et <span class="math inline">\(\overrightarrow{AD}=\overrightarrow{BC}\)</span>.</p>
+</div>
+<div class="bloc bloc-attention"><p class="bloc-titre"><span class="bloc-label">Attention</span></p>
+<p>Deux vecteurs de même norme ne sont pas forcément égaux : il faut aussi la même direction <strong>et</strong> le même sens.</p>
+</div>
+<h2 data-number="2" id="somme-de-deux-vecteurs"><span class="header-section-number">2</span> Somme de deux vecteurs</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Somme de deux vecteurs</span></p>
+<p>Soient <span class="math inline">\(\vec u\)</span> et <span class="math inline">\(\vec v\)</span> deux vecteurs. On choisit un point <span class="math inline">\(A\)</span>, puis <span class="math inline">\(B\)</span> tel que <span class="math inline">\(\overrightarrow{AB}=\vec u\)</span>, puis <span class="math inline">\(C\)</span> tel que <span class="math inline">\(\overrightarrow{BC}=\vec v\)</span>. La somme <span class="math inline">\(\vec u+\vec v\)</span> est le vecteur <span class="math inline">\(\overrightarrow{AC}\)</span>. Ce vecteur ne dépend pas du choix de <span class="math inline">\(A\)</span>.</p>
+</div>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Relation de Chasles</span></p>
+<p>Pour tous points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> du plan : <span class="math display">\[\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}.\]</span></p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/chasles.svg" style="width:42.0%" loading="lazy" alt="Relation de Chasles : on « enchaîne » les vecteurs." />
+<figcaption aria-hidden="true">Relation de Chasles : on « enchaîne » les vecteurs.</figcaption>
+</figure>
+<div data-component="ChaslesExplorer" data-title="Explorer la relation de Chasles"></div>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Règle du parallélogramme</span></p>
+<p><span class="math inline">\(ABCD\)</span> est un parallélogramme si et seulement si <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}\)</span>.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/parallelogramme-somme.svg" style="width:48.0%" loading="lazy" alt="Règle du parallélogramme." />
+<figcaption aria-hidden="true">Règle du parallélogramme.</figcaption>
+</figure>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>Si <span class="math inline">\(ABCD\)</span> est un parallélogramme, alors <span class="math inline">\(\overrightarrow{AD}=\overrightarrow{BC}\)</span>. D’après la relation de Chasles : <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}\)</span>. Réciproquement, si <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}\)</span>, alors <span class="math inline">\(\overrightarrow{AD}=\overrightarrow{AC}-\overrightarrow{AB}=\overrightarrow{BC}\)</span>, donc <span class="math inline">\(ABCD\)</span> est un parallélogramme.</p>
+</div>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Règles de calcul</span></p>
+<p>Pour tous vecteurs <span class="math inline">\(\vec u\)</span>, <span class="math inline">\(\vec v\)</span>, <span class="math inline">\(\vec w\)</span> :</p>
+<ul>
+<li><span class="math inline">\(\vec u+\vec v=\vec v+\vec u\)</span> (commutativité) ;</li>
+<li><span class="math inline">\((\vec u+\vec v)+\vec w=\vec u+(\vec v+\vec w)\)</span> (associativité) ;</li>
+<li><span class="math inline">\(\vec u+\vec 0=\vec u\)</span> ;</li>
+<li><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{BA}=\vec 0\)</span>, donc <span class="math inline">\(\overrightarrow{BA}=-\overrightarrow{AB}\)</span>.</li>
+</ul>
+</div>
+<p>La <strong>différence</strong> de deux vecteurs est <span class="math inline">\(\vec u-\vec v=\vec u+(-\vec v)\)</span>. En particulier, pour tous points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> : <span class="math display">\[\overrightarrow{AB}-\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{CA}=\overrightarrow{CB}.\]</span></p>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Milieu d'un segment</span></p>
+<p>Soient <span class="math inline">\(A\)</span> et <span class="math inline">\(B\)</span> deux points. Les propositions suivantes sont équivalentes :</p>
+<ul>
+<li><span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span> ;</li>
+<li><span class="math inline">\(\overrightarrow{AI}=\overrightarrow{IB}\)</span> ;</li>
+<li><span class="math inline">\(\overrightarrow{IA}+\overrightarrow{IB}=\vec 0\)</span>.</li>
+</ul>
+<p>De plus, si <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span>, alors pour tout point <span class="math inline">\(M\)</span> : <span class="math inline">\(\overrightarrow{MA}+\overrightarrow{MB}=2\,\overrightarrow{MI}\)</span>.</p>
+</div>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>Pour le dernier point, d’après Chasles, <span class="math inline">\(\overrightarrow{MA}=\overrightarrow{MI}+\overrightarrow{IA}\)</span> et <span class="math inline">\(\overrightarrow{MB}=\overrightarrow{MI}+\overrightarrow{IB}\)</span>. En additionnant : <span class="math inline">\(\overrightarrow{MA}+\overrightarrow{MB}=2\,\overrightarrow{MI}+(\overrightarrow{IA}+\overrightarrow{IB})=2\,\overrightarrow{MI}\)</span>.</p>
+</div>
+<div class="bloc bloc-methode"><p class="bloc-titre"><span class="bloc-label">Méthode</span></p>
+<p><strong>Démontrer qu’un quadrilatère <span class="math inline">\(ABCD\)</span> est un parallélogramme.</strong> On établit l’égalité <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{DC}\)</span> (ou <span class="math inline">\(\overrightarrow{AD}=\overrightarrow{BC}\)</span>), en utilisant la relation de Chasles pour transformer les hypothèses.</p>
+</div>
+<div class="bloc bloc-exemple"><p class="bloc-titre"><span class="bloc-label">Exemple</span><span class="bloc-sous-titre">Quatrième sommet</span></p>
+<p>Soit <span class="math inline">\(ABC\)</span> un triangle et <span class="math inline">\(D\)</span> le point défini par <span class="math inline">\(\overrightarrow{AD}=\overrightarrow{AB}+\overrightarrow{AC}\)</span>. D’après la règle du parallélogramme, <span class="math inline">\(ABDC\)</span> est un parallélogramme : <span class="math inline">\(D\)</span> est le point diamétralement opposé à <span class="math inline">\(A\)</span> dans ce parallélogramme.</p>
+</div>
+<h2 data-number="3" id="produit-dun-vecteur-par-un-réel"><span class="header-section-number">3</span> Produit d’un vecteur par un réel</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Produit d'un vecteur par un réel</span></p>
+<p>Soit <span class="math inline">\(\vec u\)</span> un vecteur non nul et <span class="math inline">\(k\)</span> un réel. Le vecteur <span class="math inline">\(k\vec u\)</span> est :</p>
+<ul>
+<li>de même direction que <span class="math inline">\(\vec u\)</span> ;</li>
+<li>de même sens que <span class="math inline">\(\vec u\)</span> si <span class="math inline">\(k&gt;0\)</span>, de sens contraire si <span class="math inline">\(k&lt;0\)</span> ;</li>
+<li>de norme <span class="math inline">\(\|k\vec u\|=|k|\,\|\vec u\|\)</span>.</li>
+</ul>
+<p>Si <span class="math inline">\(k=0\)</span> ou si <span class="math inline">\(\vec u=\vec 0\)</span>, alors <span class="math inline">\(k\vec u=\vec 0\)</span>.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/produit-reel.svg" style="width:45.0%" loading="lazy" alt="Quelques multiples d’un même vecteur \vec u." />
+<figcaption aria-hidden="true">Quelques multiples d’un même vecteur <span class="math inline">\(\vec u\)</span>.</figcaption>
+</figure>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Règles de calcul</span></p>
+<p>Pour tous vecteurs <span class="math inline">\(\vec u\)</span>, <span class="math inline">\(\vec v\)</span> et tous réels <span class="math inline">\(k\)</span>, <span class="math inline">\(k&#39;\)</span> :</p>
+<ul>
+<li><span class="math inline">\(k(\vec u+\vec v)=k\vec u+k\vec v\)</span> ;</li>
+<li><span class="math inline">\((k+k&#39;)\vec u=k\vec u+k&#39;\vec u\)</span> ;</li>
+<li><span class="math inline">\(k(k&#39;\vec u)=(kk&#39;)\vec u\)</span> ;</li>
+<li><span class="math inline">\(k\vec u=\vec 0 \iff k=0\)</span> ou <span class="math inline">\(\vec u=\vec 0\)</span>.</li>
+</ul>
+</div>
+<h2 data-number="4" id="colinéarité"><span class="header-section-number">4</span> Colinéarité</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Vecteurs colinéaires</span></p>
+<p>Deux vecteurs <span class="math inline">\(\vec u\)</span> et <span class="math inline">\(\vec v\)</span> sont <em>colinéaires</em> lorsqu’ils ont la même direction. Si <span class="math inline">\(\vec u\neq\vec 0\)</span>, cela équivaut à : il existe un réel <span class="math inline">\(k\)</span> tel que <span class="math inline">\(\vec v=k\vec u\)</span>. Le vecteur nul est colinéaire à tout vecteur.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/colineaires.svg" style="width:62.0%" loading="lazy" alt="Des vecteurs colinéaires à \vec u : leurs supports sont parallèles (ici confondus)." />
+<figcaption aria-hidden="true">Des vecteurs colinéaires à <span class="math inline">\(\vec u\)</span> : leurs supports sont parallèles (ici confondus).</figcaption>
+</figure>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Alignement et parallélisme</span></p>
+<p>Soient <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span> quatre points, avec <span class="math inline">\(A\neq B\)</span> et <span class="math inline">\(C\neq D\)</span>.</p>
+<ul>
+<li><span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> sont alignés <span class="math inline">\(\iff\)</span> <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{AC}\)</span> sont colinéaires ;</li>
+<li><span class="math inline">\((AB)\parallel(CD)\)</span> <span class="math inline">\(\iff\)</span> <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{CD}\)</span> sont colinéaires.</li>
+</ul>
+</div>
+<div class="bloc bloc-methode"><p class="bloc-titre"><span class="bloc-label">Méthode</span></p>
+<p><strong>Prouver un alignement ou un parallélisme.</strong> On exprime deux vecteurs en fonction de deux vecteurs de référence (par exemple <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{AC}\)</span>), puis on montre que l’un est un multiple de l’autre.</p>
+</div>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Théorème de la droite des milieux</span></p>
+<p>Dans un triangle <span class="math inline">\(ABC\)</span>, si <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span> et <span class="math inline">\(J\)</span> le milieu de <span class="math inline">\([AC]\)</span>, alors <span class="math inline">\(\overrightarrow{IJ}=\dfrac12\overrightarrow{BC}\)</span>. Donc <span class="math inline">\((IJ)\parallel(BC)\)</span> et <span class="math inline">\(IJ=\dfrac12 BC\)</span>.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/milieux.svg" style="width:42.0%" loading="lazy" alt="Droite des milieux." />
+<figcaption aria-hidden="true">Droite des milieux.</figcaption>
+</figure>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>Comme <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span>, <span class="math inline">\(\overrightarrow{IA}=\tfrac12\overrightarrow{BA}\)</span> ; comme <span class="math inline">\(J\)</span> est le milieu de <span class="math inline">\([AC]\)</span>, <span class="math inline">\(\overrightarrow{AJ}=\tfrac12\overrightarrow{AC}\)</span>. D’après Chasles : <span class="math display">\[\overrightarrow{IJ}=\overrightarrow{IA}+\overrightarrow{AJ}=\tfrac12\overrightarrow{BA}+\tfrac12\overrightarrow{AC}=\tfrac12\left(\overrightarrow{BA}+\overrightarrow{AC}\right)=\tfrac12\overrightarrow{BC}.\]</span></p>
+</div>
+<div class="bloc bloc-retenir"><p class="bloc-titre"><span class="bloc-label">À retenir</span></p>
+<ul>
+<li><span class="math inline">\(\overrightarrow{AB}=\overrightarrow{CD}\iff ABDC\)</span> parallélogramme.</li>
+<li>Chasles : <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}\)</span>.</li>
+<li><span class="math inline">\(I\)</span> milieu de <span class="math inline">\([AB]\iff\overrightarrow{IA}+\overrightarrow{IB}=\vec 0\)</span>.</li>
+<li><span class="math inline">\(\vec u\)</span> et <span class="math inline">\(\vec v\)</span> colinéaires <span class="math inline">\(\iff\)</span> l’un est multiple de l’autre.</li>
+<li>Alignement : <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{AC}\)</span> colinéaires. Parallélisme : <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{CD}\)</span> colinéaires.</li>
+</ul>
+</div>
+<h2 data-number="5" id="exercices"><span class="header-section-number">5</span> Exercices</h2>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Simplifier une somme</span></p>
+<p>Soit <span class="math inline">\(ABCD\)</span> un parallélogramme de centre <span class="math inline">\(I\)</span>. Simplifier :</p>
+<ol type="a">
+<li><p><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}\)</span> ;</p></li>
+<li><p><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{CB}\)</span> ;</p></li>
+<li><p><span class="math inline">\(\overrightarrow{IA}+\overrightarrow{IC}\)</span>.</p></li>
+</ol>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><span class="math inline">\(\overrightarrow{CD}=\overrightarrow{BA}\)</span>, donc <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}=\overrightarrow{AB}+\overrightarrow{BA}=\vec 0\)</span>.</p></li>
+<li><p><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}\)</span> (règle du parallélogramme), donc la somme vaut <span class="math inline">\(\overrightarrow{AC}+\overrightarrow{CB}=\overrightarrow{AB}\)</span>.</p></li>
+<li><p><span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AC]\)</span> : <span class="math inline">\(\overrightarrow{IA}+\overrightarrow{IC}=\vec 0\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Chasles</span></p>
+<p>Pour quatre points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span> quelconques, simplifier :</p>
+<ol type="a">
+<li><p><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}+\overrightarrow{BC}+\overrightarrow{DA}\)</span> ;</p></li>
+<li><p><span class="math inline">\(\overrightarrow{AC}-\overrightarrow{BC}+\overrightarrow{BD}\)</span>.</p></li>
+</ol>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p>On regroupe : <span class="math inline">\((\overrightarrow{AB}+\overrightarrow{BC})+(\overrightarrow{CD}+\overrightarrow{DA})=\overrightarrow{AC}+\overrightarrow{CA}=\vec 0\)</span>.</p></li>
+<li><p><span class="math inline">\(\overrightarrow{AC}-\overrightarrow{BC}=\overrightarrow{AC}+\overrightarrow{CB}=\overrightarrow{AB}\)</span>, puis <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{BD}=\overrightarrow{AD}\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Parallèles</span></p>
+<p>Soit <span class="math inline">\(ABC\)</span> un triangle. On place <span class="math inline">\(M\)</span> et <span class="math inline">\(N\)</span> tels que <span class="math inline">\(\overrightarrow{AM}=\tfrac23\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{AN}=\tfrac23\overrightarrow{AC}\)</span>. Montrer que <span class="math inline">\((MN)\parallel(BC)\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{MN}=\overrightarrow{AN}-\overrightarrow{AM}=\tfrac23\overrightarrow{AC}-\tfrac23\overrightarrow{AB}=\tfrac23\left(\overrightarrow{AC}-\overrightarrow{AB}\right)=\tfrac23\overrightarrow{BC}\)</span>. Les vecteurs <span class="math inline">\(\overrightarrow{MN}\)</span> et <span class="math inline">\(\overrightarrow{BC}\)</span> sont colinéaires : <span class="math inline">\((MN)\parallel(BC)\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Alignement</span></p>
+<p>Soit <span class="math inline">\(ABC\)</span> un triangle, <span class="math inline">\(I\)</span> le milieu de <span class="math inline">\([BC]\)</span> et <span class="math inline">\(P\)</span> le point tel que <span class="math inline">\(\overrightarrow{AP}=\overrightarrow{AB}+\overrightarrow{AC}\)</span>. Montrer que <span class="math inline">\(A\)</span>, <span class="math inline">\(I\)</span>, <span class="math inline">\(P\)</span> sont alignés.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Comme <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([BC]\)</span>, <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{AC}=2\,\overrightarrow{AI}\)</span> (propriété du milieu avec <span class="math inline">\(M=A\)</span>). Donc <span class="math inline">\(\overrightarrow{AP}=2\,\overrightarrow{AI}\)</span> : les vecteurs <span class="math inline">\(\overrightarrow{AI}\)</span> et <span class="math inline">\(\overrightarrow{AP}\)</span> sont colinéaires, donc <span class="math inline">\(A\)</span>, <span class="math inline">\(I\)</span>, <span class="math inline">\(P\)</span> sont alignés. De plus <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AP]\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Un parallélogramme caché</span></p>
+<p>Soit <span class="math inline">\(ABCD\)</span> un parallélogramme et <span class="math inline">\(E\)</span> le symétrique de <span class="math inline">\(D\)</span> par rapport à <span class="math inline">\(C\)</span>. Montrer que <span class="math inline">\(\overrightarrow{BE}=\overrightarrow{AC}\)</span>, puis que <span class="math inline">\(ACEB\)</span> est un parallélogramme.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(C\)</span> est le milieu de <span class="math inline">\([DE]\)</span>, donc <span class="math inline">\(\overrightarrow{CE}=\overrightarrow{DC}\)</span>. Comme <span class="math inline">\(ABCD\)</span> est un parallélogramme, <span class="math inline">\(\overrightarrow{DC}=\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{BC}=\overrightarrow{AD}\)</span>. Alors : <span class="math display">\[\overrightarrow{BE}=\overrightarrow{BC}+\overrightarrow{CE}=\overrightarrow{AD}+\overrightarrow{AB}=\overrightarrow{AC}.\]</span> L’égalité <span class="math inline">\(\overrightarrow{AC}=\overrightarrow{BE}\)</span> signifie que <span class="math inline">\(ACEB\)</span> est un parallélogramme.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Vrai ou faux ?</span></p>
+<p>Justifier chaque réponse.</p>
+<ol type="a">
+<li><p>Deux vecteurs égaux ont la même norme.</p></li>
+<li><p>Si <span class="math inline">\(\|\vec u\|=\|\vec v\|\)</span>, alors <span class="math inline">\(\vec u=\vec v\)</span>.</p></li>
+<li><p>Si <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{CD}\)</span>, alors <span class="math inline">\(ABCD\)</span> est un parallélogramme.</p></li>
+</ol>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><strong>Vrai</strong> : deux vecteurs égaux ont la même longueur, direction et sens.</p></li>
+<li><p><strong>Faux</strong> : deux vecteurs opposés <span class="math inline">\(\vec u\)</span> et <span class="math inline">\(-\vec u\)</span> ont la même norme sans être égaux.</p></li>
+<li><p><strong>Faux en général</strong> : l’égalité <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{CD}\)</span> signifie que <span class="math inline">\(ABDC\)</span> est un parallélogramme (éventuellement aplati). Le quadrilatère <span class="math inline">\(ABCD\)</span> est, lui, croisé.</p></li>
+</ol>
+</div></details>

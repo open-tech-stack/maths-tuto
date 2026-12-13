@@ -1,0 +1,121 @@
+<p>Sur une droite, un déplacement n’a que deux sens possibles. Il suffit alors d’un nombre <strong>signé</strong> pour le décrire complètement : sa valeur absolue donne la distance, son signe donne le sens. C’est la mesure algébrique.</p>
+<h2 data-number="1" id="axe-et-abscisse"><span class="header-section-number">1</span> Axe et abscisse</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Axe</span></p>
+<p>Un <em>axe</em> est une droite munie d’un point <span class="math inline">\(O\)</span> (l’<em>origine</em>) et d’un vecteur <span class="math inline">\(\vec i\)</span> non nul qui la dirige, choisi comme unité de longueur : <span class="math inline">\(\|\vec i\|=1\)</span>. On le note <span class="math inline">\((O\,;\vec i)\)</span>.</p>
+</div>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Abscisse d'un point</span></p>
+<p>Pour tout point <span class="math inline">\(M\)</span> de l’axe <span class="math inline">\((O\,;\vec i)\)</span>, il existe un unique réel <span class="math inline">\(x\)</span> tel que <span class="math inline">\(\overrightarrow{OM}=x\,\vec i\)</span>. Ce réel est l’<em>abscisse</em> de <span class="math inline">\(M\)</span> ; on note <span class="math inline">\(M(x)\)</span>.</p>
+</div>
+<h2 data-number="2" id="mesure-algébrique"><span class="header-section-number">2</span> Mesure algébrique</h2>
+<div class="bloc bloc-definition"><p class="bloc-titre"><span class="bloc-label">Définition</span><span class="bloc-sous-titre">Mesure algébrique</span></p>
+<p>Soient <span class="math inline">\(A\)</span> et <span class="math inline">\(B\)</span> deux points de l’axe <span class="math inline">\((O\,;\vec i)\)</span>. Il existe un unique réel, noté <span class="math inline">\(\overline{AB}\)</span>, tel que <span class="math display">\[\overrightarrow{AB}=\overline{AB}\;\vec i.\]</span> Ce réel est la <em>mesure algébrique</em> de <span class="math inline">\(\overrightarrow{AB}\)</span> sur l’axe.</p>
+</div>
+<p>Le signe de <span class="math inline">\(\overline{AB}\)</span> indique le sens : <span class="math inline">\(\overline{AB}&gt;0\)</span> si <span class="math inline">\(\overrightarrow{AB}\)</span> a le même sens que <span class="math inline">\(\vec i\)</span>, et <span class="math inline">\(\overline{AB}&lt;0\)</span> sinon. Sa valeur absolue est la distance : <span class="math inline">\(|\overline{AB}|=AB\)</span>.</p>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Calcul avec les abscisses</span></p>
+<p>Si <span class="math inline">\(A\)</span> a pour abscisse <span class="math inline">\(a\)</span> et <span class="math inline">\(B\)</span> pour abscisse <span class="math inline">\(b\)</span>, alors <span class="math display">\[\overline{AB}=b-a\qquad\text{et}\qquad AB=|b-a|.\]</span></p>
+</div>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>D’après Chasles, <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{AO}+\overrightarrow{OB}=-a\,\vec i+b\,\vec i=(b-a)\,\vec i\)</span>. Donc <span class="math inline">\(\overline{AB}=b-a\)</span>, et <span class="math inline">\(AB=\|\overrightarrow{AB}\|=|b-a|\,\|\vec i\|=|b-a|\)</span>.</p>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/axe.svg" style="width:75.0%" loading="lazy" alt="Sur l’axe, A(-3) et B(4) : \overline{AB}=4-(-3)=7." />
+<figcaption aria-hidden="true">Sur l’axe, <span class="math inline">\(A(-3)\)</span> et <span class="math inline">\(B(4)\)</span> : <span class="math inline">\(\overline{AB}=4-(-3)=7\)</span>.</figcaption>
+</figure>
+<div class="bloc bloc-propriete"><p class="bloc-titre"><span class="bloc-label">Propriété</span><span class="bloc-sous-titre">Propriétés</span></p>
+<p>Pour tous points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> de l’axe :</p>
+<ul>
+<li><span class="math inline">\(\overline{AB}=-\overline{BA}\)</span> et <span class="math inline">\(\overline{AA}=0\)</span> ;</li>
+<li><strong>Chasles</strong> : <span class="math inline">\(\overline{AB}+\overline{BC}=\overline{AC}\)</span> ;</li>
+<li><span class="math inline">\(\overline{AB}=\overline{CD}\iff\overrightarrow{AB}=\overrightarrow{CD}\)</span> ;</li>
+<li><span class="math inline">\(\overline{AB}=0\iff A=B\)</span>.</li>
+</ul>
+</div>
+<div class="bloc bloc-attention"><p class="bloc-titre"><span class="bloc-label">Attention</span></p>
+<p>Une distance est toujours positive (<span class="math inline">\(AB\geq 0\)</span>), alors qu’une mesure algébrique est signée. Ne pas écrire <span class="math inline">\(AB=-3\)</span> : on écrit <span class="math inline">\(\overline{AB}=-3\)</span> et <span class="math inline">\(AB=3\)</span>.</p>
+</div>
+<h2 data-number="3" id="milieu-et-partage-dun-segment"><span class="header-section-number">3</span> Milieu et partage d’un segment</h2>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Abscisse du milieu</span></p>
+<p>Soient <span class="math inline">\(A(a)\)</span> et <span class="math inline">\(B(b)\)</span>. Le point <span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span> si et seulement si <span class="math inline">\(\overline{AI}=\overline{IB}\)</span>, c’est-à-dire si son abscisse est <span class="math display">\[x_I=\dfrac{a+b}{2}.\]</span></p>
+</div>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p><span class="math inline">\(\overline{AI}=\overline{IB}\iff x_I-a=b-x_I\iff 2x_I=a+b\)</span>.</p>
+</div>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Partage dans un rapport donné</span></p>
+<p>Soient <span class="math inline">\(A(a)\)</span>, <span class="math inline">\(B(b)\)</span> deux points distincts et <span class="math inline">\(\lambda\)</span> un réel différent de <span class="math inline">\(-1\)</span>. Il existe un unique point <span class="math inline">\(M\)</span> de l’axe tel que <span class="math inline">\(\overline{AM}=\lambda\,\overline{MB}\)</span>, et son abscisse est <span class="math display">\[x_M=\dfrac{a+\lambda b}{1+\lambda}.\]</span></p>
+</div>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>Posons <span class="math inline">\(x=x_M\)</span>. L’égalité <span class="math inline">\(\overline{AM}=\lambda\,\overline{MB}\)</span> s’écrit <span class="math inline">\(x-a=\lambda(b-x)\)</span>, soit <span class="math inline">\(x(1+\lambda)=a+\lambda b\)</span>. Comme <span class="math inline">\(1+\lambda\neq 0\)</span>, on obtient <span class="math inline">\(x=\dfrac{a+\lambda b}{1+\lambda}\)</span>.</p>
+</div>
+<div class="bloc bloc-exemple"><p class="bloc-titre"><span class="bloc-label">Exemple</span><span class="bloc-sous-titre">Calcul d'un partage</span></p>
+<p>Soient <span class="math inline">\(A(-3)\)</span> et <span class="math inline">\(B(4)\)</span>. On cherche <span class="math inline">\(M\)</span> tel que <span class="math inline">\(\overline{AM}=2\,\overline{MB}\)</span>. Ici <span class="math inline">\(\lambda=2\)</span> : <span class="math display">\[x_M=\dfrac{-3+2\times 4}{1+2}=\dfrac53.\]</span> Vérification : <span class="math inline">\(\overline{AM}=\dfrac53+3=\dfrac{14}{3}\)</span> et <span class="math inline">\(\overline{MB}=4-\dfrac53=\dfrac73\)</span>, donc <span class="math inline">\(\overline{AM}=2\,\overline{MB}\)</span>.</p>
+</div>
+<div class="bloc bloc-methode"><p class="bloc-titre"><span class="bloc-label">Méthode</span></p>
+<p><strong>Interpréter une valeur absolue comme une distance.</strong> L’équation <span class="math inline">\(|x-a|=r\)</span> (<span class="math inline">\(r\geq0\)</span>) exprime que le point <span class="math inline">\(M(x)\)</span> est à la distance <span class="math inline">\(r\)</span> du point <span class="math inline">\(A(a)\)</span> ; ses solutions sont <span class="math inline">\(a-r\)</span> et <span class="math inline">\(a+r\)</span>. L’inéquation <span class="math inline">\(|x-a|\leq r\)</span> signifie <span class="math inline">\(a-r\leq x\leq a+r\)</span>.</p>
+</div>
+<h2 data-number="4" id="théorème-de-thalès"><span class="header-section-number">4</span> Théorème de Thalès</h2>
+<div class="bloc bloc-theoreme"><p class="bloc-titre"><span class="bloc-label">Théorème</span><span class="bloc-sous-titre">Thalès et sa réciproque</span></p>
+<p>Soient deux droites sécantes en <span class="math inline">\(A\)</span> ; <span class="math inline">\(B\)</span>, <span class="math inline">\(B&#39;\)</span> sont sur la première et <span class="math inline">\(C\)</span>, <span class="math inline">\(C&#39;\)</span> sur la seconde, tous distincts de <span class="math inline">\(A\)</span>.</p>
+<ul>
+<li>Si <span class="math inline">\((BC)\parallel(B&#39;C&#39;)\)</span>, alors il existe un réel <span class="math inline">\(k\)</span> tel que <span class="math inline">\(\overline{AB&#39;}=k\,\overline{AB}\)</span>, <span class="math inline">\(\overline{AC&#39;}=k\,\overline{AC}\)</span> et <span class="math inline">\(\overrightarrow{B&#39;C&#39;}=k\,\overrightarrow{BC}\)</span>.</li>
+<li>Réciproquement, si <span class="math inline">\(\overline{AB&#39;}=k\,\overline{AB}\)</span> et <span class="math inline">\(\overline{AC&#39;}=k\,\overline{AC}\)</span> avec le même réel <span class="math inline">\(k\)</span>, alors <span class="math inline">\((BC)\parallel(B&#39;C&#39;)\)</span>.</li>
+</ul>
+</div>
+<figure>
+<img src="/figures/seconde/vecteurs/thales.svg" style="width:48.0%" loading="lazy" alt="Thalès : ici k=1{,}8 et (B&#39;C&#39;)\parallel(BC)." />
+<figcaption aria-hidden="true">Thalès : ici <span class="math inline">\(k=1{,}8\)</span> et <span class="math inline">\((B&#39;C&#39;)\parallel(BC)\)</span>.</figcaption>
+</figure>
+<div class="bloc bloc-demonstration"><p class="bloc-titre"><span class="bloc-label">Démonstration</span></p>
+<p>Pour la réciproque : <span class="math inline">\(\overrightarrow{B&#39;C&#39;}=\overrightarrow{AC&#39;}-\overrightarrow{AB&#39;}=k\,\overrightarrow{AC}-k\,\overrightarrow{AB}=k\,\overrightarrow{BC}\)</span>. Les vecteurs <span class="math inline">\(\overrightarrow{B&#39;C&#39;}\)</span> et <span class="math inline">\(\overrightarrow{BC}\)</span> sont colinéaires : <span class="math inline">\((B&#39;C&#39;)\parallel(BC)\)</span>, et <span class="math inline">\(B&#39;C&#39;=|k|\,BC\)</span>.</p>
+</div>
+<div class="bloc bloc-retenir"><p class="bloc-titre"><span class="bloc-label">À retenir</span></p>
+<ul>
+<li><span class="math inline">\(\overline{AB}=b-a\)</span> et <span class="math inline">\(AB=|b-a|\)</span> ; <span class="math inline">\(\overline{AB}=-\overline{BA}\)</span>.</li>
+<li>Chasles : <span class="math inline">\(\overline{AB}+\overline{BC}=\overline{AC}\)</span>.</li>
+<li>Milieu : <span class="math inline">\(x_I=\dfrac{a+b}{2}\)</span>.</li>
+<li><span class="math inline">\(\overline{AM}=\lambda\,\overline{MB}\iff x_M=\dfrac{a+\lambda b}{1+\lambda}\)</span> (<span class="math inline">\(\lambda\neq-1\)</span>).</li>
+<li><span class="math inline">\(|x-a|=r\)</span> : le point <span class="math inline">\(M(x)\)</span> est à la distance <span class="math inline">\(r\)</span> de <span class="math inline">\(A(a)\)</span>.</li>
+</ul>
+</div>
+<h2 data-number="5" id="exercices"><span class="header-section-number">5</span> Exercices</h2>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Mesures algébriques</span></p>
+<p>Sur un axe, on donne <span class="math inline">\(A(-2)\)</span>, <span class="math inline">\(B(5)\)</span> et <span class="math inline">\(C(-7)\)</span>.</p>
+<ol type="a">
+<li><p>Calculer <span class="math inline">\(\overline{AB}\)</span>, <span class="math inline">\(\overline{BC}\)</span> et <span class="math inline">\(\overline{AC}\)</span>, puis vérifier la relation de Chasles.</p></li>
+<li><p>Calculer l’abscisse du milieu de <span class="math inline">\([BC]\)</span>.</p></li>
+</ol>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><span class="math inline">\(\overline{AB}=5-(-2)=7\)</span> ; <span class="math inline">\(\overline{BC}=-7-5=-12\)</span> ; <span class="math inline">\(\overline{AC}=-7-(-2)=-5\)</span>. Vérification : <span class="math inline">\(\overline{AB}+\overline{BC}=7+(-12)=-5=\overline{AC}\)</span>.</p></li>
+<li><p><span class="math inline">\(x=\dfrac{5+(-7)}{2}=-1\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Partage</span></p>
+<p>Soient <span class="math inline">\(A(3)\)</span> et <span class="math inline">\(B(-5)\)</span>. Déterminer l’abscisse du point <span class="math inline">\(M\)</span> tel que <span class="math inline">\(\overline{AM}=3\,\overline{MB}\)</span>, puis celle du point <span class="math inline">\(N\)</span> tel que <span class="math inline">\(\overline{NA}=2\,\overline{NB}\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Pour <span class="math inline">\(M\)</span> : <span class="math inline">\(\lambda=3\)</span> et <span class="math inline">\(x_M=\dfrac{3+3\times(-5)}{1+3}=\dfrac{-12}{4}=-3\)</span>. Vérification : <span class="math inline">\(\overline{AM}=-3-3=-6\)</span> et <span class="math inline">\(\overline{MB}=-5-(-3)=-2\)</span>, donc <span class="math inline">\(-6=3\times(-2)\)</span>.</p>
+<p>Pour <span class="math inline">\(N\)</span> : <span class="math inline">\(3-x=2(-5-x)\)</span>, soit <span class="math inline">\(3-x=-10-2x\)</span>, d’où <span class="math inline">\(x=-13\)</span>. Vérification : <span class="math inline">\(\overline{NA}=3+13=16\)</span> et <span class="math inline">\(\overline{NB}=-5+13=8\)</span>, donc <span class="math inline">\(16=2\times 8\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Équations avec valeur absolue</span></p>
+<p>Résoudre dans <span class="math inline">\(\mathbb{R}\)</span> : a) <span class="math inline">\(|x-1|=3\)</span> ; b) <span class="math inline">\(|x+2|\leq 5\)</span> ; c) <span class="math inline">\(|x+3|=2\,|x-4|\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p>Les points à la distance <span class="math inline">\(3\)</span> de <span class="math inline">\(1\)</span> : <span class="math inline">\(x=-2\)</span> ou <span class="math inline">\(x=4\)</span>.</p></li>
+<li><p>Les points à une distance au plus <span class="math inline">\(5\)</span> de <span class="math inline">\(-2\)</span> : <span class="math inline">\(-7\leq x\leq 3\)</span>.</p></li>
+<li><p><span class="math inline">\(|x+3|=2|x-4|\)</span> équivaut à <span class="math inline">\(x+3=2(x-4)\)</span> ou <span class="math inline">\(x+3=-2(x-4)\)</span>. Premier cas : <span class="math inline">\(x=11\)</span>. Second cas : <span class="math inline">\(3x=5\)</span>, soit <span class="math inline">\(x=\dfrac53\)</span>. Les solutions sont <span class="math inline">\(\dfrac53\)</span> et <span class="math inline">\(11\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Thalès</span></p>
+<p>Dans un triangle <span class="math inline">\(ABC\)</span>, <span class="math inline">\(M\in[AB]\)</span> et <span class="math inline">\(N\in[AC]\)</span> sont tels que <span class="math inline">\((MN)\parallel(BC)\)</span>. On donne <span class="math inline">\(AM=4\)</span>, <span class="math inline">\(AB=10\)</span>, <span class="math inline">\(AC=15\)</span> et <span class="math inline">\(BC=12\)</span>. Calculer <span class="math inline">\(AN\)</span> et <span class="math inline">\(MN\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Le rapport est <span class="math inline">\(k=\dfrac{AM}{AB}=\dfrac{4}{10}=\dfrac25\)</span>. Donc <span class="math inline">\(AN=k\times AC=\dfrac25\times 15=6\)</span> et <span class="math inline">\(MN=k\times BC=\dfrac25\times 12=\dfrac{24}{5}=4{,}8\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete"><span class="exo-titre">Relation d'Euler</span></p>
+<p>Soient <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span> quatre points d’un axe. Montrer que <span class="math display">\[\overline{AB}\cdot\overline{CD}+\overline{AC}\cdot\overline{DB}+\overline{AD}\cdot\overline{BC}=0.\]</span></p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Notons <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, <span class="math inline">\(d\)</span> leurs abscisses. Alors : <span class="math display">\[(b-a)(d-c)+(c-a)(b-d)+(d-a)(c-b)\]</span> <span class="math display">\[=(bd-bc-ad+ac)+(bc-cd-ab+ad)+(cd-bd-ac+ab)=0,\]</span> car tous les termes se compensent deux à deux.</p>
+</div></details>

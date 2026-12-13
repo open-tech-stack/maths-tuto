@@ -95,3 +95,86 @@ body {
   font-family: var(--font-book), Georgia, "Times New Roman", serif;
 }
 
+
+/* =========================================================
+   COURS (pages générées depuis course/*.md)
+   Couleurs en variables ; thème sombre = comme le reste du site
+   ========================================================= */
+.cours {
+  --c-text: #1e293b; --c-muted: #64748b; --c-border: #e2e8f0; --c-code: #f1f5f9;
+  --b-definition: 29 78 216; --b-theoreme: 180 83 9; --b-propriete: 15 118 110;
+  --b-remarque: 71 85 105; --b-exemple: 21 128 61; --b-methode: 126 34 206;
+  --b-retenir: 30 41 59; --b-attention: 185 28 28; --b-demonstration: 71 85 105;
+  --b-exercice: 3 105 161;
+  counter-reset: exo;
+  color: var(--c-text);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+@media (prefers-color-scheme: dark) {
+  .cours {
+    --c-text: #e2e8f0; --c-muted: #94a3b8; --c-border: #334155; --c-code: #1e293b;
+    --b-definition: 96 165 250; --b-theoreme: 251 191 36; --b-propriete: 45 212 191;
+    --b-remarque: 148 163 184; --b-exemple: 74 222 128; --b-methode: 192 132 252;
+    --b-retenir: 226 232 240; --b-attention: 248 113 113; --b-demonstration: 148 163 184;
+    --b-exercice: 56 189 248;
+  }
+}
+.cours p { margin: 0.8em 0; }
+.cours h2 { font-size: 1.55rem; line-height: 1.3; font-weight: 800; margin: 2.4em 0 0.7em; padding-bottom: 0.35em; border-bottom: 2px solid var(--c-border); }
+.cours h3 { font-size: 1.2rem; font-weight: 700; margin: 1.6em 0 0.5em; }
+.cours .header-section-number { margin-right: 0.55em; color: rgb(var(--b-theoreme)); }
+.cours ul { list-style: disc; padding-left: 1.4em; margin: 0.7em 0; }
+.cours ol { list-style: lower-alpha; padding-left: 1.6em; margin: 0.7em 0; }
+.cours li { margin: 0.3em 0; padding-left: 0.2em; }
+.cours li > p { margin: 0.2em 0; }
+.cours strong { font-weight: 700; }
+.cours .katex-display { margin: 1.1em 0; overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }
+
+/* Blocs */
+.cours .bloc, .cours .exercice, .cours details.solution {
+  --accent: var(--b-remarque);
+  border: 1px solid rgb(var(--accent) / 0.45);
+  border-left: 5px solid rgb(var(--accent));
+  background: rgb(var(--accent) / 0.07);
+  border-radius: 0.75rem;
+  padding: 0.2rem 1.1rem 0.55rem;
+  margin: 1.4rem 0;
+}
+.cours .bloc-definition { --accent: var(--b-definition); }
+.cours .bloc-theoreme { --accent: var(--b-theoreme); }
+.cours .bloc-propriete { --accent: var(--b-propriete); }
+.cours .bloc-remarque { --accent: var(--b-remarque); }
+.cours .bloc-exemple { --accent: var(--b-exemple); }
+.cours .bloc-methode { --accent: var(--b-methode); }
+.cours .bloc-retenir { --accent: var(--b-retenir); border-width: 2px; border-left-width: 6px; }
+.cours .bloc-attention { --accent: var(--b-attention); }
+.cours .bloc-demonstration { --accent: var(--b-demonstration); background: transparent; border-style: dashed; }
+.cours .bloc-titre { margin: 0.65em 0 0.1em; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 800; color: rgb(var(--accent)); font-family: var(--font-geist-sans), system-ui, sans-serif; }
+.cours .bloc-sous-titre { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--c-text); margin-left: 0.6em; font-size: 0.95rem; }
+.cours .bloc-sous-titre::before { content: "•"; margin-right: 0.6em; color: rgb(var(--accent)); }
+.cours .bloc-demonstration > :last-child::after { content: " \25A1"; float: right; color: var(--c-muted); }
+
+/* Exercices et corrections */
+.cours .exercice { --accent: var(--b-exercice); background: transparent; counter-increment: exo; margin-bottom: 0.5rem; border-bottom-left-radius: 0.75rem; }
+.cours .exo-entete { margin: 0.65em 0 0.1em; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 800; color: rgb(var(--accent)); font-family: var(--font-geist-sans), system-ui, sans-serif; }
+.cours .exo-entete::before { content: "Exercice " counter(exo); }
+.cours .exo-titre { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--c-text); margin-left: 0.6em; font-size: 0.95rem; }
+.cours .exo-titre::before { content: "•"; margin-right: 0.6em; color: rgb(var(--accent)); }
+.cours details.solution { --accent: var(--b-exercice); margin-top: 0; margin-bottom: 1.4rem; padding: 0.55rem 1.1rem; background: rgb(var(--accent) / 0.05); border-left-width: 2px; }
+.cours details.solution > summary { cursor: pointer; font-weight: 700; font-size: 0.92rem; color: rgb(var(--accent)); list-style: none; font-family: var(--font-geist-sans), system-ui, sans-serif; }
+.cours details.solution > summary::-webkit-details-marker { display: none; }
+.cours details.solution > summary::before { content: "▸ "; }
+.cours details.solution[open] > summary::before { content: "▾ "; }
+.cours details.solution[open] > summary { margin-bottom: 0.4rem; }
+
+/* Figures : toujours sur fond blanc (tracés noirs / couleurs prévues pour le clair) */
+.cours figure { margin: 1.8rem auto; text-align: center; background: #fff; border: 1px solid var(--c-border); border-radius: 0.9rem; padding: 1rem 0.75rem 0.6rem; max-width: 100%; }
+.cours figure img { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.cours figcaption { margin-top: 0.6rem; font-size: 0.86rem; line-height: 1.5; color: #475569; }
+.cours figcaption .katex { font-size: 1em; }
+
+@media print {
+  .cours details.solution { display: block; }
+  .cours details.solution > summary { display: none; }
+}

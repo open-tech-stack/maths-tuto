@@ -6,6 +6,7 @@ import {
   BookOpen,
   ArrowRight,
   Home,
+  Download,
 } from "lucide-react";
 import CourseNavigation from "@/components/dashboard/CourseNavigation";
 import { isChapterWritten } from "@/lib/content";
@@ -96,6 +97,9 @@ export default async function ChapterPage({
   }
 
   // 4. Succès - Affichage du contenu élargi
+  const chapterPdf = (foundChapter as { pdfFile?: string }).pdfFile;
+  const modulePdf = (foundModule as { pdfFile?: string }).pdfFile;
+
   return (
     <div className="w-full max-w-360 mx-auto px-3 sm:px-4 md:px-6 py-4 md:py-6">
       {/* Header avec navigation STICKY */}
@@ -164,6 +168,31 @@ export default async function ChapterPage({
           </span>
         )}
       </div>
+
+      {(chapterPdf || modulePdf) && (
+        <div className="mb-6 flex flex-wrap gap-3">
+          {chapterPdf && (
+            <a
+              href={chapterPdf}
+              download
+              className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#334155] dark:bg-white dark:text-[#1E293B] dark:hover:bg-slate-200"
+            >
+              <Download className="h-4 w-4" />
+              Télécharger ce chapitre (PDF)
+            </a>
+          )}
+          {modulePdf && (
+            <a
+              href={modulePdf}
+              download
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700/50"
+            >
+              <Download className="h-4 w-4" />
+              Module complet (PDF)
+            </a>
+          )}
+        </div>
+      )}
 
       {/* Contenu principal - ÉLARGI ET POLICE AUGMENTÉE */}
       <div className="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md border border-slate-200 dark:border-slate-700/50 rounded-2xl p-6 md:p-8 lg:p-10 shadow-xl shadow-slate-200/50 dark:shadow-none mb-6">

@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (3.6,0.4); \coordinate (C) at (1.9,2.5);
+  \draw[vec] (A)--(B) node[midway,below] {$\overrightarrow{AB}$};
+  \draw[vec] (B)--(C) node[midway,right=2pt] {$\overrightarrow{BC}$};
+  \draw[vecr] (A)--(C) node[midway,left=2pt] {$\overrightarrow{AC}$};
+  \foreach \p/\pos in {A/below left,B/below right,C/above} {
+    \node[pt] at (\p) {}; \node[\pos] at (\p) {$\p$};}
+\end{tikzpicture}

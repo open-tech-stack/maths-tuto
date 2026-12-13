@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x={(1cm,0cm)},y={(0.45cm,1cm)}]
+  \foreach \k in {0,...,4} {\draw[gridl] (\k,0)--(\k,3.6); }
+  \foreach \k in {0,...,3} {\draw[gridl] (0,\k)--(4.6,\k); }
+  \draw[ptd] (2,0)--(2,3) (0,3)--(2,3);
+  \draw[vec] (0,0)--(1,0) node[midway,below] {$\vec i$};
+  \draw[vecg] (0,0)--(0,1) node[midway,left] {$\vec j$};
+  \draw[vecr] (0,0)--(2,3) node[midway,above left] {$\vec u$};
+  \draw[vec, opacity=0.45] (0,0)--(2,0) node[pos=0.5,below] {$2\vec i$};
+  \draw[vecg, opacity=0.45] (0,0)--(0,3) node[pos=0.5,left] {$3\vec j$};
+  \node[pt] at (0,0) {};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \foreach \k in {0,...,6} {\draw[gridl] (\k,0)--(\k,4.6);}
+  \foreach \k in {0,...,4} {\draw[gridl] (0,\k)--(6.6,\k);}
+  \draw[axe] (-0.4,0)--(6.8,0) node[below] {$x$};
+  \draw[axe] (0,-0.4)--(0,4.9) node[left] {$y$};
+  \foreach \k in {1,...,6} {\node[below,font=\scriptsize] at (\k,0) {\k};}
+  \foreach \k in {1,...,4} {\node[left,font=\scriptsize] at (0,\k) {\k};}
+  \draw[vec] (0,0)--(1,0) node[midway,below] {$\vec i$};
+  \draw[vecg] (0,0)--(0,1) node[midway,right] {$\vec j$};
+  \coordinate (A) at (1,1); \coordinate (B) at (5,4);
+  \draw[ptd] (A)--(5,1)--(B);
+  \draw[vecr] (A)--(B) node[midway,above left] {$\overrightarrow{AB}$};
+  \node[pt] at (A) {}; \node[above left] at (A) {$A(1\,;1)$};
+  \node[pt] at (B) {}; \node[above right] at (B) {$B(5\,;4)$};
+  \node[below=1pt,font=\small] at (3,1) {$x_B-x_A=4$};
+  \node[right=1pt,font=\small] at (5,2.5) {$y_B-y_A=3$};
+\end{tikzpicture}

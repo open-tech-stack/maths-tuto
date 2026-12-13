@@ -59,22 +59,26 @@
           "id": "vecteurs",
           "title": "Module 3 : Vecteurs et point du plan",
           "description": "Vecteurs, mesure algébrique, bases et repères.",
+      "pdfFile": "/pdf/seconde/vecteurs/vecteurs-complet.pdf",
           "svgIcon": "/icons/sprite.svg#icon-vectors",
           "chapters": [
             {
               "id": "vecteurs-base",
               "title": "Chapitre 1 : Vecteurs",
-              "contentFile": "content/seconde/vecteurs/vecteurs.html"
+              "contentFile": "content/generated/seconde/vecteurs/vecteurs.html",
+          "pdfFile": "/pdf/seconde/vecteurs/vecteurs.pdf"
             },
             {
               "id": "mesure-algebrique",
               "title": "Chapitre 2 : Mesure algébrique",
-              "contentFile": "content/seconde/vecteurs/mesure-algebrique.html"
+              "contentFile": "content/generated/seconde/vecteurs/mesure-algebrique.html",
+          "pdfFile": "/pdf/seconde/vecteurs/mesure-algebrique.pdf"
             },
             {
               "id": "bases-reperes",
               "title": "Chapitre 3 : Bases et repères",
-              "contentFile": "content/seconde/vecteurs/bases-reperes.html"
+              "contentFile": "content/generated/seconde/vecteurs/bases-reperes.html",
+          "pdfFile": "/pdf/seconde/vecteurs/bases-reperes.pdf"
             },
             {
               "id": "td-vecteurs",

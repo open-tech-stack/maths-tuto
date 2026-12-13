@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (2.0,1.0); \coordinate (C) at (2.4,-0.8);
+  \coordinate (B') at ($(A)!1.8!(B)$); \coordinate (C') at ($(A)!1.8!(C)$);
+  \draw[ptd] (A)--(B') (A)--(C');
+  \draw[line width=1pt] (B)--(C); \draw[line width=1pt, red!70!black] (B')--(C');
+  \foreach \p/\pos in {A/left,B/above,C/below left,B'/above right,C'/below right} {
+    \node[pt] at (\p) {}; \node[\pos] at (\p) {$\p$};}
+\end{tikzpicture}

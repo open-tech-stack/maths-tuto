@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import VectorFigure from "./VectorFigure";
 import CircleFigure from "./CircleFigure";
 import TrigoFigure from "./TrigoFigure";
+import { ChaslesExplorer, ColinearityExplorer } from "./InteractiveFigures";
 
 /**
  * Registre des figures utilisables dans les chapitres via
@@ -14,4 +15,6 @@ export const figureRegistry: Record<string, ComponentType<any>> = {
   VectorFigure,
   CircleFigure,
   TrigoFigure,
+  ChaslesExplorer,
+  ColinearityExplorer,
 };

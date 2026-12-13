@@ -1,0 +1,92 @@
+% ============================================================
+%  Préambule commun des PDF de cours — OL Maths
+%  (XeLaTeX · polices TeX Gyre · blocs colorés · en-têtes)
+% ============================================================
+\usepackage[table,dvipsnames]{xcolor}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage{mathtools}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[most]{tcolorbox}
+\usepackage[headsepline,footsepline,plainfootsepline]{scrlayer-scrpage}
+
+% --- Palette (assortie au site) ---
+\definecolor{navy}{HTML}{1E293B}
+\definecolor{gold}{HTML}{D4A017}
+\definecolor{cdef}{HTML}{1D4ED8}
+\definecolor{cthe}{HTML}{B45309}
+\definecolor{cpro}{HTML}{0F766E}
+\definecolor{cexe}{HTML}{15803D}
+\definecolor{cmet}{HTML}{7E22CE}
+\definecolor{crem}{HTML}{475569}
+\definecolor{catt}{HTML}{B91C1C}
+\definecolor{cret}{HTML}{1E293B}
+\definecolor{cexo}{HTML}{0369A1}
+
+% --- Titres de sections ---
+\setkomafont{section}{\sffamily\bfseries\Large\color{navy}}
+\setkomafont{subsection}{\sffamily\bfseries\large\color{navy}}
+\setkomafont{subsubsection}{\sffamily\bfseries\normalsize\color{crem}}
+\RedeclareSectionCommand[beforeskip=1.6\baselineskip,afterskip=0.7\baselineskip]{section}
+
+% --- En-têtes / pieds ---
+\newcommand{\headright}{}
+\ihead{\small\sffamily\color{crem}Mathématiques \textbullet{} Seconde C}
+\ohead{\small\sffamily\color{crem}\headright}
+\ifoot{\small\sffamily\color{crem}maths-tuto.opennumeric.com \textbullet{} cours gratuit}
+\ofoot{\small\sffamily\color{crem}Page \pagemark}
+\cfoot{}
+\setkomafont{pageheadfoot}{\normalfont}
+\pagestyle{scrheadings}
+\renewcommand{\headfont}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+
+% --- Blocs de cours : \begin{blocbox}{couleur}{Libellé}{Titre facultatif} ---
+\newtcolorbox{blocbox}[3]{enhanced,breakable,
+  colback=#1!5!white,colframe=#1!70!black,
+  boxrule=0.7pt,arc=2.2pt,
+  left=9pt,right=9pt,top=5pt,bottom=5pt,
+  before skip=0.8em,after skip=0.9em,
+  colbacktitle=#1!70!black,coltitle=white,
+  fonttitle=\sffamily\bfseries\small,
+  toptitle=2.2pt,bottomtitle=2.2pt,
+  title={#2\ifx\relax#3\relax\else\ \textbullet\ #3\fi}}
+
+% --- Exercices et corrections ---
+\newcounter{exo}[section]
+\newenvironment{exobox}[1]{%
+  \refstepcounter{exo}%
+  \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=cexo!80!black,
+    boxrule=0.7pt,arc=2.2pt,left=9pt,right=9pt,top=5pt,bottom=5pt,
+    before skip=0.9em,after skip=0.4em,
+    colbacktitle=cexo!80!black,coltitle=white,fonttitle=\sffamily\bfseries\small,
+    toptitle=2.2pt,bottomtitle=2.2pt,
+    title={Exercice \theexo\ifx\relax#1\relax\else\ \textbullet\ #1\fi}]}%
+  {\end{tcolorbox}}
+\newenvironment{solbox}{%
+  \begin{tcolorbox}[enhanced,breakable,colback=cexo!4!white,colframe=cexo!35!white,
+    boxrule=0.5pt,arc=2pt,left=9pt,right=9pt,top=4pt,bottom=4pt,
+    before skip=0.1em,after skip=0.9em,
+    title={\sffamily\bfseries\small\color{cexo!80!black}Correction},
+    coltitle=cexo!80!black,colbacktitle=cexo!4!white,
+    fonttitle=\sffamily\bfseries\small,
+    toptitle=1pt,bottomtitle=1pt]}%
+  {\end{tcolorbox}}
+
+% --- Figures : légendes sobres ---
+\usepackage[font={small,sf},labelfont=bf,labelsep=period,justification=centering]{caption}
+\captionsetup[figure]{name=Figure}
+
+% --- Bandeau de titre de chapitre ---
+\newcommand{\chaptertitlebox}[3]{%
+  \begin{tcolorbox}[enhanced,colback=navy,colframe=navy,coltext=white,
+    arc=3pt,boxrule=0pt,left=14pt,right=14pt,top=10pt,bottom=10pt,
+    borderline south={2.5pt}{0pt}{gold}]
+    {\sffamily\small\color{gold}\bfseries #1}\par\vspace{2pt}
+    {\sffamily\bfseries\LARGE\color{white} #2}\par\vspace{2pt}
+    {\sffamily\small\color{white!80!navy} #3}
+  \end{tcolorbox}\vspace{0.6em}}

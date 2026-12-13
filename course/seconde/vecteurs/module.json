@@ -1,0 +1,7 @@
+{
+  "niveau": "Seconde C",
+  "moduleNumero": 3,
+  "moduleTitre": "Vecteurs et points du plan",
+  "moduleId": "vecteurs",
+  "fichiers": ["01-vecteurs.md", "02-mesure-algebrique.md", "03-bases-reperes.md"]
+}
