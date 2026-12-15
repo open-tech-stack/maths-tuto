@@ -1,0 +1,38 @@
+{
+  "exercices": [
+    {
+      "classeId": "seconde",
+      "moduleId": "vecteurs",
+      "slug": "exercices-vecteurs",
+      "title": "Fiche d'exercices : vecteurs et points du plan",
+      "subtitle": "Entraînement progressif — corrigés détaillés",
+      "contentFile": "content/generated/seconde/vecteurs/exercices-vecteurs.html",
+      "pdfFile": "/pdf/seconde/vecteurs/exercices-vecteurs.pdf",
+      "sujetPdfFile": "/pdf/seconde/vecteurs/exercices-vecteurs-sujet.pdf"
+    }
+  ],
+  "td": [
+    {
+      "classeId": "seconde",
+      "moduleId": "vecteurs",
+      "slug": "td-vecteurs",
+      "title": "Travaux dirigés : vecteurs et points du plan",
+      "subtitle": "Quatre problèmes guidés — corrigés détaillés",
+      "contentFile": "content/generated/seconde/vecteurs/td-vecteurs.html",
+      "pdfFile": "/pdf/seconde/vecteurs/td-vecteurs.pdf",
+      "sujetPdfFile": "/pdf/seconde/vecteurs/td-vecteurs-sujet.pdf"
+    }
+  ],
+  "devoirs": [
+    {
+      "classeId": "seconde",
+      "moduleId": "vecteurs",
+      "slug": "devoir-vecteurs-1",
+      "title": "Devoir : vecteurs et points du plan",
+      "subtitle": "Durée : 2 heures — calculatrice autorisée — barème sur 20",
+      "contentFile": "content/generated/seconde/vecteurs/devoir-vecteurs-1.html",
+      "pdfFile": "/pdf/seconde/vecteurs/devoir-vecteurs-1.pdf",
+      "sujetPdfFile": "/pdf/seconde/vecteurs/devoir-vecteurs-1-sujet.pdf"
+    }
+  ]
+}

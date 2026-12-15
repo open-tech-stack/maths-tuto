@@ -37,3 +37,14 @@ Le composant doit être déclaré dans `components/dashboard/figures.ts`.
 
 Après génération, déclarer le chapitre dans `data/cours.data.json`
 (`contentFile`: `content/generated/...`, `pdfFile`: `/pdf/...`).
+
+## Exercices, TD et devoirs
+
+Déclarés dans `module.json` (`"ressources": ["exercices.md", "td.md", "devoir-1.md"]`), avec dans l'en-tête YAML
+`type: exercices | td | devoir`, `slug`, `titre`, `soustitre`.
+Le build produit pour chacun : la page web (corrections repliables), un PDF **sujet** (`<slug>-sujet.pdf`)
+et un PDF **avec corrigés** (`<slug>.pdf`), puis met à jour `data/ressources.data.json`
+(lu par les pages `/dashboard/exercices`, `/dashboard/td`, `/dashboard/devoirs`).
+
+Encadré numéroté : `::: {.exercice nom="Problème" titre="..."}` (le `nom` est facultatif, « Exercice » par défaut),
+suivi de `::: solution`.

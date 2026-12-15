@@ -158,7 +158,7 @@ body {
 /* Exercices et corrections */
 .cours .exercice { --accent: var(--b-exercice); background: transparent; counter-increment: exo; margin-bottom: 0.5rem; border-bottom-left-radius: 0.75rem; }
 .cours .exo-entete { margin: 0.65em 0 0.1em; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 800; color: rgb(var(--accent)); font-family: var(--font-geist-sans), system-ui, sans-serif; }
-.cours .exo-entete::before { content: "Exercice " counter(exo); }
+.cours .exo-entete::before { content: attr(data-nom) " " counter(exo); }
 .cours .exo-titre { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--c-text); margin-left: 0.6em; font-size: 0.95rem; }
 .cours .exo-titre::before { content: "•"; margin-right: 0.6em; color: rgb(var(--accent)); }
 .cours details.solution { --accent: var(--b-exercice); margin-top: 0; margin-bottom: 1.4rem; padding: 0.55rem 1.1rem; background: rgb(var(--accent) / 0.05); border-left-width: 2px; }

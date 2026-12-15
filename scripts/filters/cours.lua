@@ -16,10 +16,12 @@ local colors = {
 }
 
 local figdir_web, figdir_tex = "/figures", "figures"
+local hide_solutions = false
 
 function Meta(m)
   if m.figdir_web then figdir_web = pandoc.utils.stringify(m.figdir_web) end
   if m.figdir_tex then figdir_tex = pandoc.utils.stringify(m.figdir_tex) end
+  if m.sans_corrige then hide_solutions = true end
 end
 
 local function is_latex() return FORMAT:match("latex") ~= nil end
@@ -35,6 +37,27 @@ end
 
 local function html_escape(s)
   return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;"))
+end
+
+-- Dans un encadré LaTeX (tcolorbox), un environnement `figure` flottant est interdit :
+-- on le remplace par une image centrée avec sa légende.
+local function defloat(blocks)
+  if not is_latex() then return blocks end
+  local div = pandoc.Div(blocks)
+  div = pandoc.walk_block(div, {
+    Figure = function(fig)
+      local img
+      pandoc.walk_block(pandoc.Div(fig.content), { Image = function(i) img = i end })
+      if not img then return nil end
+      local w = img.attributes["width"]
+      local frac = "0.6"
+      if w and w:match("%%$") then frac = string.format("%.2f", tonumber((w:gsub("%%", ""))) / 100) end
+      local cap = pandoc.write(pandoc.Pandoc(fig.caption.long), "latex"):gsub("\n+$", "")
+      return pandoc.RawBlock("latex", "\\begin{center}\\includegraphics[width=" .. frac ..
+        "\\linewidth]{" .. img.src .. "}\\\\[3pt]{\\sffamily\\small " .. cap .. "}\\end{center}")
+    end,
+  })
+  return div.content
 end
 
 -- Les Meta doivent être lues avant le reste du document
@@ -66,7 +89,7 @@ return {
             pandoc.RawBlock("latex", string.format("\\begin{blocbox}{%s}{%s}{%s}",
               colors[cls], labels[cls], tex_escape(titre))),
           }
-          for _, b in ipairs(el.content) do table.insert(out, b) end
+          for _, b in ipairs(defloat(el.content)) do table.insert(out, b) end
           if cls == "demonstration" then
             table.insert(out, pandoc.RawBlock("latex", "\\hfill$\\square$"))
           end
@@ -87,14 +110,16 @@ return {
       -- ---------- Exercices ----------
       if cls == "exercice" then
         if is_latex() then
-          local out = { pandoc.RawBlock("latex", "\\begin{exobox}{" .. tex_escape(titre) .. "}") }
-          for _, b in ipairs(el.content) do table.insert(out, b) end
+          local nom = el.attributes["nom"] or "Exercice"
+          local out = { pandoc.RawBlock("latex", "\\begin{exobox}{" .. tex_escape(nom) .. "}{" .. tex_escape(titre) .. "}") }
+          for _, b in ipairs(defloat(el.content)) do table.insert(out, b) end
           table.insert(out, pandoc.RawBlock("latex", "\\end{exobox}"))
           return out
         else
           local t = ""
           if titre ~= "" then t = '<span class="exo-titre">' .. html_escape(titre) .. "</span>" end
-          local out = { pandoc.RawBlock("html", '<div class="exercice"><p class="exo-entete">' .. t .. "</p>") }
+          local nom = el.attributes["nom"] or "Exercice"
+          local out = { pandoc.RawBlock("html", '<div class="exercice"><p class="exo-entete" data-nom="' .. html_escape(nom) .. '">' .. t .. "</p>") }
           for _, b in ipairs(el.content) do table.insert(out, b) end
           table.insert(out, pandoc.RawBlock("html", "</div>"))
           return out
@@ -102,6 +127,7 @@ return {
       end
 
       if cls == "solution" then
+        if hide_solutions then return {} end
         if is_latex() then
           local out = { pandoc.RawBlock("latex", "\\begin{solbox}") }
           for _, b in ipairs(el.content) do table.insert(out, b) end

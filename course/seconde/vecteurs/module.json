@@ -3,5 +3,6 @@
   "moduleNumero": 3,
   "moduleTitre": "Vecteurs et points du plan",
   "moduleId": "vecteurs",
-  "fichiers": ["01-vecteurs.md", "02-mesure-algebrique.md", "03-bases-reperes.md"]
+  "fichiers": ["01-vecteurs.md", "02-mesure-algebrique.md", "03-bases-reperes.md"],
+  "ressources": ["exercices.md", "td.md", "devoir-1.md"]
 }

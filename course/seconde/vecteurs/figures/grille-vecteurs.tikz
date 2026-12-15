@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.72cm,y=0.72cm]
+  \foreach \k in {0,...,8} {\draw[gridl] (\k,0)--(\k,6);}
+  \foreach \k in {0,...,6} {\draw[gridl] (0,\k)--(8,\k);}
+  \draw[vec] (1,1)--(4,3);   \node[pt] at (1,1) {}; \node[below left] at (1,1) {$A$};  \node[above right] at (4,3) {$B$};
+  \draw[vecr] (7,4)--(5,3);  \node[pt] at (7,4) {}; \node[above right] at (7,4) {$C$};  \node[below left] at (5,3) {$D$};
+  \draw[vecg] (1,5)--(1,2);  \node[pt] at (1,5) {}; \node[above left] at (1,5) {$E$};  \node[below left] at (1,2) {$F$};
+  \draw[vec,color=black!70] (6,0.4)--(7,0.4) node[midway,below] {$\vec i$};
+  \draw[vec,color=black!70] (6,0.4)--(6,1.4) node[midway,left] {$\vec j$};
+\end{tikzpicture}

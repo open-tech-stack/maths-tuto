@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
   LayoutDashboard, BookOpen, FileText, ClipboardList,
-  Calendar, BarChart3, Settings, ChevronRight
+  Calendar, ChevronRight
 } from 'lucide-react';
 import { LogoIcon } from '../icons/LogoIcon';
 import { clsx } from 'clsx';
@@ -16,8 +16,6 @@ const menuItems = [
   { name: 'Exercices', icon: FileText, href: '/dashboard/exercices' },
   { name: 'Travaux Dirigés', icon: ClipboardList, href: '/dashboard/td' },
   { name: 'Devoirs', icon: Calendar, href: '/dashboard/devoirs' },
-  { name: 'Analytics', icon: BarChart3, href: '/dashboard/analytics' },
-  { name: 'Settings', icon: Settings, href: '/dashboard/settings' },
 ];
 
 export default function Sidebar({ onToggle }: { onToggle?: (expanded: boolean) => void }) {

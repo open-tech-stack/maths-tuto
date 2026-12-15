@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=0.62cm,y=0.62cm]
+  \coordinate (A) at (1,1); \coordinate (B) at (5,2); \coordinate (C) at (3,5);
+  \coordinate (D) at (-1,4); \coordinate (E) at (3,-2); \coordinate (F) at (7,6);
+  \draw[ptd] (D)--(E)--(F)--cycle;
+  \draw[line width=1.1pt,blue!65!black] (A)--(B)--(C)--cycle;
+  \foreach \p/\pos in {A/below left,B/below right,C/above left} {\node[pt,fill=blue!65!black] at (\p) {}; \node[\pos,blue!65!black] at (\p) {$\p$};}
+  \foreach \p/\pos in {D/left,E/below,F/above right} {\node[pt,fill=red!70!black] at (\p) {}; \node[\pos,red!70!black] at (\p) {$\p$};}
+\end{tikzpicture}

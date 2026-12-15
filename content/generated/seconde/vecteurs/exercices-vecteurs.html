@@ -1,0 +1,107 @@
+<p>Chaque exercice est suivi de sa correction. Cherche d’abord seul(e), puis compare ta démarche à la correction.</p>
+<h2 data-number="1" id="vecteurs-chasles-et-milieux"><span class="header-section-number">1</span> Vecteurs, Chasles et milieux</h2>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Lecture sur une grille</span></p>
+<p>Dans la base <span class="math inline">\((\vec i,\vec j)\)</span> représentée ci-dessous (un carreau = une unité), on considère les vecteurs <span class="math inline">\(\overrightarrow{AB}\)</span>, <span class="math inline">\(\overrightarrow{CD}\)</span> et <span class="math inline">\(\overrightarrow{EF}\)</span>.</p>
+<figure>
+<img src="/figures/seconde/vecteurs/grille-vecteurs.svg" style="width:60.0%" loading="lazy" alt="Vecteurs sur une grille." />
+<figcaption aria-hidden="true">Vecteurs sur une grille.</figcaption>
+</figure>
+<ol type="a">
+<li><p>Lire les coordonnées de <span class="math inline">\(\overrightarrow{AB}\)</span>, <span class="math inline">\(\overrightarrow{CD}\)</span> et <span class="math inline">\(\overrightarrow{EF}\)</span>.</p></li>
+<li><p>Calculer les coordonnées de <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}\)</span> et de <span class="math inline">\(\overrightarrow{AB}-\overrightarrow{EF}\)</span>.</p></li>
+<li><p>Les vecteurs <span class="math inline">\(\overrightarrow{AB}\)</span> et <span class="math inline">\(\overrightarrow{CD}\)</span> sont-ils colinéaires ?</p></li>
+</ol>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><span class="math inline">\(\overrightarrow{AB}(3\,;2)\)</span>, <span class="math inline">\(\overrightarrow{CD}(-2\,;-1)\)</span> et <span class="math inline">\(\overrightarrow{EF}(0\,;-3)\)</span>.</p></li>
+<li><p><span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}(3-2\,;\,2-1)=(1\,;1)\)</span> et <span class="math inline">\(\overrightarrow{AB}-\overrightarrow{EF}(3-0\,;\,2+3)=(3\,;5)\)</span>.</p></li>
+<li><p><span class="math inline">\(3\times(-1)-(-2)\times 2=-3+4=1\neq0\)</span> : ils ne sont pas colinéaires.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Un seul vecteur</span></p>
+<p>Pour tous points <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, <span class="math inline">\(D\)</span>, <span class="math inline">\(M\)</span>, écrire chaque expression sous la forme d’un seul vecteur : a) <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{BD}\)</span> ; b) <span class="math inline">\(\overrightarrow{CD}-\overrightarrow{CB}\)</span> ; c) <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{CD}+\overrightarrow{BC}\)</span> ; d) <span class="math inline">\(\overrightarrow{MA}-\overrightarrow{MB}\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><span class="math inline">\(\overrightarrow{AD}\)</span> (Chasles).</p></li>
+<li><p><span class="math inline">\(\overrightarrow{CD}-\overrightarrow{CB}=\overrightarrow{CD}+\overrightarrow{BC}=\overrightarrow{BC}+\overrightarrow{CD}=\overrightarrow{BD}\)</span>.</p></li>
+<li><p>On réordonne : <span class="math inline">\(\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}=\overrightarrow{AD}\)</span>.</p></li>
+<li><p><span class="math inline">\(\overrightarrow{MA}-\overrightarrow{MB}=\overrightarrow{MA}+\overrightarrow{BM}=\overrightarrow{BM}+\overrightarrow{MA}=\overrightarrow{BA}\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Triangle des milieux</span></p>
+<p>Soit <span class="math inline">\(ABC\)</span> un triangle. <span class="math inline">\(I\)</span>, <span class="math inline">\(J\)</span>, <span class="math inline">\(K\)</span> sont les milieux respectifs de <span class="math inline">\([AB]\)</span>, <span class="math inline">\([BC]\)</span> et <span class="math inline">\([CA]\)</span>. Montrer que <span class="math inline">\(\overrightarrow{AI}=\overrightarrow{KJ}\)</span>. Que peut-on en déduire pour le quadrilatère <span class="math inline">\(AIJK\)</span> ?</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{AI}=\tfrac12\overrightarrow{AB}\)</span>. Par ailleurs : <span class="math display">\[\overrightarrow{KJ}=\overrightarrow{KC}+\overrightarrow{CJ}=\tfrac12\overrightarrow{AC}+\tfrac12\overrightarrow{CB}=\tfrac12\left(\overrightarrow{AC}+\overrightarrow{CB}\right)=\tfrac12\overrightarrow{AB}.\]</span> Donc <span class="math inline">\(\overrightarrow{AI}=\overrightarrow{KJ}\)</span>, ce qui signifie que <span class="math inline">\(AIJK\)</span> est un parallélogramme.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Vrai ou faux ?</span></p>
+<p>Justifier chaque réponse. a) Le vecteur nul est colinéaire à tout vecteur. b) Si <span class="math inline">\(\overrightarrow{AB}=2\,\overrightarrow{CD}\)</span>, alors <span class="math inline">\(ABDC\)</span> est un parallélogramme. c) Pour tous vecteurs <span class="math inline">\(\vec u\)</span> et <span class="math inline">\(\vec v\)</span>, <span class="math inline">\(\|\vec u+\vec v\|=\|\vec u\|+\|\vec v\|\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><strong>Vrai</strong> : <span class="math inline">\(\vec 0=0\times\vec u\)</span> pour tout vecteur <span class="math inline">\(\vec u\)</span>.</p></li>
+<li><p><strong>Faux</strong> : on obtient seulement <span class="math inline">\((AB)\parallel(CD)\)</span> avec <span class="math inline">\(AB=2\,CD\)</span>. Pour un parallélogramme <span class="math inline">\(ABDC\)</span>, il faudrait <span class="math inline">\(\overrightarrow{AB}=\overrightarrow{CD}\)</span>.</p></li>
+<li><p><strong>Faux</strong> en général. Exemple : <span class="math inline">\(\vec v=-\vec u\neq\vec 0\)</span> donne <span class="math inline">\(\|\vec u+\vec v\|=0\)</span> alors que <span class="math inline">\(\|\vec u\|+\|\vec v\|=2\|\vec u\|&gt;0\)</span>. L’égalité n’est vraie que si <span class="math inline">\(\vec u\)</span> et <span class="math inline">\(\vec v\)</span> ont même direction et même sens.</p></li>
+</ol>
+</div></details>
+<h2 data-number="2" id="colinéarité-et-alignement"><span class="header-section-number">2</span> Colinéarité et alignement</h2>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Un point sur une droite</span></p>
+<p>Soit <span class="math inline">\(ABC\)</span> un triangle et <span class="math inline">\(M\)</span> le point défini par <span class="math inline">\(\overrightarrow{AM}=\tfrac13\overrightarrow{AB}+\tfrac23\overrightarrow{AC}\)</span>. Montrer que <span class="math inline">\(M\)</span> appartient à la droite <span class="math inline">\((BC)\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{BM}=\overrightarrow{BA}+\overrightarrow{AM}=-\overrightarrow{AB}+\tfrac13\overrightarrow{AB}+\tfrac23\overrightarrow{AC}=-\tfrac23\overrightarrow{AB}+\tfrac23\overrightarrow{AC}=\tfrac23\overrightarrow{BC}\)</span>. Les vecteurs <span class="math inline">\(\overrightarrow{BM}\)</span> et <span class="math inline">\(\overrightarrow{BC}\)</span> sont colinéaires : <span class="math inline">\(B\)</span>, <span class="math inline">\(M\)</span>, <span class="math inline">\(C\)</span> sont alignés.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Un paramètre</span></p>
+<p>Déterminer les réels <span class="math inline">\(m\)</span> pour lesquels <span class="math inline">\(\vec u(m+1\,;2)\)</span> et <span class="math inline">\(\vec v(3\,;m)\)</span> sont colinéaires.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Le déterminant est <span class="math inline">\((m+1)m-2\times3=m^2+m-6=(m+3)(m-2)\)</span>. Il est nul pour <span class="math inline">\(m=-3\)</span> ou <span class="math inline">\(m=2\)</span>.</p>
+<p>Vérification : pour <span class="math inline">\(m=2\)</span>, <span class="math inline">\(\vec u(3\,;2)=\vec v\)</span> ; pour <span class="math inline">\(m=-3\)</span>, <span class="math inline">\(\vec u(-2\,;2)\)</span> et <span class="math inline">\(\vec v(3\,;-3)=-\tfrac32\vec u\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Alignement en coordonnées</span></p>
+<p>Dans un repère, <span class="math inline">\(A(-1\,;3)\)</span>, <span class="math inline">\(B(1\,;1)\)</span> et <span class="math inline">\(C(4\,;-2)\)</span>. Ces points sont-ils alignés ?</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{AB}(2\,;-2)\)</span> et <span class="math inline">\(\overrightarrow{AC}(5\,;-5)\)</span>. Le déterminant vaut <span class="math inline">\(2\times(-5)-5\times(-2)=-10+10=0\)</span>. Les vecteurs sont colinéaires, donc <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> sont alignés.</p>
+</div></details>
+<h2 data-number="3" id="mesure-algébrique"><span class="header-section-number">3</span> Mesure algébrique</h2>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Sur un axe</span></p>
+<p>Sur un axe, on donne <span class="math inline">\(A(-4)\)</span>, <span class="math inline">\(B(2)\)</span> et <span class="math inline">\(C(7)\)</span>. a) Calculer <span class="math inline">\(\overline{AB}\)</span>, <span class="math inline">\(\overline{BC}\)</span> et <span class="math inline">\(\overline{AC}\)</span> et vérifier la relation de Chasles. b) Déterminer l’abscisse du point <span class="math inline">\(M\)</span> tel que <span class="math inline">\(\overline{AM}=\tfrac12\overline{AB}\)</span>. Que représente <span class="math inline">\(M\)</span> ?</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<ol type="a">
+<li><p><span class="math inline">\(\overline{AB}=2-(-4)=6\)</span>, <span class="math inline">\(\overline{BC}=7-2=5\)</span>, <span class="math inline">\(\overline{AC}=7-(-4)=11\)</span> et <span class="math inline">\(6+5=11\)</span>.</p></li>
+<li><p><span class="math inline">\(x_M-(-4)=\tfrac12\times6=3\)</span>, donc <span class="math inline">\(x_M=-1\)</span>. C’est le milieu de <span class="math inline">\([AB]\)</span> : <span class="math inline">\(\dfrac{-4+2}{2}=-1\)</span>.</p></li>
+</ol>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Une équation</span></p>
+<p>Sur un axe, <span class="math inline">\(A(1)\)</span> et <span class="math inline">\(B(5)\)</span>. Déterminer le point <span class="math inline">\(M\)</span> tel que <span class="math inline">\(\overline{MA}=-3\,\overline{MB}\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p>Avec <span class="math inline">\(x=x_M\)</span> : <span class="math inline">\(1-x=-3(5-x)\)</span>, soit <span class="math inline">\(1-x=-15+3x\)</span>, d’où <span class="math inline">\(16=4x\)</span> et <span class="math inline">\(x=4\)</span>.</p>
+<p>Vérification : <span class="math inline">\(\overline{MA}=1-4=-3\)</span> et <span class="math inline">\(\overline{MB}=5-4=1\)</span>, donc <span class="math inline">\(\overline{MA}=-3\,\overline{MB}\)</span>.</p>
+</div></details>
+<h2 data-number="4" id="coordonnées-et-distances"><span class="header-section-number">4</span> Coordonnées et distances</h2>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Quatrième sommet</span></p>
+<p>Dans un repère, <span class="math inline">\(A(1\,;2)\)</span>, <span class="math inline">\(B(4\,;3)\)</span> et <span class="math inline">\(C(5\,;6)\)</span>. Déterminer <span class="math inline">\(D\)</span> pour que <span class="math inline">\(ABCD\)</span> soit un parallélogramme.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{AB}=\overrightarrow{DC}\)</span> avec <span class="math inline">\(\overrightarrow{AB}(3\,;1)\)</span> et <span class="math inline">\(\overrightarrow{DC}(5-x_D\,;\,6-y_D)\)</span>. Donc <span class="math inline">\(x_D=2\)</span> et <span class="math inline">\(y_D=5\)</span> : <span class="math inline">\(D(2\,;5)\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Symétrique d'un point</span></p>
+<p>Dans un repère, <span class="math inline">\(A(2\,;3)\)</span> et <span class="math inline">\(I(-1\,;1)\)</span>. Déterminer les coordonnées du symétrique <span class="math inline">\(B\)</span> de <span class="math inline">\(A\)</span> par rapport à <span class="math inline">\(I\)</span>.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(I\)</span> est le milieu de <span class="math inline">\([AB]\)</span> : <span class="math inline">\(\dfrac{2+x_B}{2}=-1\)</span> et <span class="math inline">\(\dfrac{3+y_B}{2}=1\)</span>. Donc <span class="math inline">\(x_B=-4\)</span> et <span class="math inline">\(y_B=-1\)</span> : <span class="math inline">\(B(-4\,;-1)\)</span>.</p>
+</div></details>
+<div class="exercice"><p class="exo-entete" data-nom="Exercice"><span class="exo-titre">Un carré ?</span></p>
+<p>Dans un repère orthonormé, on donne <span class="math inline">\(A(2\,;1)\)</span>, <span class="math inline">\(B(5\,;2)\)</span>, <span class="math inline">\(C(4\,;5)\)</span> et <span class="math inline">\(D(1\,;4)\)</span>. Montrer que <span class="math inline">\(ABCD\)</span> est un carré.</p>
+</div>
+<details class="solution"><summary>Voir la correction</summary><div class="solution-corps">
+<p><span class="math inline">\(\overrightarrow{AB}(3\,;1)\)</span> et <span class="math inline">\(\overrightarrow{DC}(3\,;1)\)</span> : <span class="math inline">\(ABCD\)</span> est un parallélogramme.</p>
+<p><span class="math inline">\(AB^2=3^2+1^2=10\)</span> et <span class="math inline">\(AD^2=(-1)^2+3^2=10\)</span> : deux côtés consécutifs sont égaux, c’est un losange.</p>
+<p><span class="math inline">\(AC^2=2^2+4^2=20\)</span> et <span class="math inline">\(BD^2=(-4)^2+2^2=20\)</span> : les diagonales sont égales, c’est un rectangle.</p>
+<p>Un quadrilatère à la fois losange et rectangle est un carré.</p>
+</div></details>

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=0.6cm,y=0.6cm]
+  \coordinate (A) at (0,0); \coordinate (B) at (6,2); \coordinate (C) at (8,8); \coordinate (D) at (2,6);
+  \coordinate (I) at ($(A)!0.5!(B)$); \coordinate (J) at ($(B)!0.5!(C)$);
+  \coordinate (K) at ($(C)!0.5!(D)$); \coordinate (L) at ($(D)!0.5!(A)$);
+  \draw[line width=1.1pt] (A)--(B)--(C)--(D)--cycle;
+  \draw[ptd] (A)--(C) (B)--(D);
+  \draw[line width=1.1pt,red!70!black] (I)--(J)--(K)--(L)--cycle;
+  \foreach \p/\pos in {A/below left,B/below right,C/above right,D/above left} {\node[pt] at (\p) {}; \node[\pos] at (\p) {$\p$};}
+  \foreach \p/\pos in {I/below right,J/right,K/above,L/left} {\node[pt,fill=red!70!black] at (\p) {}; \node[\pos,red!70!black] at (\p) {$\p$};}
+\end{tikzpicture}

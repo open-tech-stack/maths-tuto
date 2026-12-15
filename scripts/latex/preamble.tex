@@ -58,14 +58,14 @@
 
 % --- Exercices et corrections ---
 \newcounter{exo}[section]
-\newenvironment{exobox}[1]{%
+\newenvironment{exobox}[2]{%
   \refstepcounter{exo}%
   \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=cexo!80!black,
     boxrule=0.7pt,arc=2.2pt,left=9pt,right=9pt,top=5pt,bottom=5pt,
     before skip=0.9em,after skip=0.4em,
     colbacktitle=cexo!80!black,coltitle=white,fonttitle=\sffamily\bfseries\small,
     toptitle=2.2pt,bottomtitle=2.2pt,
-    title={Exercice \theexo\ifx\relax#1\relax\else\ \textbullet\ #1\fi}]}%
+    title={#1 \theexo\ifx\relax#2\relax\else\ \textbullet\ #2\fi}]}%
   {\end{tcolorbox}}
 \newenvironment{solbox}{%
   \begin{tcolorbox}[enhanced,breakable,colback=cexo!4!white,colframe=cexo!35!white,
