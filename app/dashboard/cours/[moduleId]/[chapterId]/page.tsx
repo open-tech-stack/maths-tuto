@@ -102,65 +102,31 @@ export default async function ChapterPage({
 
   return (
     <div className="w-full max-w-360 mx-auto px-3 sm:px-4 md:px-6 py-4 md:py-6">
-      {/* Header avec navigation STICKY */}
-      <div className="sticky top-0 z-30 -mx-3 sm:-mx-4 md:-mx-6 px-3 sm:px-4 md:px-6 py-3 md:py-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-b border-slate-200/50 dark:border-slate-700/50 shadow-sm">
-        <div className="max-w-360 mx-auto flex flex-wrap items-center gap-2 sm:gap-4">
-          <div className="flex items-center gap-2 flex-wrap">
-            <Link
-              href="/dashboard/cours"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-700 text-zinc-600 dark:text-zinc-400 hover:text-[#1E293B] dark:hover:text-white transition-all group shadow-sm text-xs"
-            >
-              <Home
-                size={14}
-                className="group-hover:scale-110 transition-transform"
-              />
-              <span className="font-medium">Cours</span>
-            </Link>
+      {/* En-tête : fil d'Ariane + titre (lisible dès 320 px) */}
+      <nav
+        aria-label="Fil d'Ariane"
+        className="-mx-1 flex items-center gap-1.5 overflow-x-auto whitespace-nowrap px-1 pb-1 text-sm text-slate-500 [scrollbar-width:none] dark:text-slate-400 [&::-webkit-scrollbar]:hidden"
+      >
+        <Link href="/dashboard/cours" className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <Home size={14} /> Cours
+        </Link>
+        <span aria-hidden>/</span>
+        <Link href={`/dashboard/cours/${foundModule.id}`} className="max-w-[55vw] truncate rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800 sm:max-w-none">
+          {foundModule.title}
+        </Link>
+        <span aria-hidden>/</span>
+        <span aria-current="page" className="font-medium text-[#1E293B] dark:text-white">
+          Chapitre {foundModule.chapters.indexOf(foundChapter) + 1}/{foundModule.chapters.length}
+        </span>
+      </nav>
 
-            <span className="text-zinc-400 dark:text-zinc-500 text-xs">/</span>
+      <h1 className="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-[#1E293B] dark:text-white sm:text-3xl md:text-4xl">
+        {foundChapter.title}
+      </h1>
 
-            <Link
-              href={`/dashboard/cours/${foundModule.id}`}
-              className="inline-flex items-center gap-2 px-3.5 py-2 bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/50 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-700 text-zinc-600 dark:text-zinc-400 hover:text-[#1E293B] dark:hover:text-white transition-all group shadow-sm shrink-0"
-            >
-              <ChevronLeft
-                size={18}
-                className="group-hover:-translate-x-1 transition-transform"
-              />
-              <span className="text-sm font-medium">Retour au module</span>
-            </Link>
-          </div>
-
-          <div className="flex-1 min-w-0">
-            <div className="flex items-center gap-2 flex-wrap">
-              <span className="text-[10px] font-medium text-[#FCD34D] bg-[#FCD34D]/10 px-2.5 py-0.5 rounded-full uppercase tracking-wider border border-[#FCD34D]/20">
-                {foundModule.title}
-              </span>
-              <span className="text-[10px] text-zinc-400 dark:text-zinc-500">
-                •
-              </span>
-              <span className="text-[10px] text-zinc-500 dark:text-zinc-400 flex items-center gap-1">
-                <BookOpen size={12} />
-                Chapitre {foundModule.chapters.indexOf(foundChapter) + 1}
-              </span>
-            </div>
-            <h1 className="text-lg sm:text-xl md:text-2xl font-bold text-[#1E293B] dark:text-white leading-tight tracking-tight truncate">
-              {foundChapter.title}
-            </h1>
-          </div>
-        </div>
-      </div>
-
-      {/* Informations réelles du chapitre */}
-      <div className="mt-4 mb-6 flex flex-wrap items-center gap-2 text-sm">
+      <div className="mt-3 mb-5 flex flex-wrap items-center gap-2 text-sm">
         <span className="rounded-full bg-[#1E293B] px-3 py-1 font-medium text-white dark:bg-white dark:text-[#1E293B]">
           {foundClassLabel}
-        </span>
-        <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-600 dark:bg-slate-700/60 dark:text-slate-300">
-          {foundModule.title}
-        </span>
-        <span className="text-slate-500 dark:text-slate-400">
-          Chapitre {foundModule.chapters.indexOf(foundChapter) + 1} sur {foundModule.chapters.length}
         </span>
         {!isChapterWritten(foundChapter.contentFile) && (
           <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 font-medium text-amber-600 dark:text-amber-300">
@@ -170,12 +136,12 @@ export default async function ChapterPage({
       </div>
 
       {(chapterPdf || modulePdf) && (
-        <div className="mb-6 flex flex-wrap gap-3">
+        <div className="mb-6 grid gap-3 sm:flex sm:flex-wrap">
           {chapterPdf && (
             <a
               href={chapterPdf}
               download
-              className="inline-flex items-center gap-2 rounded-xl bg-[#1E293B] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#334155] dark:bg-white dark:text-[#1E293B] dark:hover:bg-slate-200"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1E293B] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#334155] dark:bg-white dark:text-[#1E293B] dark:hover:bg-slate-200"
             >
               <Download className="h-4 w-4" />
               Télécharger ce chapitre (PDF)
@@ -185,7 +151,7 @@ export default async function ChapterPage({
             <a
               href={modulePdf}
               download
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700/50"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700/50"
             >
               <Download className="h-4 w-4" />
               Module complet (PDF)

@@ -10,20 +10,23 @@ export default function Header({ toggleSidebarMobile }: { toggleSidebarMobile?: 
 
   useEffect(() => {
     setIsMounted(true); // Le composant est maintenant monté sur le client
-    const timer = setInterval(() => setCurrentTime(new Date()), 1000);
+    setIsDarkMode(document.documentElement.classList.contains('dark'));
+    const timer = setInterval(() => setCurrentTime(new Date()), 60000);
     return () => clearInterval(timer);
   }, []);
 
   const toggleTheme = () => {
-    setIsDarkMode(!isDarkMode);
-    document.documentElement.classList.toggle('dark');
+    const next = !document.documentElement.classList.contains('dark');
+    document.documentElement.classList.toggle('dark', next);
+    try { localStorage.setItem('theme', next ? 'dark' : 'light'); } catch {}
+    setIsDarkMode(next);
   };
 
   const dateStr = currentTime.toLocaleDateString('fr-FR', { 
     weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' 
   });
   const timeStr = currentTime.toLocaleTimeString('fr-FR', { 
-    hour: '2-digit', minute: '2-digit', second: '2-digit' 
+    hour: '2-digit', minute: '2-digit' 
   });
 
   return (

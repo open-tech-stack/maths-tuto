@@ -29,8 +29,16 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang="fr"
-      className={`${geistSans.variable} ${geistMono.variable} ${stixTwo.variable} h-full antialiased dark`}
+      className={`${geistSans.variable} ${geistMono.variable} ${stixTwo.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem('theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d);}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-white dark:bg-[#0F172A] transition-colors duration-300">
         {children}
       </body>
